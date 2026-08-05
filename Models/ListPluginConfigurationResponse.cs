@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+using System.Text.Json.Serialization;
+
+namespace Twilio.Models;
+
+public record ListPluginConfigurationResponse
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("configurations")]
+    public IReadOnlyList<FlexV1PluginConfiguration>? Configurations { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("meta")]
+    public Meta? Meta { get; init; }
+}

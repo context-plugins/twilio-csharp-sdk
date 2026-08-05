@@ -1,0 +1,25 @@
+using System.Text.Json.Serialization;
+
+namespace Twilio.Models;
+
+/// <summary>
+/// The set of Boolean properties that indicate whether a phone number can receive calls or messages.  Capabilities are  <c>Voice</c>, <c>SMS</c>, and <c>MMS</c> and each capability can be: <c>true</c> or <c>false</c>.
+/// </summary>
+public record Capabilities7
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("mms")]
+    public bool? Mms { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("sms")]
+    public bool? Sms { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("voice")]
+    public bool? Voice { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("fax")]
+    public bool? Fax { get; init; }
+}

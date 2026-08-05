@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+using System.Text.Json.Serialization;
+
+namespace Twilio.Models;
+
+public record ListServiceResponse2
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("services")]
+    public IReadOnlyList<ProxyV1Service>? Services { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("meta")]
+    public Meta? Meta { get; init; }
+}

@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+using System.Text.Json.Serialization;
+
+namespace Twilio.Models;
+
+public record ListRoomParticipantSubscribedTrackResponse
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("subscribed_tracks")]
+    public IReadOnlyList<VideoV1RoomRoomParticipantRoomParticipantSubscribedTrack>? SubscribedTracks { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("meta")]
+    public Meta? Meta { get; init; }
+}

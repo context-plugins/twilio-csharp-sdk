@@ -1,0 +1,15 @@
+using System.Collections.Generic;
+using System.Text.Json.Serialization;
+
+namespace Twilio.Models;
+
+public record ListWebhookResponse
+{
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("webhooks")]
+    public IReadOnlyList<VerifyV2ServiceWebhook>? Webhooks { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("meta")]
+    public Meta? Meta { get; init; }
+}

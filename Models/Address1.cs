@@ -1,0 +1,17 @@
+using System.Text.Json.Serialization;
+using Twilio.Models.Enums;
+
+namespace Twilio.Models;
+
+public record Address1
+{
+    [JsonPropertyName("channel")]
+    public required Channel6 Channel { get; init; }
+
+    [JsonPropertyName("address")]
+    public required string Address { get; init; }
+
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonPropertyName("channelId")]
+    public string? ChannelId { get; init; }
+}
