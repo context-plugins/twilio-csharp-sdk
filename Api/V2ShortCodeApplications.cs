@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class V2ShortCodeApplications
 {
@@ -39,7 +39,7 @@ public sealed class V2ShortCodeApplications
     public Task<CreateShortCodeApplicationResponse> CreateShortCodeApplication(CreateShortCodeApplicationRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/ShortCodes/Applications"),
+        _rawClient.Execute(_server.Default5("/v2/ShortCodes/Applications"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -65,7 +65,7 @@ public sealed class V2ShortCodeApplications
     public Task<ShortCodeApplication> FetchShortCodeApplication(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/ShortCodes/Applications/{sid}"),
+        _rawClient.Execute(_server.Default5("/v2/ShortCodes/Applications/{sid}"),
             [new TemplateParam("sid", sid)],
             [],
             [],
@@ -103,7 +103,7 @@ public sealed class V2ShortCodeApplications
         int? page = 0,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/ShortCodes/Applications"),
+        _rawClient.Execute(_server.Default5("/v2/ShortCodes/Applications"),
             [],
             [new Param("AccountSid", accountSid),
                 new Param("IsoCountry", isoCountry),

@@ -1,6 +1,6 @@
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Servers;
+namespace TwilioSdk.Servers;
 
 public class Default3Options
 {
@@ -11,6 +11,6 @@ public class Default3Options
 
     public class ProductionOptions
     {
-        public string BaseUrl { get; set; } = "https://flex-api.twilio.com";
+        public string BaseUrl { get; set; } = "https://verify.twilio.com";
     }
 }

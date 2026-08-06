@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ProxyV1Session
 {
@@ -53,7 +53,7 @@ public sealed class ProxyV1Session
         IReadOnlyList<object>? participants,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -86,7 +86,7 @@ public sealed class ProxyV1Session
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions/{Sid}"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -114,7 +114,7 @@ public sealed class ProxyV1Session
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions/{Sid}"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -146,7 +146,7 @@ public sealed class ProxyV1Session
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -180,7 +180,7 @@ public sealed class ProxyV1Session
         SessionEnumStatus? status,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions/{Sid}"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

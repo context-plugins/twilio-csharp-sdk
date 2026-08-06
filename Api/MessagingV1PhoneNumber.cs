@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1PhoneNumber
 {
@@ -38,7 +38,7 @@ public sealed class MessagingV1PhoneNumber
         string phoneNumberSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{ServiceSid}/PhoneNumbers"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{ServiceSid}/PhoneNumbers"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -63,7 +63,7 @@ public sealed class MessagingV1PhoneNumber
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{ServiceSid}/PhoneNumbers/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{ServiceSid}/PhoneNumbers/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -84,11 +84,11 @@ public sealed class MessagingV1PhoneNumber
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="MessagingV1ServicePhoneNumber"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<MessagingV1ServicePhoneNumber> FetchPhoneNumber3(string serviceSid,
+    public Task<MessagingV1ServicePhoneNumber> FetchPhoneNumber(string serviceSid,
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{ServiceSid}/PhoneNumbers/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{ServiceSid}/PhoneNumbers/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -117,7 +117,7 @@ public sealed class MessagingV1PhoneNumber
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{ServiceSid}/PhoneNumbers"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{ServiceSid}/PhoneNumbers"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],

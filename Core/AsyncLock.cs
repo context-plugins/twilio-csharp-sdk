@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 internal sealed class AsyncLock
 {

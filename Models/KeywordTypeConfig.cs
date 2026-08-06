@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Configuration for a specific keyword type (STOP, START, HELP, etc.)

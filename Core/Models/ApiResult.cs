@@ -2,9 +2,9 @@ using System;
 using System.Diagnostics.CodeAnalysis;
 using System.Net;
 using System.Net.Http.Headers;
-using Twilio.Core.Exceptions;
+using TwilioSdk.Core.Exceptions;
 
-namespace Twilio.Core.Models;
+namespace TwilioSdk.Core.Models;
 
 /// <summary>
 ///     Represents either a successful response of type <typeparamref name="TResponse" />

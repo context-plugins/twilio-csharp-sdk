@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1BrandRegistration
 {
@@ -44,7 +44,7 @@ public sealed class MessagingV1BrandRegistration
         bool? skipAutomaticSecVet,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/a2p/BrandRegistrations"),
+        _rawClient.Execute(_server.Default1("/v1/a2p/BrandRegistrations"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -71,7 +71,7 @@ public sealed class MessagingV1BrandRegistration
     public Task<MessagingV1BrandRegistrations> FetchBrandRegistrations(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/a2p/BrandRegistrations/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/a2p/BrandRegistrations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -98,7 +98,7 @@ public sealed class MessagingV1BrandRegistration
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/a2p/BrandRegistrations"),
+        _rawClient.Execute(_server.Default1("/v1/a2p/BrandRegistrations"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -121,7 +121,7 @@ public sealed class MessagingV1BrandRegistration
     public Task<MessagingV1BrandRegistrations> UpdateBrandRegistrations(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/a2p/BrandRegistrations/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/a2p/BrandRegistrations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

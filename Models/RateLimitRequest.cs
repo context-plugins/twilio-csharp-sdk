@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Rate limit request schema

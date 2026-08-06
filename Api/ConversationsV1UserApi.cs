@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1UserApi
 {
@@ -50,7 +50,7 @@ public sealed class ConversationsV1UserApi
         string? roleSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users"),
             [new TemplateParam("ChatServiceSid", chatServiceSid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -88,7 +88,7 @@ public sealed class ConversationsV1UserApi
         string? roleSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users"),
+        _rawClient.Execute(_server.Default7("/v1/Users"),
             [],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -122,7 +122,7 @@ public sealed class ConversationsV1UserApi
         Confirmation? xTwilioWebhookEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -151,7 +151,7 @@ public sealed class ConversationsV1UserApi
         Confirmation? xTwilioWebhookEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -180,7 +180,7 @@ public sealed class ConversationsV1UserApi
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -206,7 +206,7 @@ public sealed class ConversationsV1UserApi
     public Task<ConversationsV1User> FetchUser(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -238,7 +238,7 @@ public sealed class ConversationsV1UserApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users"),
             [new TemplateParam("ChatServiceSid", chatServiceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -268,7 +268,7 @@ public sealed class ConversationsV1UserApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users"),
+        _rawClient.Execute(_server.Default7("/v1/Users"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -304,7 +304,7 @@ public sealed class ConversationsV1UserApi
         string? roleSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -341,7 +341,7 @@ public sealed class ConversationsV1UserApi
         string? roleSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),

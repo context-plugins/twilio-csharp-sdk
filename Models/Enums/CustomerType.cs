@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The type of customer account in the losing carrier. This should either be: 'Individual' or 'Business'., The type of End User the regulation requires - can be <c>Individual</c> or <c>Business</c>.

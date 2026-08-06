@@ -3,15 +3,15 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ProxyV1MessageInteraction
 {
@@ -48,7 +48,7 @@ public sealed class ProxyV1MessageInteraction
         IReadOnlyList<string>? mediaUrl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("SessionSid", sessionSid),
                 new TemplateParam("ParticipantSid", participantSid)],
@@ -68,7 +68,7 @@ public sealed class ProxyV1MessageInteraction
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions/{Sid}"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("SessionSid", sessionSid),
                 new TemplateParam("ParticipantSid", participantSid),
@@ -91,7 +91,7 @@ public sealed class ProxyV1MessageInteraction
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Sessions/{SessionSid}/Participants/{ParticipantSid}/MessageInteractions"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("SessionSid", sessionSid),
                 new TemplateParam("ParticipantSid", participantSid)],

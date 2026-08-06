@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class FlexV1InsightsQuestionnairesCategoryApi
 {
@@ -41,7 +41,7 @@ public sealed class FlexV1InsightsQuestionnairesCategoryApi
         string name,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Insights/QualityManagement/Categories"),
+        _rawClient.Execute(_server.Default13("/v1/Insights/QualityManagement/Categories"),
             [],
             [],
             [new HeaderParam("Authorization", authorization), new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -57,7 +57,7 @@ public sealed class FlexV1InsightsQuestionnairesCategoryApi
         string? authorization,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Insights/QualityManagement/Categories/{CategorySid}"),
+        _rawClient.Execute(_server.Default13("/v1/Insights/QualityManagement/Categories/{CategorySid}"),
             [new TemplateParam("CategorySid", categorySid)],
             [],
             [new HeaderParam("Authorization", authorization), new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -89,7 +89,7 @@ public sealed class FlexV1InsightsQuestionnairesCategoryApi
         string? authorization,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Insights/QualityManagement/Categories"),
+        _rawClient.Execute(_server.Default13("/v1/Insights/QualityManagement/Categories"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [new HeaderParam("Authorization", authorization)],
@@ -119,7 +119,7 @@ public sealed class FlexV1InsightsQuestionnairesCategoryApi
         string name,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Insights/QualityManagement/Categories/{CategorySid}"),
+        _rawClient.Execute(_server.Default13("/v1/Insights/QualityManagement/Categories/{CategorySid}"),
             [new TemplateParam("CategorySid", categorySid)],
             [],
             [new HeaderParam("Authorization", authorization), new HeaderParam("Idempotency-Key", Guid.NewGuid())],

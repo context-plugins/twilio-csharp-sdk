@@ -1,9 +1,9 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core.ErrorResponse;
+using TwilioSdk.Core.ErrorResponse;
 
-namespace Twilio.Core.Response;
+namespace TwilioSdk.Core.Response;
 
 public sealed class RawErrorBodyResponse : IResponse<RawError>
 {

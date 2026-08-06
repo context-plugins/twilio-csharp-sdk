@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ApprovePasskeysChallengeRequest
 {
@@ -27,7 +27,7 @@ public record ApprovePasskeysChallengeRequest
     /// The valid credential types supported by the API. The values of this enumeration are used for versioning the <c>AuthenticatorAssertion</c> and <c>AuthenticatorAttestation</c> structures according to the type of the authenticator.
     /// </summary>
     [JsonPropertyName("type")]
-    public Type12? Type { get; init; } = Type12.PublicKey;
+    public Type1? Type { get; init; } = Type1.PublicKey;
 
     /// <summary>
     /// The result of a WebAuthn authentication via a <c>navigator.credentials.get()</c> request, as specified in <see href="https://developer.mozilla.org/en-US/docs/Web/API/AuthenticatorAttestationResponse">AuthenticatorAttestationResponse</see>.

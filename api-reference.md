@@ -1,6 +1,6 @@
 # Reference
 
-> Source: [TwilioClient](TwilioClient.cs)
+> Source: [TwilioSdkClient](TwilioSdkClient.cs)
 
 <details>
 <summary><code>Task&lt;LookupResponse1&gt; CreateBulkLookup(LookupRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
@@ -20277,7 +20277,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListConversationMessageResponse&gt; ListConversationMessage(string conversationSid, ConversationMessageEnumOrderType? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListConversationMessageResponse&gt; ListConversationMessage(string conversationSid, ChallengeEnumListOrders? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -20324,7 +20324,7 @@ catch (SdkException<RawError> ex)
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>conversationSid</code> | <code>string</code> | The unique ID of the [Conversation](https://www.twilio.com/docs/conversations/api/conversation-resource) for messages. |
-| <code>order</code> | <code>[ConversationMessageEnumOrderType?](Models/Enums/ConversationMessageEnumOrderType.cs)</code> | The sort order of the returned messages. Can be: `asc` (ascending) or `desc` (descending), with `asc` as the default. |
+| <code>order</code> | <code>[ChallengeEnumListOrders?](Models/Enums/ChallengeEnumListOrders.cs)</code> | The sort order of the returned messages. Can be: `asc` (ascending) or `desc` (descending), with `asc` as the default. |
 | <code>pageSize</code> | <code>long?</code> | How many resources to return in each list page. The default is 50, and the maximum is 100. |
 | <code>page</code> | <code>int?</code> | The page index. This value is simply for client state. |
 | <code>pageToken</code> | <code>string?</code> | The page token. This is provided by the API. |
@@ -20350,7 +20350,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListServiceConversationMessageResponse&gt; ListServiceConversationMessage(string chatServiceSid, string conversationSid, ServiceConversationMessageEnumOrderType? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListServiceConversationMessageResponse&gt; ListServiceConversationMessage(string chatServiceSid, string conversationSid, ChallengeEnumListOrders? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -20399,7 +20399,7 @@ catch (SdkException<RawError> ex)
 | --- | --- | --- |
 | <code>chatServiceSid</code> | <code>string</code> | The SID of the [Conversation Service](https://www.twilio.com/docs/conversations/api/service-resource) the Participant resource is associated with. |
 | <code>conversationSid</code> | <code>string</code> | The unique ID of the [Conversation](https://www.twilio.com/docs/conversations/api/conversation-resource) for messages. |
-| <code>order</code> | <code>[ServiceConversationMessageEnumOrderType?](Models/Enums/ServiceConversationMessageEnumOrderType.cs)</code> | The sort order of the returned messages. Can be: `asc` (ascending) or `desc` (descending), with `asc` as the default. |
+| <code>order</code> | <code>[ChallengeEnumListOrders?](Models/Enums/ChallengeEnumListOrders.cs)</code> | The sort order of the returned messages. Can be: `asc` (ascending) or `desc` (descending), with `asc` as the default. |
 | <code>pageSize</code> | <code>long?</code> | How many resources to return in each list page. The default is 50, and the maximum is 100. |
 | <code>page</code> | <code>int?</code> | The page index. This value is simply for client state. |
 | <code>pageToken</code> | <code>string?</code> | The page token. This is provided by the API. |
@@ -22340,7 +22340,7 @@ catch (SdkException<RawError> ex)
 > Source: [ConversationsV1ServiceApi](Api/ConversationsV1ServiceApi.cs)
 
 <details>
-<summary><code>Task&lt;ConversationsV1Service&gt; CreateService(string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ConversationsV1Service&gt; CreateService3(string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -22363,7 +22363,7 @@ Create a new conversation service on your account
 ```csharp
 try
 {
-    var response = await client.ConversationsV1ServiceApi.CreateService(friendlyName);
+    var response = await client.ConversationsV1ServiceApi.CreateService3(friendlyName);
     // TODO: Handle 'response' of type ConversationsV1Service
 }
 catch (SdkException<RawError> ex)
@@ -22405,7 +22405,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task DeleteService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task DeleteService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -22428,7 +22428,7 @@ Remove a conversation service with all its nested resources from your account
 ```csharp
 try
 {
-    await client.ConversationsV1ServiceApi.DeleteService(sid);
+    await client.ConversationsV1ServiceApi.DeleteService3(sid);
 }
 catch (SdkException<RawError> ex)
 {
@@ -22469,7 +22469,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ConversationsV1Service&gt; FetchService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ConversationsV1Service&gt; FetchService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -22492,7 +22492,7 @@ Fetch a conversation service from your account
 ```csharp
 try
 {
-    var response = await client.ConversationsV1ServiceApi.FetchService(sid);
+    var response = await client.ConversationsV1ServiceApi.FetchService3(sid);
     // TODO: Handle 'response' of type ConversationsV1Service
 }
 catch (SdkException<RawError> ex)
@@ -22534,7 +22534,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListServiceResponse&gt; ListService(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListServiceResponse2&gt; ListService3(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -22557,8 +22557,8 @@ Retrieve a list of all conversation services on your account
 ```csharp
 try
 {
-    var response = await client.ConversationsV1ServiceApi.ListService(pageSize, page, pageToken);
-    // TODO: Handle 'response' of type ListServiceResponse
+    var response = await client.ConversationsV1ServiceApi.ListService3(pageSize, page, pageToken);
+    // TODO: Handle 'response' of type ListServiceResponse2
 }
 catch (SdkException<RawError> ex)
 {
@@ -22588,7 +22588,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListServiceResponse](Models/ListServiceResponse.cs)</code>
+**OnSuccess**: <code>[ListServiceResponse2](Models/ListServiceResponse2.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -24860,7 +24860,7 @@ catch (SdkException<RawError> ex)
 > Source: [ConversationsV2ActionApi](Api/ConversationsV2ActionApi.cs)
 
 <details>
-<summary><code>Task&lt;ConversationsV2Action&gt; CreateConversationAction(string conversationId, ConversationsV2SendMessageActionRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ConversationsV2Action&gt; CreateConversationAction(string conversationId, V2ConversationsActionsRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -24911,7 +24911,7 @@ catch (SdkException<CreateConversationActionError> ex)
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>conversationId</code> | <code>string</code> | - |
-| <code>body</code> | <code>[ConversationsV2SendMessageActionRequest](Models/ConversationsV2SendMessageActionRequest.cs)</code> | - |
+| <code>body</code> | <code>[V2ConversationsActionsRequest](Models/OneOf/V2ConversationsActionsRequest.cs)</code> | - |
 
 </dd>
 </dl>
@@ -25780,7 +25780,7 @@ catch (SdkException<FetchConversation2Error> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;V2ConversationsResponse&gt; ListConversationByAccount(IReadOnlyList&lt;Status3&gt;? status, string? channelId, string? pageToken, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;V2ConversationsResponse&gt; ListConversationByAccount(IReadOnlyList&lt;Status31&gt;? status, string? channelId, string? pageToken, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -25825,7 +25825,7 @@ catch (SdkException<ListConversationByAccountError> ex)
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>status</code> | <code>IReadOnlyList&lt;[Status3](Models/Enums/Status3.cs)&gt;?</code> | Filters for specific statuses |
+| <code>status</code> | <code>IReadOnlyList&lt;[Status31](Models/Enums/Status31.cs)&gt;?</code> | Filters for specific statuses |
 | <code>channelId</code> | <code>string?</code> | The resource identifier (such as callSid or messageSid) to filter conversations. |
 | <code>pageToken</code> | <code>string?</code> | A URL-safe, base64-encoded token representing the page of results to return |
 | <code>pageSize</code> | <code>int?</code> | Maximum number of items to return in a single response<br>**Default**: 50 |
@@ -29092,7 +29092,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;FlexV1Interaction&gt; FetchInteraction(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;FlexV1Interaction&gt; FetchInteraction2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -29105,7 +29105,7 @@ catch (SdkException<RawError> ex)
 ```csharp
 try
 {
-    var response = await client.FlexV1InteractionApi.FetchInteraction(sid);
+    var response = await client.FlexV1InteractionApi.FetchInteraction2(sid);
     // TODO: Handle 'response' of type FlexV1Interaction
 }
 catch (SdkException<RawError> ex)
@@ -32462,7 +32462,7 @@ catch (SdkException<RawError> ex)
 > Source: [InsightsV1Event](Api/InsightsV1Event.cs)
 
 <details>
-<summary><code>Task&lt;ListEventResponse&gt; ListEvent(string callSid, EventEnumTwilioEdge? edge, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListEventResponse1&gt; ListEvent2(string callSid, EventEnumTwilioEdge? edge, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -32485,8 +32485,8 @@ Get a list of Call Insight Events for a Call.
 ```csharp
 try
 {
-    var response = await client.InsightsV1Event.ListEvent(callSid, edge, pageSize, page, pageToken);
-    // TODO: Handle 'response' of type ListEventResponse
+    var response = await client.InsightsV1Event.ListEvent2(callSid, edge, pageSize, page, pageToken);
+    // TODO: Handle 'response' of type ListEventResponse1
 }
 catch (SdkException<RawError> ex)
 {
@@ -32518,7 +32518,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListEventResponse](Models/ListEventResponse.cs)</code>
+**OnSuccess**: <code>[ListEventResponse1](Models/ListEventResponse1.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -33250,7 +33250,7 @@ catch (SdkException<RawError> ex)
 > Source: [LookupsV1PhoneNumberApi](Api/LookupsV1PhoneNumberApi.cs)
 
 <details>
-<summary><code>Task&lt;LookupsV1PhoneNumber&gt; FetchPhoneNumber(string phoneNumber, string? countryCode, IReadOnlyList&lt;string&gt;? type, IReadOnlyList&lt;string&gt;? addOns, object? addOnsData, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;LookupsV1PhoneNumber&gt; FetchPhoneNumber2(string phoneNumber, string? countryCode, IReadOnlyList&lt;string&gt;? type, IReadOnlyList&lt;string&gt;? addOns, object? addOnsData, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -33273,7 +33273,7 @@ Detailed information on phone numbers
 ```csharp
 try
 {
-    var response = await client.LookupsV1PhoneNumberApi.FetchPhoneNumber(phoneNumber,
+    var response = await client.LookupsV1PhoneNumberApi.FetchPhoneNumber2(phoneNumber,
         countryCode,
         type,
         addOns,
@@ -33327,7 +33327,7 @@ catch (SdkException<RawError> ex)
 > Source: [LookupsV2PhoneNumber](Api/LookupsV2PhoneNumber.cs)
 
 <details>
-<summary><code>Task&lt;LookupResponse&gt; FetchPhoneNumber2(string phoneNumber, string? fields, string? countryCode, string? firstName, string? lastName, string? addressLine1, string? addressLine2, string? city, string? state, string? postalCode, string? addressCountryCode, string? nationalId, string? dateOfBirth, string? lastVerifiedDate, string? verificationSid, string? partnerSubId, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;LookupResponse&gt; FetchPhoneNumber3(string phoneNumber, string? fields, string? countryCode, string? firstName, string? lastName, string? addressLine1, string? addressLine2, string? city, string? state, string? postalCode, string? addressCountryCode, string? nationalId, string? dateOfBirth, string? lastVerifiedDate, string? verificationSid, string? partnerSubId, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -33350,7 +33350,7 @@ The Lookup API allows you to query information on a phone number so that you can
 ```csharp
 try
 {
-    var response = await client.LookupsV2PhoneNumber.FetchPhoneNumber2(phoneNumber,
+    var response = await client.LookupsV2PhoneNumber.FetchPhoneNumber3(phoneNumber,
         fields,
         countryCode,
         firstName,
@@ -35647,7 +35647,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;MessagingV1ServicePhoneNumber&gt; FetchPhoneNumber3(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;MessagingV1ServicePhoneNumber&gt; FetchPhoneNumber(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -35670,7 +35670,7 @@ A Messaging Service resource to add, fetch or remove phone numbers from a Messag
 ```csharp
 try
 {
-    var response = await client.MessagingV1PhoneNumber.FetchPhoneNumber3(serviceSid, sid);
+    var response = await client.MessagingV1PhoneNumber.FetchPhoneNumber(serviceSid, sid);
     // TODO: Handle 'response' of type MessagingV1ServicePhoneNumber
 }
 catch (SdkException<RawError> ex)
@@ -35844,7 +35844,7 @@ catch (SdkException<RawError> ex)
 > Source: [MessagingV1ServiceApi](Api/MessagingV1ServiceApi.cs)
 
 <details>
-<summary><code>Task&lt;MessagingV1Service&gt; CreateService2(string friendlyName, string? inboundRequestUrl, AmdStatusCallbackMethod? inboundMethod, string? fallbackUrl, AmdStatusCallbackMethod? fallbackMethod, string? statusCallback, bool? stickySender, bool? mmsConverter, bool? smartEncoding, ServiceEnumScanMessageContent? scanMessageContent, bool? fallbackToLongCode, bool? areaCodeGeomatch, int? validityPeriod, bool? synchronousValidation, string? usecase, bool? useInboundWebhookOnNumber, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;MessagingV1Service&gt; CreateService(string friendlyName, string? inboundRequestUrl, AmdStatusCallbackMethod? inboundMethod, string? fallbackUrl, AmdStatusCallbackMethod? fallbackMethod, string? statusCallback, bool? stickySender, bool? mmsConverter, bool? smartEncoding, ServiceEnumScanMessageContent? scanMessageContent, bool? fallbackToLongCode, bool? areaCodeGeomatch, int? validityPeriod, bool? synchronousValidation, string? usecase, bool? useInboundWebhookOnNumber, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -35867,7 +35867,7 @@ A Messaging Service resource to create, fetch, update, delete or add/remove send
 ```csharp
 try
 {
-    var response = await client.MessagingV1ServiceApi.CreateService2(friendlyName,
+    var response = await client.MessagingV1ServiceApi.CreateService(friendlyName,
         inboundRequestUrl,
         inboundMethod,
         fallbackUrl,
@@ -35939,7 +35939,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task DeleteService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task DeleteService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -35962,7 +35962,7 @@ A Messaging Service resource to create, fetch, update, delete or add/remove send
 ```csharp
 try
 {
-    await client.MessagingV1ServiceApi.DeleteService2(sid);
+    await client.MessagingV1ServiceApi.DeleteService(sid);
 }
 catch (SdkException<RawError> ex)
 {
@@ -36003,7 +36003,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;MessagingV1Service&gt; FetchService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;MessagingV1Service&gt; FetchService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -36026,7 +36026,7 @@ A Messaging Service resource to create, fetch, update, delete or add/remove send
 ```csharp
 try
 {
-    var response = await client.MessagingV1ServiceApi.FetchService2(sid);
+    var response = await client.MessagingV1ServiceApi.FetchService(sid);
     // TODO: Handle 'response' of type MessagingV1Service
 }
 catch (SdkException<RawError> ex)
@@ -36068,7 +36068,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListServiceResponse1&gt; ListService2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListServiceResponse&gt; ListService(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -36091,8 +36091,8 @@ A Messaging Service resource to create, fetch, update, delete or add/remove send
 ```csharp
 try
 {
-    var response = await client.MessagingV1ServiceApi.ListService2(pageSize, page, pageToken);
-    // TODO: Handle 'response' of type ListServiceResponse1
+    var response = await client.MessagingV1ServiceApi.ListService(pageSize, page, pageToken);
+    // TODO: Handle 'response' of type ListServiceResponse
 }
 catch (SdkException<RawError> ex)
 {
@@ -36122,7 +36122,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListServiceResponse1](Models/ListServiceResponse1.cs)</code>
+**OnSuccess**: <code>[ListServiceResponse](Models/ListServiceResponse.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -37909,7 +37909,7 @@ catch (SdkException<RawError> ex)
 > Source: [MessagingV2TypingIndicator](Api/MessagingV2TypingIndicator.cs)
 
 <details>
-<summary><code>Task&lt;V2IndicatorsTypingJsonResponse&gt; CreateTypingIndicator(Channel7 channel, string messageId, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;V2IndicatorsTypingJsonResponse&gt; CreateTypingIndicator(Channel channel, string messageId, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -37952,7 +37952,7 @@ catch (SdkException<RawError> ex)
 
 | Name | Type | Description |
 | --- | --- | --- |
-| <code>channel</code> | <code>[Channel7](Models/Enums/Channel7.cs)</code> | - |
+| <code>channel</code> | <code>[Channel](Models/Enums/Channel.cs)</code> | - |
 | <code>messageId</code> | <code>string</code> | - |
 
 </dd>
@@ -39845,7 +39845,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListBundleResponse&gt; ListBundle(BundleEnumStatus? status, string? bundleSids, string? friendlyName, string? regulationSid, string? isoCountry, string? numberType, BundleEnumEndUserType? endUserType, bool? hasValidUntilDate, BundleEnumSortBy? sortBy, Direction? sortDirection, DateTimeOffset? validUntilDate, DateTimeOffset? validUntilDateQuery, DateTimeOffset? validUntilDateQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListBundleResponse&gt; ListBundle(BundleEnumStatus? status, string? bundleSids, string? friendlyName, string? regulationSid, string? isoCountry, string? numberType, BundleEnumEndUserType? endUserType, bool? hasValidUntilDate, BundleEnumSortBy? sortBy, BundleEnumSortDirection? sortDirection, DateTimeOffset? validUntilDate, DateTimeOffset? validUntilDateQuery, DateTimeOffset? validUntilDateQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -39911,7 +39911,7 @@ catch (SdkException<RawError> ex)
 | <code>endUserType</code> | <code>[BundleEnumEndUserType?](Models/Enums/BundleEnumEndUserType.cs)</code> | The end user type of the regulation of the Bundle. Can be `business` or `individual`. |
 | <code>hasValidUntilDate</code> | <code>bool?</code> | Indicates that the Bundle is a valid Bundle until a specified expiration date. |
 | <code>sortBy</code> | <code>[BundleEnumSortBy?](Models/Enums/BundleEnumSortBy.cs)</code> | Can be `valid-until` or `date-updated`. Defaults to `date-created`. |
-| <code>sortDirection</code> | <code>[Direction?](Models/Enums/Direction.cs)</code> | Default is `DESC`. Can be `ASC` or `DESC`. |
+| <code>sortDirection</code> | <code>[BundleEnumSortDirection?](Models/Enums/BundleEnumSortDirection.cs)</code> | Default is `DESC`. Can be `ASC` or `DESC`. |
 | <code>validUntilDate</code> | <code>DateTimeOffset?</code> | Date to filter Bundles having their `valid_until_date` before or after the specified date. Can be `ValidUntilDate>=` or `ValidUntilDate<=`. Both can be used in conjunction as well. [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) is the acceptable date format. |
 | <code>validUntilDateQuery</code> | <code>DateTimeOffset?</code> | Date to filter Bundles having their `valid_until_date` before or after the specified date. Can be `ValidUntilDate>=` or `ValidUntilDate<=`. Both can be used in conjunction as well. [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) is the acceptable date format. |
 | <code>validUntilDateQueryQuery</code> | <code>DateTimeOffset?</code> | Date to filter Bundles having their `valid_until_date` before or after the specified date. Can be `ValidUntilDate>=` or `ValidUntilDate<=`. Both can be used in conjunction as well. [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) is the acceptable date format. |
@@ -42483,7 +42483,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ProxyV1ServiceSessionInteraction&gt; FetchInteraction2(string serviceSid, string sessionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ProxyV1ServiceSessionInteraction&gt; FetchInteraction(string serviceSid, string sessionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -42506,7 +42506,7 @@ Retrieve a list of Interactions for a given [Session](https://www.twilio.com/doc
 ```csharp
 try
 {
-    var response = await client.ProxyV1Interaction.FetchInteraction2(serviceSid, sessionSid, sid);
+    var response = await client.ProxyV1Interaction.FetchInteraction(serviceSid, sessionSid, sid);
     // TODO: Handle 'response' of type ProxyV1ServiceSessionInteraction
 }
 catch (SdkException<RawError> ex)
@@ -43445,7 +43445,7 @@ catch (SdkException<RawError> ex)
 > Source: [ProxyV1ServiceApi](Api/ProxyV1ServiceApi.cs)
 
 <details>
-<summary><code>Task&lt;ProxyV1Service&gt; CreateService3(string uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ProxyV1Service&gt; CreateService4(string uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -43468,7 +43468,7 @@ Create a new Service for Twilio Proxy
 ```csharp
 try
 {
-    var response = await client.ProxyV1ServiceApi.CreateService3(uniqueName,
+    var response = await client.ProxyV1ServiceApi.CreateService4(uniqueName,
         defaultTtl,
         callbackUrl,
         geoMatchLevel,
@@ -43524,7 +43524,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task DeleteService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task DeleteService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -43547,7 +43547,7 @@ Delete a specific Service.
 ```csharp
 try
 {
-    await client.ProxyV1ServiceApi.DeleteService3(sid);
+    await client.ProxyV1ServiceApi.DeleteService4(sid);
 }
 catch (SdkException<RawError> ex)
 {
@@ -43588,7 +43588,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ProxyV1Service&gt; FetchService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ProxyV1Service&gt; FetchService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -43611,7 +43611,7 @@ Fetch a specific Service.
 ```csharp
 try
 {
-    var response = await client.ProxyV1ServiceApi.FetchService3(sid);
+    var response = await client.ProxyV1ServiceApi.FetchService4(sid);
     // TODO: Handle 'response' of type ProxyV1Service
 }
 catch (SdkException<RawError> ex)
@@ -43653,7 +43653,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListServiceResponse2&gt; ListService3(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListServiceResponse3&gt; ListService4(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -43676,8 +43676,8 @@ Retrieve a list of all Services for Twilio Proxy. A maximum of 100 records will 
 ```csharp
 try
 {
-    var response = await client.ProxyV1ServiceApi.ListService3(pageSize, page, pageToken);
-    // TODO: Handle 'response' of type ListServiceResponse2
+    var response = await client.ProxyV1ServiceApi.ListService4(pageSize, page, pageToken);
+    // TODO: Handle 'response' of type ListServiceResponse3
 }
 catch (SdkException<RawError> ex)
 {
@@ -43707,7 +43707,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListServiceResponse2](Models/ListServiceResponse2.cs)</code>
+**OnSuccess**: <code>[ListServiceResponse3](Models/ListServiceResponse3.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -43720,7 +43720,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ProxyV1Service&gt; UpdateService2(string sid, string? uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ProxyV1Service&gt; UpdateService3(string sid, string? uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -43743,7 +43743,7 @@ Update a specific Service.
 ```csharp
 try
 {
-    var response = await client.ProxyV1ServiceApi.UpdateService2(sid,
+    var response = await client.ProxyV1ServiceApi.UpdateService3(sid,
         uniqueName,
         defaultTtl,
         callbackUrl,
@@ -47485,7 +47485,7 @@ catch (SdkException<RawError> ex)
 > Source: [SyncV1ServiceApi](Api/SyncV1ServiceApi.cs)
 
 <details>
-<summary><code>Task&lt;SyncV1Service&gt; CreateService4(string? friendlyName, string? webhookUrl, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;SyncV1Service&gt; CreateService5(string? friendlyName, string? webhookUrl, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -47508,7 +47508,7 @@ Containers for sync objects
 ```csharp
 try
 {
-    var response = await client.SyncV1ServiceApi.CreateService4(friendlyName,
+    var response = await client.SyncV1ServiceApi.CreateService5(friendlyName,
         webhookUrl,
         reachabilityWebhooksEnabled,
         aclEnabled,
@@ -47562,7 +47562,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task DeleteService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task DeleteService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -47585,7 +47585,7 @@ Containers for sync objects
 ```csharp
 try
 {
-    await client.SyncV1ServiceApi.DeleteService4(sid);
+    await client.SyncV1ServiceApi.DeleteService5(sid);
 }
 catch (SdkException<RawError> ex)
 {
@@ -47626,7 +47626,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;SyncV1Service&gt; FetchService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;SyncV1Service&gt; FetchService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -47649,7 +47649,7 @@ Containers for sync objects
 ```csharp
 try
 {
-    var response = await client.SyncV1ServiceApi.FetchService4(sid);
+    var response = await client.SyncV1ServiceApi.FetchService5(sid);
     // TODO: Handle 'response' of type SyncV1Service
 }
 catch (SdkException<RawError> ex)
@@ -47691,7 +47691,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListServiceResponse3&gt; ListService4(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListServiceResponse4&gt; ListService5(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -47714,8 +47714,8 @@ Containers for sync objects
 ```csharp
 try
 {
-    var response = await client.SyncV1ServiceApi.ListService4(pageSize, page, pageToken);
-    // TODO: Handle 'response' of type ListServiceResponse3
+    var response = await client.SyncV1ServiceApi.ListService5(pageSize, page, pageToken);
+    // TODO: Handle 'response' of type ListServiceResponse4
 }
 catch (SdkException<RawError> ex)
 {
@@ -47745,7 +47745,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListServiceResponse3](Models/ListServiceResponse3.cs)</code>
+**OnSuccess**: <code>[ListServiceResponse4](Models/ListServiceResponse4.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -47758,7 +47758,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;SyncV1Service&gt; UpdateService3(string sid, string? webhookUrl, string? friendlyName, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;SyncV1Service&gt; UpdateService4(string sid, string? webhookUrl, string? friendlyName, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -47781,7 +47781,7 @@ Containers for sync objects
 ```csharp
 try
 {
-    var response = await client.SyncV1ServiceApi.UpdateService3(sid,
+    var response = await client.SyncV1ServiceApi.UpdateService4(sid,
         webhookUrl,
         friendlyName,
         reachabilityWebhooksEnabled,
@@ -48460,7 +48460,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListSyncListItemResponse&gt; ListSyncListItem(string serviceSid, string listSid, ConversationMessageEnumOrderType? order, string? from, SyncListItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListSyncListItemResponse&gt; ListSyncListItem(string serviceSid, string listSid, ChallengeEnumListOrders? order, string? from, SyncListItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -48511,7 +48511,7 @@ catch (SdkException<RawError> ex)
 | --- | --- | --- |
 | <code>serviceSid</code> | <code>string</code> | The SID of the [Sync Service](https://www.twilio.com/docs/sync/api/service) with the List Item resources to read. |
 | <code>listSid</code> | <code>string</code> | The SID of the Sync List with the List Items to read. Can be the Sync List resource's `sid` or its `unique_name`. |
-| <code>order</code> | <code>[ConversationMessageEnumOrderType?](Models/Enums/ConversationMessageEnumOrderType.cs)</code> | How to order the List Items returned by their `index` value. Can be: `asc` (ascending) or `desc` (descending) and the default is ascending. |
+| <code>order</code> | <code>[ChallengeEnumListOrders?](Models/Enums/ChallengeEnumListOrders.cs)</code> | How to order the List Items returned by their `index` value. Can be: `asc` (ascending) or `desc` (descending) and the default is ascending. |
 | <code>from</code> | <code>string?</code> | The `index` of the first Sync List Item resource to read. See also `bounds`. |
 | <code>bounds</code> | <code>[SyncListItemEnumQueryFromBoundType?](Models/Enums/SyncListItemEnumQueryFromBoundType.cs)</code> | Whether to include the List Item referenced by the `from` parameter. Can be: `inclusive` to include the List Item referenced by the `from` parameter or `exclusive` to start with the next List Item. The default value is `inclusive`. |
 | <code>pageSize</code> | <code>long?</code> | How many resources to return in each list page. The default is 50, and the maximum is 100. |
@@ -49457,7 +49457,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListSyncMapItemResponse&gt; ListSyncMapItem(string serviceSid, string mapSid, ConversationMessageEnumOrderType? order, string? from, SyncMapItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListSyncMapItemResponse&gt; ListSyncMapItem(string serviceSid, string mapSid, ChallengeEnumListOrders? order, string? from, SyncMapItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -49508,7 +49508,7 @@ catch (SdkException<RawError> ex)
 | --- | --- | --- |
 | <code>serviceSid</code> | <code>string</code> | The SID of the [Sync Service](https://www.twilio.com/docs/sync/api/service) with the Map Item resources to read. |
 | <code>mapSid</code> | <code>string</code> | The SID of the Sync Map with the Sync Map Item resource to fetch. Can be the Sync Map resource's `sid` or its `unique_name`. |
-| <code>order</code> | <code>[ConversationMessageEnumOrderType?](Models/Enums/ConversationMessageEnumOrderType.cs)</code> | How to order the Map Items returned by their `key` value. Can be: `asc` (ascending) or `desc` (descending) and the default is ascending. Map Items are [ordered lexicographically](https://en.wikipedia.org/wiki/Lexicographical_order) by Item key. |
+| <code>order</code> | <code>[ChallengeEnumListOrders?](Models/Enums/ChallengeEnumListOrders.cs)</code> | How to order the Map Items returned by their `key` value. Can be: `asc` (ascending) or `desc` (descending) and the default is ascending. Map Items are [ordered lexicographically](https://en.wikipedia.org/wiki/Lexicographical_order) by Item key. |
 | <code>from</code> | <code>string?</code> | The `key` of the first Sync Map Item resource to read. See also `bounds`. |
 | <code>bounds</code> | <code>[SyncMapItemEnumQueryFromBoundType?](Models/Enums/SyncMapItemEnumQueryFromBoundType.cs)</code> | Whether to include the Map Item referenced by the `from` parameter. Can be: `inclusive` to include the Map Item referenced by the `from` parameter or `exclusive` to start with the next Map Item. The default value is `inclusive`. |
 | <code>pageSize</code> | <code>long?</code> | How many resources to return in each list page. The default is 50, and the maximum is 100. |
@@ -50591,7 +50591,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListEventResponse1&gt; ListEvent2(string workspaceSid, DateTimeOffset? endDate, string? eventType, int? minutes, string? reservationSid, DateTimeOffset? startDate, string? taskQueueSid, string? taskSid, string? workerSid, string? workflowSid, string? taskChannel, string? sid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListEventResponse&gt; ListEvent(string workspaceSid, DateTimeOffset? endDate, string? eventType, int? minutes, string? reservationSid, DateTimeOffset? startDate, string? taskQueueSid, string? taskSid, string? workerSid, string? workflowSid, string? taskChannel, string? sid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -50604,7 +50604,7 @@ catch (SdkException<RawError> ex)
 ```csharp
 try
 {
-    var response = await client.TaskrouterV1Event.ListEvent2(workspaceSid,
+    var response = await client.TaskrouterV1Event.ListEvent(workspaceSid,
         endDate,
         eventType,
         minutes,
@@ -50619,7 +50619,7 @@ try
         pageSize,
         page,
         pageToken);
-    // TODO: Handle 'response' of type ListEventResponse1
+    // TODO: Handle 'response' of type ListEventResponse
 }
 catch (SdkException<RawError> ex)
 {
@@ -50661,7 +50661,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListEventResponse1](Models/ListEventResponse1.cs)</code>
+**OnSuccess**: <code>[ListEventResponse](Models/ListEventResponse.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -59325,7 +59325,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListChallengeResponse&gt; ListChallenge(string serviceSid, string identity, string? factorSid, ChallengeEnumChallengeStatuses? status, ConversationMessageEnumOrderType? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListChallengeResponse&gt; ListChallenge(string serviceSid, string identity, string? factorSid, ChallengeEnumChallengeStatuses? status, ChallengeEnumListOrders? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -59378,7 +59378,7 @@ catch (SdkException<RawError> ex)
 | <code>identity</code> | <code>string</code> | Customer unique identity for the Entity owner of the Challenge. This identifier should be immutable, not PII, length between 8 and 64 characters, and generated by your external system, such as your user's UUID, GUID, or SID. It can only contain dash (-) separated alphanumeric characters. |
 | <code>factorSid</code> | <code>string?</code> | The unique SID identifier of the Factor. |
 | <code>status</code> | <code>[ChallengeEnumChallengeStatuses?](Models/Enums/ChallengeEnumChallengeStatuses.cs)</code> | The Status of the Challenges to fetch. One of `pending`, `expired`, `approved` or `denied`. |
-| <code>order</code> | <code>[ConversationMessageEnumOrderType?](Models/Enums/ConversationMessageEnumOrderType.cs)</code> | The desired sort order of the Challenges list. One of `asc` or `desc` for ascending and descending respectively. Defaults to `asc`. |
+| <code>order</code> | <code>[ChallengeEnumListOrders?](Models/Enums/ChallengeEnumListOrders.cs)</code> | The desired sort order of the Challenges list. One of `asc` or `desc` for ascending and descending respectively. Defaults to `asc`. |
 | <code>pageSize</code> | <code>long?</code> | How many resources to return in each list page. The default is 50, and the maximum is 1000. |
 | <code>page</code> | <code>int?</code> | The page index. This value is simply for client state. |
 | <code>pageToken</code> | <code>string?</code> | The page token. This is provided by the API. |
@@ -61294,7 +61294,7 @@ catch (SdkException<RawError> ex)
 > Source: [VerifyV2ServiceApi](Api/VerifyV2ServiceApi.cs)
 
 <details>
-<summary><code>Task&lt;VerifyV2Service&gt; CreateService5(string friendlyName, int? codeLength, bool? lookupEnabled, bool? skipSmsToLandlines, bool? dtmfInputRequired, string? ttsName, bool? psd2Enabled, bool? doNotShareWarningEnabled, bool? customCodeEnabled, bool? pushIncludeDate, string? pushApnCredentialSid, string? pushFcmCredentialSid, string? totpIssuer, int? totpTimeStep, int? totpCodeLength, int? totpSkew, string? defaultTemplateSid, string? whatsappMsgServiceSid, string? whatsappFrom, string? passkeysRelyingPartyId, string? passkeysRelyingPartyName, string? passkeysRelyingPartyOrigins, string? passkeysAuthenticatorAttachment, string? passkeysDiscoverableCredentials, string? passkeysUserVerification, bool? verifyEventSubscriptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;VerifyV2Service&gt; CreateService2(string friendlyName, int? codeLength, bool? lookupEnabled, bool? skipSmsToLandlines, bool? dtmfInputRequired, string? ttsName, bool? psd2Enabled, bool? doNotShareWarningEnabled, bool? customCodeEnabled, bool? pushIncludeDate, string? pushApnCredentialSid, string? pushFcmCredentialSid, string? totpIssuer, int? totpTimeStep, int? totpCodeLength, int? totpSkew, string? defaultTemplateSid, string? whatsappMsgServiceSid, string? whatsappFrom, string? passkeysRelyingPartyId, string? passkeysRelyingPartyName, string? passkeysRelyingPartyOrigins, string? passkeysAuthenticatorAttachment, string? passkeysDiscoverableCredentials, string? passkeysUserVerification, bool? verifyEventSubscriptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -61317,7 +61317,7 @@ Create a new Verification Service.
 ```csharp
 try
 {
-    var response = await client.VerifyV2ServiceApi.CreateService5(friendlyName,
+    var response = await client.VerifyV2ServiceApi.CreateService2(friendlyName,
         codeLength,
         lookupEnabled,
         skipSmsToLandlines,
@@ -61409,7 +61409,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task DeleteService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task DeleteService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -61432,7 +61432,7 @@ Delete a specific Verification Service Instance.
 ```csharp
 try
 {
-    await client.VerifyV2ServiceApi.DeleteService5(sid);
+    await client.VerifyV2ServiceApi.DeleteService2(sid);
 }
 catch (SdkException<RawError> ex)
 {
@@ -61473,7 +61473,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;VerifyV2Service&gt; FetchService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;VerifyV2Service&gt; FetchService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -61496,7 +61496,7 @@ Fetch specific Verification Service Instance.
 ```csharp
 try
 {
-    var response = await client.VerifyV2ServiceApi.FetchService5(sid);
+    var response = await client.VerifyV2ServiceApi.FetchService2(sid);
     // TODO: Handle 'response' of type VerifyV2Service
 }
 catch (SdkException<RawError> ex)
@@ -61538,7 +61538,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;ListServiceResponse4&gt; ListService5(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ListServiceResponse1&gt; ListService2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -61561,8 +61561,8 @@ Retrieve a list of all Verification Services for an account.
 ```csharp
 try
 {
-    var response = await client.VerifyV2ServiceApi.ListService5(pageSize, page, pageToken);
-    // TODO: Handle 'response' of type ListServiceResponse4
+    var response = await client.VerifyV2ServiceApi.ListService2(pageSize, page, pageToken);
+    // TODO: Handle 'response' of type ListServiceResponse1
 }
 catch (SdkException<RawError> ex)
 {
@@ -61592,7 +61592,7 @@ catch (SdkException<RawError> ex)
 <dl>
 <dd>
 
-**OnSuccess**: <code>[ListServiceResponse4](Models/ListServiceResponse4.cs)</code>
+**OnSuccess**: <code>[ListServiceResponse1](Models/ListServiceResponse1.cs)</code>
 
 **OnError**: <code>[SdkException](Core/Exceptions/SdkException.cs)&lt;[RawError](Core/ErrorResponse/RawError.cs)&gt;</code>
 
@@ -61605,7 +61605,7 @@ catch (SdkException<RawError> ex)
 </details>
 
 <details>
-<summary><code>Task&lt;VerifyV2Service&gt; UpdateService4(string sid, string? friendlyName, int? codeLength, bool? lookupEnabled, bool? skipSmsToLandlines, bool? dtmfInputRequired, string? ttsName, bool? psd2Enabled, bool? doNotShareWarningEnabled, bool? customCodeEnabled, bool? pushIncludeDate, string? pushApnCredentialSid, string? pushFcmCredentialSid, string? totpIssuer, int? totpTimeStep, int? totpCodeLength, int? totpSkew, string? defaultTemplateSid, string? whatsappMsgServiceSid, string? whatsappFrom, string? passkeysRelyingPartyId, string? passkeysRelyingPartyName, string? passkeysRelyingPartyOrigins, string? passkeysAuthenticatorAttachment, string? passkeysDiscoverableCredentials, string? passkeysUserVerification, bool? verifyEventSubscriptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;VerifyV2Service&gt; UpdateService2(string sid, string? friendlyName, int? codeLength, bool? lookupEnabled, bool? skipSmsToLandlines, bool? dtmfInputRequired, string? ttsName, bool? psd2Enabled, bool? doNotShareWarningEnabled, bool? customCodeEnabled, bool? pushIncludeDate, string? pushApnCredentialSid, string? pushFcmCredentialSid, string? totpIssuer, int? totpTimeStep, int? totpCodeLength, int? totpSkew, string? defaultTemplateSid, string? whatsappMsgServiceSid, string? whatsappFrom, string? passkeysRelyingPartyId, string? passkeysRelyingPartyName, string? passkeysRelyingPartyOrigins, string? passkeysAuthenticatorAttachment, string? passkeysDiscoverableCredentials, string? passkeysUserVerification, bool? verifyEventSubscriptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -61628,7 +61628,7 @@ Update a specific Verification Service.
 ```csharp
 try
 {
-    var response = await client.VerifyV2ServiceApi.UpdateService4(sid,
+    var response = await client.VerifyV2ServiceApi.UpdateService2(sid,
         friendlyName,
         codeLength,
         lookupEnabled,

@@ -3,7 +3,7 @@ using System.IO;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace Twilio.Core.Request;
+namespace TwilioSdk.Core.Request;
 
 internal sealed class NonDisposingStream : Stream
 {

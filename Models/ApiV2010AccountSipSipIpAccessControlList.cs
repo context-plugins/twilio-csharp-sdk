@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ApiV2010AccountSipSipIpAccessControlList
 {

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Metrics related to Branded Calling bundled calls including CTIA for the report period.

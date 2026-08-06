@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2Webhook
 {
@@ -51,7 +51,7 @@ public sealed class VerifyV2Webhook
         WebhookEnumVersion? version,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Webhooks"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Webhooks"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -83,7 +83,7 @@ public sealed class VerifyV2Webhook
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Webhooks/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -111,7 +111,7 @@ public sealed class VerifyV2Webhook
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Webhooks/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -143,7 +143,7 @@ public sealed class VerifyV2Webhook
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Webhooks"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Webhooks"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -164,7 +164,7 @@ public sealed class VerifyV2Webhook
         WebhookEnumVersion? version,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Webhooks/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

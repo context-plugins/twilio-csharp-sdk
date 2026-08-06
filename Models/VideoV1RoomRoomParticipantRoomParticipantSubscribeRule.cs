@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record VideoV1RoomRoomParticipantRoomParticipantSubscribeRule
 {

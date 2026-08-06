@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class TaskrouterV1Task
 {
@@ -39,7 +39,7 @@ public sealed class TaskrouterV1Task
         string? taskQueueSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks"),
             [new TemplateParam("WorkspaceSid", workspaceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -64,7 +64,7 @@ public sealed class TaskrouterV1Task
         string? ifMatch,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("If-Match", ifMatch), new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -80,7 +80,7 @@ public sealed class TaskrouterV1Task
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -108,7 +108,7 @@ public sealed class TaskrouterV1Task
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks"),
             [new TemplateParam("WorkspaceSid", workspaceSid)],
             [new Param("Priority", priority),
                 new Param("AssignmentStatus", assignmentStatus),
@@ -143,7 +143,7 @@ public sealed class TaskrouterV1Task
         DateTimeOffset? virtualStartTime,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("If-Match", ifMatch), new HeaderParam("Idempotency-Key", Guid.NewGuid())],

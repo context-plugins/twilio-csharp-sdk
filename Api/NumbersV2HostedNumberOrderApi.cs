@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class NumbersV2HostedNumberOrderApi
 {
@@ -71,7 +71,7 @@ public sealed class NumbersV2HostedNumberOrderApi
         string? contactTitle,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/Orders"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/Orders"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -112,7 +112,7 @@ public sealed class NumbersV2HostedNumberOrderApi
     public Task DeleteHostedNumberOrder(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/Orders/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/Orders/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -138,7 +138,7 @@ public sealed class NumbersV2HostedNumberOrderApi
     public Task<NumbersV2HostedNumberOrder> FetchHostedNumberOrder(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/Orders/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/Orders/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -178,7 +178,7 @@ public sealed class NumbersV2HostedNumberOrderApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/Orders"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/Orders"),
             [],
             [new Param("Status", status),
                 new Param("SmsCapability", smsCapability),
@@ -217,7 +217,7 @@ public sealed class NumbersV2HostedNumberOrderApi
         string? verificationCallExtension,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/Orders/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/Orders/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

@@ -1,6 +1,6 @@
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Servers;
+namespace TwilioSdk.Servers;
 
 public class DefaultOptions
 {

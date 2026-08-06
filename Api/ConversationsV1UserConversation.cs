@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1UserConversation
 {
@@ -44,7 +44,7 @@ public sealed class ConversationsV1UserConversation
         string conversationSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations/{ConversationSid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations/{ConversationSid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("UserSid", userSid),
                 new TemplateParam("ConversationSid", conversationSid)],
@@ -74,7 +74,7 @@ public sealed class ConversationsV1UserConversation
         string conversationSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{UserSid}/Conversations/{ConversationSid}"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{UserSid}/Conversations/{ConversationSid}"),
             [new TemplateParam("UserSid", userSid), new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -104,7 +104,7 @@ public sealed class ConversationsV1UserConversation
         string conversationSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations/{ConversationSid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations/{ConversationSid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("UserSid", userSid),
                 new TemplateParam("ConversationSid", conversationSid)],
@@ -134,7 +134,7 @@ public sealed class ConversationsV1UserConversation
         string conversationSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{UserSid}/Conversations/{ConversationSid}"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{UserSid}/Conversations/{ConversationSid}"),
             [new TemplateParam("UserSid", userSid), new TemplateParam("ConversationSid", conversationSid)],
             [],
             [],
@@ -168,7 +168,7 @@ public sealed class ConversationsV1UserConversation
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("UserSid", userSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -200,7 +200,7 @@ public sealed class ConversationsV1UserConversation
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{UserSid}/Conversations"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{UserSid}/Conversations"),
             [new TemplateParam("UserSid", userSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -236,7 +236,7 @@ public sealed class ConversationsV1UserConversation
         int? lastReadMessageIndex,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations/{ConversationSid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Users/{UserSid}/Conversations/{ConversationSid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("UserSid", userSid),
                 new TemplateParam("ConversationSid", conversationSid)],
@@ -274,7 +274,7 @@ public sealed class ConversationsV1UserConversation
         int? lastReadMessageIndex,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Users/{UserSid}/Conversations/{ConversationSid}"),
+        _rawClient.Execute(_server.Default7("/v1/Users/{UserSid}/Conversations/{ConversationSid}"),
             [new TemplateParam("UserSid", userSid), new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

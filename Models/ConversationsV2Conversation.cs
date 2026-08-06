@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ConversationsV2Conversation
 {
@@ -30,7 +30,7 @@ public record ConversationsV2Conversation
     /// </summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("status")]
-    public Status? Status { get; init; }
+    public Status3? Status { get; init; }
 
     /// <summary>
     /// Conversation name.

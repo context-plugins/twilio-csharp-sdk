@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 /// <summary>
 /// A communication is the smallest unit of interaction within a conversation. Each communication represents a single event—such as an SMS message or a voice utterance.
@@ -44,7 +44,7 @@ public sealed class ConversationsV2CommunicationApi
         V2ConversationsCommunicationsRequest? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{ConversationSid}/Communications"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{ConversationSid}/Communications"),
             [new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -72,7 +72,7 @@ public sealed class ConversationsV2CommunicationApi
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{ConversationSid}/Communications/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{ConversationSid}/Communications/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -104,7 +104,7 @@ public sealed class ConversationsV2CommunicationApi
         int? pageSize = 50,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{ConversationSid}/Communications"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{ConversationSid}/Communications"),
             [new TemplateParam("ConversationSid", conversationSid)],
             [new Param("channelId", channelId), new Param("pageSize", pageSize), new Param("pageToken", pageToken)],
             [],

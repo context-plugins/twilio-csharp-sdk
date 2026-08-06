@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The piece of payment information that you wish the caller to enter. Must be one of <c>payment-card-number</c>, <c>expiration-date</c>, <c>security-code</c>, <c>postal-code</c>, <c>bank-routing-number</c>, <c>bank-account-number</c>, or their <c>-matcher</c> variants for input confirmation when <c>RequireMatchingInputs</c> is enabled.

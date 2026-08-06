@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Validation.Attributes;
+using TwilioSdk.Core.Validation.Attributes;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record StatusTimeouts1
 {

@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1Webhook
 {
@@ -55,7 +55,7 @@ public sealed class ConversationsV1Webhook
         int? configurationReplayAfter,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Webhooks"),
             [new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -103,7 +103,7 @@ public sealed class ConversationsV1Webhook
         int? configurationReplayAfter,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -137,7 +137,7 @@ public sealed class ConversationsV1Webhook
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Webhooks/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -167,7 +167,7 @@ public sealed class ConversationsV1Webhook
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("Sid", sid)],
@@ -190,7 +190,7 @@ public sealed class ConversationsV1Webhook
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     public Task<ConversationsV1ConfigurationConfigurationWebhook> FetchConfigurationWebhook(RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Webhooks"),
             [],
             [],
             [],
@@ -218,7 +218,7 @@ public sealed class ConversationsV1Webhook
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Webhooks/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -248,7 +248,7 @@ public sealed class ConversationsV1Webhook
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("Sid", sid)],
@@ -276,7 +276,7 @@ public sealed class ConversationsV1Webhook
     public Task<ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration> FetchServiceWebhookConfiguration(string chatServiceSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Configuration/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Configuration/Webhooks"),
             [new TemplateParam("ChatServiceSid", chatServiceSid)],
             [],
             [],
@@ -308,7 +308,7 @@ public sealed class ConversationsV1Webhook
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Webhooks"),
             [new TemplateParam("ConversationSid", conversationSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -342,7 +342,7 @@ public sealed class ConversationsV1Webhook
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("ConversationSid", conversationSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -373,7 +373,7 @@ public sealed class ConversationsV1Webhook
         ConfigurationWebhookEnumTarget? target,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Webhooks"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -415,7 +415,7 @@ public sealed class ConversationsV1Webhook
         string? configurationFlowSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Webhooks/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -459,7 +459,7 @@ public sealed class ConversationsV1Webhook
         string? configurationFlowSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Webhooks/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("Sid", sid)],
@@ -499,7 +499,7 @@ public sealed class ConversationsV1Webhook
         string? method,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Configuration/Webhooks"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Configuration/Webhooks"),
             [new TemplateParam("ChatServiceSid", chatServiceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

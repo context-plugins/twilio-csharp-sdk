@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.AnyOf;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.AnyOf;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1UsAppToPerson
 {
@@ -76,7 +76,7 @@ public sealed class MessagingV1UsAppToPerson
         string? termsAndConditionsUrl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p"),
             [new TemplateParam("MessagingServiceSid", messagingServiceSid)],
             [],
             [new HeaderParam("X-Twilio-Api-Version", xTwilioApiVersion),
@@ -119,7 +119,7 @@ public sealed class MessagingV1UsAppToPerson
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/{Sid}"),
             [new TemplateParam("MessagingServiceSid", messagingServiceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -146,7 +146,7 @@ public sealed class MessagingV1UsAppToPerson
         string? xTwilioApiVersion,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/{Sid}"),
             [new TemplateParam("MessagingServiceSid", messagingServiceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Api-Version", xTwilioApiVersion)],
@@ -177,7 +177,7 @@ public sealed class MessagingV1UsAppToPerson
         string? xTwilioApiVersion,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p"),
             [new TemplateParam("MessagingServiceSid", messagingServiceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [new HeaderParam("X-Twilio-Api-Version", xTwilioApiVersion)],
@@ -222,7 +222,7 @@ public sealed class MessagingV1UsAppToPerson
         string? termsAndConditionsUrl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/{Sid}"),
             [new TemplateParam("MessagingServiceSid", messagingServiceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Api-Version", xTwilioApiVersion),

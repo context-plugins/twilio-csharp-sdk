@@ -3,15 +3,15 @@ using System.Net.Http;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Logging;
 
-namespace Twilio;
+namespace TwilioSdk;
 
 public static class ServiceCollectionExtensions
 {
     extension(IServiceCollection services)
     {
-        public IServiceCollection AddTwilioClient(Action<TwilioClientOptions>? configure = null)
+        public IServiceCollection AddTwilioSdkClient(Action<TwilioSdkClientOptions>? configure = null)
         {
-            var options = new TwilioClientOptions();
+            var options = new TwilioSdkClientOptions();
             configure?.Invoke(options);
             services.AddHttpClient();
             services.AddSingleton(sp =>
@@ -23,7 +23,7 @@ public static class ServiceCollectionExtensions
                         };
                     var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
                     var httpClient = httpClientFactory.CreateClient();
-                    return new TwilioClient(httpClient, options);
+                    return new TwilioSdkClient(httpClient, options);
                 });
             return services;
         }

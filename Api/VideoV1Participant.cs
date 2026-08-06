@@ -2,17 +2,17 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Extensions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Extensions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VideoV1Participant
 {
@@ -40,7 +40,7 @@ public sealed class VideoV1Participant
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default14("/v1/Rooms/{RoomSid}/Participants/{Sid}"),
+        _rawClient.Execute(_server.Default6("/v1/Rooms/{RoomSid}/Participants/{Sid}"),
             [new TemplateParam("RoomSid", roomSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -77,7 +77,7 @@ public sealed class VideoV1Participant
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default14("/v1/Rooms/{RoomSid}/Participants"),
+        _rawClient.Execute(_server.Default6("/v1/Rooms/{RoomSid}/Participants"),
             [new TemplateParam("RoomSid", roomSid)],
             [new Param("Status", status),
                 new Param("Identity", identity),
@@ -110,7 +110,7 @@ public sealed class VideoV1Participant
         RoomParticipantEnumStatus? status,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default14("/v1/Rooms/{RoomSid}/Participants/{Sid}"),
+        _rawClient.Execute(_server.Default6("/v1/Rooms/{RoomSid}/Participants/{Sid}"),
             [new TemplateParam("RoomSid", roomSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class FlexV1ConfigurationApi
 {
@@ -36,7 +36,7 @@ public sealed class FlexV1ConfigurationApi
     public Task<FlexV1Configuration> FetchConfiguration3(string? uiVersion,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Configuration"),
+        _rawClient.Execute(_server.Default13("/v1/Configuration"),
             [],
             [new Param("UiVersion", uiVersion)],
             [],
@@ -59,7 +59,7 @@ public sealed class FlexV1ConfigurationApi
     public Task<FlexV1Configuration> UpdateConfiguration3(object? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Configuration"),
+        _rawClient.Execute(_server.Default13("/v1/Configuration"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

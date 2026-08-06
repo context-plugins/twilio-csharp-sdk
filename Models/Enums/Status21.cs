@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
-/// Status of the Sender ID Registration Application
+/// Current status of the operation.
 /// </summary>
 [JsonConverter(typeof(StringEnumConverter<Status21>))]
 public sealed record Status21 : StringEnum<Status21>
@@ -13,15 +13,15 @@ public sealed record Status21 : StringEnum<Status21>
     {
     }
 
-    public static readonly Status21 Draft = new("DRAFT");
+    public static readonly Status21 Pending = new("PENDING");
 
-    public static readonly Status21 PendingReview = new("PENDING_REVIEW");
+    public static readonly Status21 Running = new("RUNNING");
 
-    public static readonly Status21 InReview = new("IN_REVIEW");
+    public static readonly Status21 Cancelled = new("CANCELLED");
 
-    public static readonly Status21 TwilioApproved = new("TWILIO_APPROVED");
+    public static readonly Status21 Completed = new("COMPLETED");
 
-    public static readonly Status21 TwilioRejected = new("TWILIO_REJECTED");
+    public static readonly Status21 Failed = new("FAILED");
 
     public static Status21 FromValue(string value) => FromValueCore(value);
 }

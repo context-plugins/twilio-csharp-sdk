@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Percentage of calls made in each state.

@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// The flags that describe the phone number features.

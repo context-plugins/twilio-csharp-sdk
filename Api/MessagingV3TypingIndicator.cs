@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
-using Twilio.Models.OneOf;
+using TwilioSdk.Core;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
+using TwilioSdk.Models.OneOf;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 /// <summary>
 /// Send typing indicators to OTT channel recipients (WhatsApp, Apple Messages for Business).
@@ -43,7 +43,7 @@ public sealed class MessagingV3TypingIndicator
     public Task<V2IndicatorsTypingJsonResponse> CreateV3TypingIndicator(TypingIndicatorRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v3/Indicators/Typing.json"),
+        _rawClient.Execute(_server.Default1("/v3/Indicators/Typing.json"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

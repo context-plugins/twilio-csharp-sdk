@@ -1,15 +1,15 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1ParticipantConversationApi
 {
@@ -46,7 +46,7 @@ public sealed class ConversationsV1ParticipantConversationApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/ParticipantConversations"),
+        _rawClient.Execute(_server.Default7("/v1/ParticipantConversations"),
             [],
             [new Param("Identity", identity),
                 new Param("Address", address),
@@ -86,7 +86,7 @@ public sealed class ConversationsV1ParticipantConversationApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/ParticipantConversations"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/ParticipantConversations"),
             [new TemplateParam("ChatServiceSid", chatServiceSid)],
             [new Param("Identity", identity),
                 new Param("Address", address),

@@ -1,12 +1,11 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// <list type="bullet">
-///   <item><description>Payload for typing indicator request</description></item>
+///   <item><description>Payload for typing indicator request, Typing indicator request for WhatsApp channel. Requires a messageId from a recent inbound message.</description></item>
 /// </list>
 /// </summary>
 public record MessagingV2WhatsappTypingIndicator
@@ -15,7 +14,7 @@ public record MessagingV2WhatsappTypingIndicator
     /// Shared channel identifier
     /// </summary>
     [JsonPropertyName("channel")]
-    public required Channel7 Channel { get; init; }
+    public string Channel { get; } = "whatsapp";
 
     /// <summary>
     /// Message SID that identifies the conversation thread for the typing indicator. Must be a valid Twilio Message SID (SM*) or Media SID (MM*) from an existing WhatsApp conversation.

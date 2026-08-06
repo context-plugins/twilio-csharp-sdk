@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class NumbersV2AuthorizationDocumentApi
 {
@@ -51,7 +51,7 @@ public sealed class NumbersV2AuthorizationDocumentApi
         IReadOnlyList<string>? ccEmails,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/AuthorizationDocuments"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/AuthorizationDocuments"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -82,7 +82,7 @@ public sealed class NumbersV2AuthorizationDocumentApi
     public Task DeleteAuthorizationDocument(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/AuthorizationDocuments/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/AuthorizationDocuments/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -108,7 +108,7 @@ public sealed class NumbersV2AuthorizationDocumentApi
     public Task<NumbersV2AuthorizationDocument> FetchAuthorizationDocument(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/AuthorizationDocuments/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/AuthorizationDocuments/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -142,7 +142,7 @@ public sealed class NumbersV2AuthorizationDocumentApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/HostedNumber/AuthorizationDocuments"),
+        _rawClient.Execute(_server.Default5("/v2/HostedNumber/AuthorizationDocuments"),
             [],
             [new Param("Email", email),
                 new Param("Status", status),

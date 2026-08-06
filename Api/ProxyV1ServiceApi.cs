@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ProxyV1ServiceApi
 {
@@ -44,7 +44,7 @@ public sealed class ProxyV1ServiceApi
     /// <remarks>
     /// Create a new Service for Twilio Proxy
     /// </remarks>
-    public Task<ProxyV1Service> CreateService3(string uniqueName,
+    public Task<ProxyV1Service> CreateService4(string uniqueName,
         int? defaultTtl,
         string? callbackUrl,
         ServiceEnumGeoMatchLevel? geoMatchLevel,
@@ -54,7 +54,7 @@ public sealed class ProxyV1ServiceApi
         string? chatInstanceSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services"),
+        _rawClient.Execute(_server.Default10("/v1/Services"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -84,8 +84,8 @@ public sealed class ProxyV1ServiceApi
     /// <remarks>
     /// Delete a specific Service.
     /// </remarks>
-    public Task DeleteService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{Sid}"),
+    public Task DeleteService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
+        _rawClient.Execute(_server.Default10("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -108,10 +108,10 @@ public sealed class ProxyV1ServiceApi
     /// <remarks>
     /// Fetch a specific Service.
     /// </remarks>
-    public Task<ProxyV1Service> FetchService3(string sid,
+    public Task<ProxyV1Service> FetchService4(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -131,23 +131,23 @@ public sealed class ProxyV1ServiceApi
     /// <param name="pageToken">The page token. This is provided by the API.</param>
     /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
     /// <param name="ct">Cancellation token</param>
-    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse2"/> instance.</returns>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse3"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     /// <remarks>
     /// Retrieve a list of all Services for Twilio Proxy. A maximum of 100 records will be returned per page.
     /// </remarks>
-    public Task<ListServiceResponse2> ListService3(long? pageSize,
+    public Task<ListServiceResponse3> ListService4(long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services"),
+        _rawClient.Execute(_server.Default10("/v1/Services"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
             HttpMethod.Get,
             EmptyBody.Instance,
-            JsonResponse.Create<ListServiceResponse2>(),
+            JsonResponse.Create<ListServiceResponse3>(),
             RawErrorResponse.Instance,
             [_auth.AccountSidAuthToken],
             requestOptions,
@@ -172,7 +172,7 @@ public sealed class ProxyV1ServiceApi
     /// <remarks>
     /// Update a specific Service.
     /// </remarks>
-    public Task<ProxyV1Service> UpdateService2(string sid,
+    public Task<ProxyV1Service> UpdateService3(string sid,
         string? uniqueName,
         int? defaultTtl,
         string? callbackUrl,
@@ -183,7 +183,7 @@ public sealed class ProxyV1ServiceApi
         string? chatInstanceSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default8("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default10("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

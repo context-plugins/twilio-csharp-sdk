@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The status of the Engagement. Can be: <c>active</c> or <c>ended</c>., The status of the Execution. Can be: <c>active</c> or <c>ended</c>.

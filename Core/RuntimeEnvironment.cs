@@ -1,6 +1,6 @@
 using System.Runtime.InteropServices;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 internal static class RuntimeEnvironment
 {

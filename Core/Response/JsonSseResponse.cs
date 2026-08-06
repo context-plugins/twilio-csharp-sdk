@@ -7,9 +7,9 @@ using System.Text.Json;
 using System.Text.Json.Serialization;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core.Exceptions;
+using TwilioSdk.Core.Exceptions;
 
-namespace Twilio.Core.Response;
+namespace TwilioSdk.Core.Response;
 
 internal sealed class JsonSseResponse<TResponse> : IResponse<IAsyncEnumerable<TResponse>>
 {

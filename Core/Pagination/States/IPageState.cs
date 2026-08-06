@@ -1,6 +1,6 @@
 using System.Net.Http.Headers;
 
-namespace Twilio.Core.Pagination.States;
+namespace TwilioSdk.Core.Pagination.States;
 
 internal interface IPageState<in TResponse, out TState>
 {

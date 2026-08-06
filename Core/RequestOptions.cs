@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 public sealed record RequestOptions
 {

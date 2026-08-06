@@ -5,9 +5,9 @@ using System.Linq;
 using System.Net.Http;
 using System.Net.Http.Headers;
 using System.Net.Http.Json;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Core.Request;
+namespace TwilioSdk.Core.Request;
 
 internal sealed class FormRequest : IRequest
 {

@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Core.Request;
+namespace TwilioSdk.Core.Request;
 
 internal sealed class FormUrlEncodedRequest : IRequest
 {

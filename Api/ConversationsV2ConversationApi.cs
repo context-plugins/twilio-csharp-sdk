@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 /// <summary>
 /// A conversation is a record of interactions between participants. It's the container for all communications that occur during an interaction, including voice calls, SMS messages, and other supported channels.
@@ -44,7 +44,7 @@ public sealed class ConversationsV2ConversationApi
     public Task<ConversationsV2Conversation> CreateConversationWithConfig(V2ConversationsRequest? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -73,7 +73,7 @@ public sealed class ConversationsV2ConversationApi
         string? idempotencyKey,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", idempotencyKey)],
@@ -99,7 +99,7 @@ public sealed class ConversationsV2ConversationApi
     public Task<ConversationsV2Conversation> FetchConversation2(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -125,13 +125,13 @@ public sealed class ConversationsV2ConversationApi
     /// <remarks>
     /// Retrieve a list of Conversations.
     /// </remarks>
-    public Task<V2ConversationsResponse> ListConversationByAccount(IReadOnlyList<Status3>? status,
+    public Task<V2ConversationsResponse> ListConversationByAccount(IReadOnlyList<Status31>? status,
         string? channelId,
         string? pageToken,
         int? pageSize = 50,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations"),
             [],
             [new Param("status", status),
                 new Param("channelId", channelId),
@@ -162,7 +162,7 @@ public sealed class ConversationsV2ConversationApi
         V2ConversationsRequest2? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -190,7 +190,7 @@ public sealed class ConversationsV2ConversationApi
         V2ConversationsRequest1? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

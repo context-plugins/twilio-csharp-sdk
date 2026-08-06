@@ -3,17 +3,17 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Extensions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Extensions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class InsightsV1Room
 {
@@ -42,7 +42,7 @@ public sealed class InsightsV1Room
     public Task<InsightsV1VideoRoomSummary> FetchVideoRoomSummary(string roomSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v1/Video/Rooms/{RoomSid}"),
+        _rawClient.Execute(_server.Default14("/v1/Video/Rooms/{RoomSid}"),
             [new TemplateParam("RoomSid", roomSid)],
             [],
             [],
@@ -82,7 +82,7 @@ public sealed class InsightsV1Room
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v1/Video/Rooms"),
+        _rawClient.Execute(_server.Default14("/v1/Video/Rooms"),
             [],
             [new Param("RoomType", roomType),
                 new Param("Codec", codec),

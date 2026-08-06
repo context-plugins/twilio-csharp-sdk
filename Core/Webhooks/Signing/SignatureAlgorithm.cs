@@ -1,6 +1,6 @@
 using System.Security.Cryptography;
 
-namespace Twilio.Core.Webhooks.Signing;
+namespace TwilioSdk.Core.Webhooks.Signing;
 
 internal abstract record SignatureAlgorithm
 {

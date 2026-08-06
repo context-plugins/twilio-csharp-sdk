@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Network issues of calls for client type. This is indicative of local network issues.

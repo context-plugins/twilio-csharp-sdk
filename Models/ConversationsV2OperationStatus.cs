@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Core.Validation;
-using Twilio.Core.Validation.Attributes;
-using Twilio.Models.Enums;
+using TwilioSdk.Core.Validation;
+using TwilioSdk.Core.Validation.Attributes;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Status of a long-running operation.
@@ -22,7 +22,7 @@ public record ConversationsV2OperationStatus
     /// Current status of the operation.
     /// </summary>
     [JsonPropertyName("status")]
-    public required Status2 Status { get; init; }
+    public required Status21 Status { get; init; }
 
     /// <summary>
     /// Timestamp when the operation was created.

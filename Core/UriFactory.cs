@@ -1,8 +1,8 @@
 using System;
 using System.Collections.Generic;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 internal sealed class UriFactory
 {

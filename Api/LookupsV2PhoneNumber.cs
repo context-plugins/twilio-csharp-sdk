@@ -1,15 +1,15 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class LookupsV2PhoneNumber
 {
@@ -50,7 +50,7 @@ public sealed class LookupsV2PhoneNumber
     /// <remarks>
     /// The Lookup API allows you to query information on a phone number so that you can make a trusted interaction with your user
     /// </remarks>
-    public Task<LookupResponse> FetchPhoneNumber2(string phoneNumber,
+    public Task<LookupResponse> FetchPhoneNumber3(string phoneNumber,
         string? fields,
         string? countryCode,
         string? firstName,
@@ -68,7 +68,7 @@ public sealed class LookupsV2PhoneNumber
         string? partnerSubId,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/PhoneNumbers/{PhoneNumber}"),
+        _rawClient.Execute(_server.Default4("/v2/PhoneNumbers/{PhoneNumber}"),
             [new TemplateParam("PhoneNumber", phoneNumber)],
             [new Param("Fields", fields),
                 new Param("CountryCode", countryCode),

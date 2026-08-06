@@ -1,6 +1,6 @@
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Servers;
+namespace TwilioSdk.Servers;
 
 public class Default14Options
 {
@@ -11,6 +11,6 @@ public class Default14Options
 
     public class ProductionOptions
     {
-        public string BaseUrl { get; set; } = "https://video.twilio.com";
+        public string BaseUrl { get; set; } = "https://insights.twilio.com";
     }
 }

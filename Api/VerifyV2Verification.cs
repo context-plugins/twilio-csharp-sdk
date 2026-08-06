@@ -2,17 +2,17 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2Verification
 {
@@ -77,7 +77,7 @@ public sealed class VerifyV2Verification
         string? tags,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Verifications"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Verifications"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -122,7 +122,7 @@ public sealed class VerifyV2Verification
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Verifications/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Verifications/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -152,7 +152,7 @@ public sealed class VerifyV2Verification
         VerificationEnumStatus status,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Verifications/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Verifications/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

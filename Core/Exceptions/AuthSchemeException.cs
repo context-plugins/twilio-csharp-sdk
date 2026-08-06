@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 
-namespace Twilio.Core.Exceptions;
+namespace TwilioSdk.Core.Exceptions;
 
 public sealed class AuthSchemeException : Exception
 {

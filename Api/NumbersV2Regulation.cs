@@ -1,16 +1,16 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class NumbersV2Regulation
 {
@@ -41,7 +41,7 @@ public sealed class NumbersV2Regulation
         bool? includeConstraints,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/RegulatoryCompliance/Regulations/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/RegulatoryCompliance/Regulations/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [new Param("IncludeConstraints", includeConstraints)],
             [],
@@ -79,7 +79,7 @@ public sealed class NumbersV2Regulation
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/RegulatoryCompliance/Regulations"),
+        _rawClient.Execute(_server.Default5("/v2/RegulatoryCompliance/Regulations"),
             [],
             [new Param("EndUserType", endUserType),
                 new Param("IsoCountry", isoCountry),

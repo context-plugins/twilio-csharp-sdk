@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ConversationsV2Participant
 {
@@ -36,7 +36,7 @@ public record ConversationsV2Participant
     /// </summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("type")]
-    public TypeModel? Type { get; init; }
+    public Type2? Type { get; init; }
 
     /// <summary>
     /// Profile ID. Note: This field is only resolved for <c>CUSTOMER</c> participant types, not for <c>HUMAN_AGENT</c> or <c>AI_AGENT</c> participants.

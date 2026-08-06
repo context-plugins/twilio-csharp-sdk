@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1AddressConfiguration
 {
@@ -63,7 +63,7 @@ public sealed class ConversationsV1AddressConfiguration
         string? addressCountry,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Addresses"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Addresses"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -100,7 +100,7 @@ public sealed class ConversationsV1AddressConfiguration
     public Task DeleteConfigurationAddress(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Addresses/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Addresses/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -126,7 +126,7 @@ public sealed class ConversationsV1AddressConfiguration
     public Task<ConversationsV1ConfigurationAddress> FetchConfigurationAddress(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Addresses/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Addresses/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -158,7 +158,7 @@ public sealed class ConversationsV1AddressConfiguration
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Addresses"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Addresses"),
             [],
             [new Param("Type", type),
                 new Param("PageSize", pageSize),
@@ -205,7 +205,7 @@ public sealed class ConversationsV1AddressConfiguration
         int? autoCreationStudioRetryCount,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Configuration/Addresses/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Configuration/Addresses/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

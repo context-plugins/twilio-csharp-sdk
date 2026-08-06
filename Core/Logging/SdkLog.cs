@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Text;
 using Microsoft.Extensions.Logging;
 
-namespace Twilio.Core.Logging;
+namespace TwilioSdk.Core.Logging;
 
 internal static partial class SdkLog
 {

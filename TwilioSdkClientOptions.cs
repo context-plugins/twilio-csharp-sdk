@@ -1,10 +1,10 @@
-using Twilio.Core.Authentication.Basic;
-using Twilio.Core.Configuration;
-using Twilio.Servers;
+using TwilioSdk.Core.Authentication.Basic;
+using TwilioSdk.Core.Configuration;
+using TwilioSdk.Servers;
 
-namespace Twilio;
+namespace TwilioSdk;
 
-public class TwilioClientOptions
+public class TwilioSdkClientOptions
 {
     public ServerEnvironment Environment { get; set; } = ServerEnvironment.Default();
     public RetryOptions Retry { get; set; } = RetryOptions.Default();

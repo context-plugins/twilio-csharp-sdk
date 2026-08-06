@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Net.Http;
-using Twilio.Core.Authentication;
-using Twilio.Core.Request;
+using TwilioSdk.Core.Authentication;
+using TwilioSdk.Core.Request;
 
-namespace Twilio.Core.Models;
+namespace TwilioSdk.Core.Models;
 
 internal sealed class ApiRequest
 {

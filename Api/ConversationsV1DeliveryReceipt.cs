@@ -1,15 +1,15 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1DeliveryReceipt
 {
@@ -42,7 +42,7 @@ public sealed class ConversationsV1DeliveryReceipt
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("MessageSid", messageSid),
                 new TemplateParam("Sid", sid)],
@@ -76,7 +76,7 @@ public sealed class ConversationsV1DeliveryReceipt
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("MessageSid", messageSid),
@@ -113,7 +113,7 @@ public sealed class ConversationsV1DeliveryReceipt
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("MessageSid", messageSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -149,7 +149,7 @@ public sealed class ConversationsV1DeliveryReceipt
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{MessageSid}/Receipts"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("MessageSid", messageSid)],

@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class SyncV1SyncListItem
 {
@@ -47,7 +47,7 @@ public sealed class SyncV1SyncListItem
         int? collectionTtl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("ListSid", listSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -79,7 +79,7 @@ public sealed class SyncV1SyncListItem
         string? ifMatch,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("ListSid", listSid),
                 new TemplateParam("Index", index)],
@@ -108,7 +108,7 @@ public sealed class SyncV1SyncListItem
         int index,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("ListSid", listSid),
                 new TemplateParam("Index", index)],
@@ -139,7 +139,7 @@ public sealed class SyncV1SyncListItem
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     public Task<ListSyncListItemResponse> ListSyncListItem(string serviceSid,
         string listSid,
-        ConversationMessageEnumOrderType? order,
+        ChallengeEnumListOrders? order,
         string? from,
         SyncListItemEnumQueryFromBoundType? bounds,
         long? pageSize,
@@ -147,7 +147,7 @@ public sealed class SyncV1SyncListItem
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("ListSid", listSid)],
             [new Param("Order", order),
                 new Param("From", from),
@@ -189,7 +189,7 @@ public sealed class SyncV1SyncListItem
         int? collectionTtl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Lists/{ListSid}/Items/{Index}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("ListSid", listSid),
                 new TemplateParam("Index", index)],

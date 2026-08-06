@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Extensions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Extensions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1Deactivations
 {
@@ -39,7 +39,7 @@ public sealed class MessagingV1Deactivations
     public Task FetchDeactivation(DateTimeOffset? date,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Deactivations"),
+        _rawClient.Execute(_server.Default1("/v1/Deactivations"),
             [],
             [new Param("Date", date?.ToDate())],
             [],

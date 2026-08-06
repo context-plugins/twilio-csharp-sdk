@@ -3,29 +3,29 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Api;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Logging;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
+using TwilioSdk.Api;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Logging;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
 
-namespace Twilio;
+namespace TwilioSdk;
 
 /// <summary>
-/// This is the public Twilio REST API., Manage configurations, conversations, participants, and communications. Create configurations to define capture rules and channel settings, then use conversations to group related communications., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the reference API for the rest-proxy server., Insights Domain V3 API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API.
+/// This is the public Twilio REST API., Manage configurations, conversations, participants, and communications. Create configurations to define capture rules and channel settings, then use conversations to group related communications., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the public Twilio REST API., This is the reference API for the rest-proxy server., Insights Domain V3 API.
 /// </summary>
-public sealed class TwilioClient
+public sealed class TwilioSdkClient
 {
     private readonly RawClient _rawClient;
     private readonly Server _server;
     private readonly AuthSchemes _auth;
 
-    public TwilioClient(HttpClient httpClient, TwilioClientOptions options)
+    public TwilioSdkClient(HttpClient httpClient, TwilioSdkClientOptions options)
     {
         _server = new Server(options.Environment, options.Server);
         var queryParameterFactory = new QueryParameterFactory([]);
@@ -33,14 +33,14 @@ public sealed class TwilioClient
         var urlFactory = new UriFactory(queryParameterFactory, templateParamsFactory);
         var httpStatusPolicy = new HttpStatusPolicy([]);
         var headersFactory =
-            new HeadersFactory([new HeaderParam("User-Agent", "TwilioClient/1.0.0 CSharp"),
+            new HeadersFactory([new HeaderParam("User-Agent", "TwilioSdkClient/1.0.0 CSharp"),
                     new HeaderParam("X-APIMatic-Lang", "CSharp"),
                     new HeaderParam("X-APIMatic-Package-Version", "1.0.0"),
                     new HeaderParam("X-APIMatic-Gen-Version", "4.0.0"),
                     new HeaderParam("X-APIMatic-OS", RuntimeEnvironment.Os),
                     new HeaderParam("X-APIMatic-Runtime", RuntimeEnvironment.Runtime)]);
         var resiliencePipelineFactory = new ResiliencePipelineFactory(options.Retry);
-        var httpLogger = new HttpLogger(options.Logging, "TwilioClient");
+        var httpLogger = new HttpLogger(options.Logging, "TwilioSdkClient");
         _rawClient =
             new RawClient(httpClient, urlFactory, httpStatusPolicy, headersFactory, resiliencePipelineFactory, httpLogger);
         _auth = new AuthSchemes(options);
@@ -1073,7 +1073,7 @@ public sealed class TwilioClient
     public Task<LookupResponse1> CreateBulkLookup(LookupRequest? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/batch/query"),
+        _rawClient.Execute(_server.Default4("/v2/batch/query"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1103,7 +1103,7 @@ public sealed class TwilioClient
         OverridesRequest? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
+        _rawClient.Execute(_server.Default4("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
             [new TemplateParam("Field", field), new TemplateParam("PhoneNumber", phoneNumber)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1131,7 +1131,7 @@ public sealed class TwilioClient
         string phoneNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
+        _rawClient.Execute(_server.Default4("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
             [new TemplateParam("Field", field), new TemplateParam("PhoneNumber", phoneNumber)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1156,7 +1156,7 @@ public sealed class TwilioClient
         string bucket,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}"),
+        _rawClient.Execute(_server.Default4("/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}"),
             [new TemplateParam("Field", field), new TemplateParam("Bucket", bucket)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1183,7 +1183,7 @@ public sealed class TwilioClient
     public Task<RateLimitListResponse> FetchLookupAccountRateLimits(IReadOnlyList<string>? fields,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/RateLimits"),
+        _rawClient.Execute(_server.Default4("/v2/RateLimits"),
             [],
             [new Param("Fields", fields)],
             [],
@@ -1211,7 +1211,7 @@ public sealed class TwilioClient
         string phoneNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
+        _rawClient.Execute(_server.Default4("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
             [new TemplateParam("Field", field), new TemplateParam("PhoneNumber", phoneNumber)],
             [],
             [],
@@ -1236,7 +1236,7 @@ public sealed class TwilioClient
         string bucket,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}"),
+        _rawClient.Execute(_server.Default4("/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}"),
             [new TemplateParam("Field", field), new TemplateParam("Bucket", bucket)],
             [],
             [],
@@ -1264,7 +1264,7 @@ public sealed class TwilioClient
         ApprovePasskeysChallengeRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Passkeys/ApproveChallenge"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Passkeys/ApproveChallenge"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1294,7 +1294,7 @@ public sealed class TwilioClient
         OverridesRequest? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
+        _rawClient.Execute(_server.Default4("/v2/PhoneNumbers/{PhoneNumber}/Overrides/{Field}"),
             [new TemplateParam("Field", field), new TemplateParam("PhoneNumber", phoneNumber)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1321,7 +1321,7 @@ public sealed class TwilioClient
         RateLimitRequest? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}"),
+        _rawClient.Execute(_server.Default4("/v2/RateLimits/Fields/{Field}/Bucket/{Bucket}"),
             [new TemplateParam("Field", field), new TemplateParam("Bucket", bucket)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -1349,7 +1349,7 @@ public sealed class TwilioClient
         VerifyPasskeysFactorRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Passkeys/VerifyFactor"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Passkeys/VerifyFactor"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record InsightsQueryResponse
 {
@@ -26,5 +26,5 @@ public record InsightsQueryResponse
     /// </summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("meta")]
-    public PaginationMeta? Meta { get; init; }
+    public PaginationMeta1? Meta { get; init; }
 }

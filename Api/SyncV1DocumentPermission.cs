@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class SyncV1DocumentPermission
 {
@@ -43,7 +43,7 @@ public sealed class SyncV1DocumentPermission
         string identity,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("DocumentSid", documentSid),
                 new TemplateParam("Identity", identity)],
@@ -75,7 +75,7 @@ public sealed class SyncV1DocumentPermission
         string identity,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("DocumentSid", documentSid),
                 new TemplateParam("Identity", identity)],
@@ -111,7 +111,7 @@ public sealed class SyncV1DocumentPermission
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("DocumentSid", documentSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -147,7 +147,7 @@ public sealed class SyncV1DocumentPermission
         bool manage,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Documents/{DocumentSid}/Permissions/{Identity}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("DocumentSid", documentSid),
                 new TemplateParam("Identity", identity)],

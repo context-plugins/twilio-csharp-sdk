@@ -1,15 +1,15 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1UsAppToPersonUsecase
 {
@@ -37,7 +37,7 @@ public sealed class MessagingV1UsAppToPersonUsecase
         string? brandRegistrationSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/Usecases"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{MessagingServiceSid}/Compliance/Usa2p/Usecases"),
             [new TemplateParam("MessagingServiceSid", messagingServiceSid)],
             [new Param("BrandRegistrationSid", brandRegistrationSid)],
             [],

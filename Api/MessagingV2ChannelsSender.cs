@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV2ChannelsSender
 {
@@ -39,7 +39,7 @@ public sealed class MessagingV2ChannelsSender
     public Task<MessagingV2ChannelsSenderResponse> CreateChannelsSender(MessagingV2ChannelsSenderRequestsCreate body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v2/Channels/Senders"),
+        _rawClient.Execute(_server.Default1("/v2/Channels/Senders"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -65,7 +65,7 @@ public sealed class MessagingV2ChannelsSender
     public Task DeleteChannelsSender(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v2/Channels/Senders/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v2/Channels/Senders/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -91,7 +91,7 @@ public sealed class MessagingV2ChannelsSender
     public Task<MessagingV2ChannelsSenderResponse> FetchChannelsSender(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v2/Channels/Senders/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v2/Channels/Senders/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -123,7 +123,7 @@ public sealed class MessagingV2ChannelsSender
         long? pageSize = 50L,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v2/Channels/Senders"),
+        _rawClient.Execute(_server.Default1("/v2/Channels/Senders"),
             [],
             [new Param("Channel", channel),
                 new Param("PageSize", pageSize),
@@ -154,7 +154,7 @@ public sealed class MessagingV2ChannelsSender
         MessagingV2ChannelsSenderRequestsUpdate? body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v2/Channels/Senders/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v2/Channels/Senders/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

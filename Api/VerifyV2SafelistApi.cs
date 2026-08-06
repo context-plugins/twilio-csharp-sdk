@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2SafelistApi
 {
@@ -39,7 +39,7 @@ public sealed class VerifyV2SafelistApi
     public Task<VerifyV2Safelist> CreateSafelist(string phoneNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/SafeList/Numbers"),
+        _rawClient.Execute(_server.Default3("/v2/SafeList/Numbers"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -65,7 +65,7 @@ public sealed class VerifyV2SafelistApi
     public Task DeleteSafelist(string phoneNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/SafeList/Numbers/{PhoneNumber}"),
+        _rawClient.Execute(_server.Default3("/v2/SafeList/Numbers/{PhoneNumber}"),
             [new TemplateParam("PhoneNumber", phoneNumber)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -91,7 +91,7 @@ public sealed class VerifyV2SafelistApi
     public Task<VerifyV2Safelist> FetchSafelist(string phoneNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/SafeList/Numbers/{PhoneNumber}"),
+        _rawClient.Execute(_server.Default3("/v2/SafeList/Numbers/{PhoneNumber}"),
             [new TemplateParam("PhoneNumber", phoneNumber)],
             [],
             [],

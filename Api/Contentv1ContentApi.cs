@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class Contentv1ContentApi
 {
@@ -39,7 +39,7 @@ public sealed class Contentv1ContentApi
     public Task<ContentV1Content> CreateContent(ContentCreateRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default1("/v1/Content"),
+        _rawClient.Execute(_server.Default2("/v1/Content"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -63,7 +63,7 @@ public sealed class Contentv1ContentApi
     /// Deletes a Content resource
     /// </remarks>
     public Task DeleteContent(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default1("/v1/Content/{Sid}"),
+        _rawClient.Execute(_server.Default2("/v1/Content/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -89,7 +89,7 @@ public sealed class Contentv1ContentApi
     public Task<ContentV1Content> FetchContent(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default1("/v1/Content/{Sid}"),
+        _rawClient.Execute(_server.Default2("/v1/Content/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -119,7 +119,7 @@ public sealed class Contentv1ContentApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default1("/v1/Content"),
+        _rawClient.Execute(_server.Default2("/v1/Content"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -147,7 +147,7 @@ public sealed class Contentv1ContentApi
         ContentUpdateRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default1("/v1/Content/{Sid}"),
+        _rawClient.Execute(_server.Default2("/v1/Content/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

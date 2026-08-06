@@ -1,8 +1,11 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
+/// <summary>
+/// Conversation status.
+/// </summary>
 [JsonConverter(typeof(StringEnumConverter<Status3>))]
 public sealed record Status3 : StringEnum<Status3>
 {

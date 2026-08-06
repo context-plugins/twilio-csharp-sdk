@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class TaskrouterV1WorkerChannel
 {
@@ -30,7 +30,7 @@ public sealed class TaskrouterV1WorkerChannel
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Workers/{WorkerSid}/Channels/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Workers/{WorkerSid}/Channels/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid),
                 new TemplateParam("WorkerSid", workerSid),
                 new TemplateParam("Sid", sid)],
@@ -51,7 +51,7 @@ public sealed class TaskrouterV1WorkerChannel
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Workers/{WorkerSid}/Channels"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Workers/{WorkerSid}/Channels"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("WorkerSid", workerSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -70,7 +70,7 @@ public sealed class TaskrouterV1WorkerChannel
         bool? available,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Workers/{WorkerSid}/Channels/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Workers/{WorkerSid}/Channels/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid),
                 new TemplateParam("WorkerSid", workerSid),
                 new TemplateParam("Sid", sid)],

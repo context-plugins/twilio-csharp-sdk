@@ -1,8 +1,14 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
+/// <summary>
+/// Current status of the Action.
+/// - PENDING: Action accepted, awaiting downstream confirmation
+/// - COMPLETED: Downstream backend confirmed the action
+/// - FAILED: Downstream backend reported a failure
+/// </summary>
 [JsonConverter(typeof(StringEnumConverter<Status11>))]
 public sealed record Status11 : StringEnum<Status11>
 {
@@ -10,9 +16,11 @@ public sealed record Status11 : StringEnum<Status11>
     {
     }
 
-    public static readonly Status11 Live = new("LIVE");
+    public static readonly Status11 Pending = new("PENDING");
 
-    public static readonly Status11 NotLive = new("NOT_LIVE");
+    public static readonly Status11 Completed = new("COMPLETED");
+
+    public static readonly Status11 Failed = new("FAILED");
 
     public static Status11 FromValue(string value) => FromValueCore(value);
 }

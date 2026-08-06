@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record SenderIdRegistration
 {
@@ -27,7 +27,7 @@ public record SenderIdRegistration
     /// Status of the Sender ID Registration Application
     /// </summary>
     [JsonPropertyName("status")]
-    public required Status21 Status { get; init; }
+    public required Status2 Status { get; init; }
 
     /// <summary>
     /// List of Sender ID Registration information

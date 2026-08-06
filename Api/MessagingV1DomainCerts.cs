@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1DomainCerts
 {
@@ -28,7 +28,7 @@ public sealed class MessagingV1DomainCerts
     public Task DeleteDomainCertV4(string domainSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/LinkShortening/Domains/{DomainSid}/Certificate"),
+        _rawClient.Execute(_server.Default1("/v1/LinkShortening/Domains/{DomainSid}/Certificate"),
             [new TemplateParam("DomainSid", domainSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -43,7 +43,7 @@ public sealed class MessagingV1DomainCerts
     public Task<MessagingV1DomainCertV4> FetchDomainCertV4(string domainSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/LinkShortening/Domains/{DomainSid}/Certificate"),
+        _rawClient.Execute(_server.Default1("/v1/LinkShortening/Domains/{DomainSid}/Certificate"),
             [new TemplateParam("DomainSid", domainSid)],
             [],
             [],
@@ -59,7 +59,7 @@ public sealed class MessagingV1DomainCerts
         string tlsCert,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/LinkShortening/Domains/{DomainSid}/Certificate"),
+        _rawClient.Execute(_server.Default1("/v1/LinkShortening/Domains/{DomainSid}/Certificate"),
             [new TemplateParam("DomainSid", domainSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

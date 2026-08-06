@@ -2,15 +2,15 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class FlexV1InsightsSegmentsApi
 {
@@ -49,7 +49,7 @@ public sealed class FlexV1InsightsSegmentsApi
         string? authorization,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default3("/v1/Insights/Segments"),
+        _rawClient.Execute(_server.Default13("/v1/Insights/Segments"),
             [],
             [new Param("SegmentId", segmentId),
                 new Param("ReservationId", reservationId),

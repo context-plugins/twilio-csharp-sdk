@@ -6,17 +6,17 @@ using System.Threading;
 using System.Threading.Tasks;
 using Polly;
 using Polly.Timeout;
-using Twilio.Core.Authentication;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Extensions;
-using Twilio.Core.Logging;
-using Twilio.Core.Models;
-using Twilio.Core.Pagination;
-using Twilio.Core.Pagination.States;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
+using TwilioSdk.Core.Authentication;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Extensions;
+using TwilioSdk.Core.Logging;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Pagination;
+using TwilioSdk.Core.Pagination.States;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 internal sealed class RawClient
 {
@@ -105,8 +105,7 @@ internal sealed class RawClient
     {
         var pages = ExecutePagedResult(initialState, requestFactory, itemsSelector, response,
             requestOptions, cancellationToken);
-        return new Pageable<TResponse, TItem>(ThrowOnError(pages.AsPages(cancellationToken), cancellationToken),
-            itemsSelector);
+        return new Pageable<TResponse, TItem>(ThrowOnError(pages.AsPages(cancellationToken), cancellationToken), itemsSelector);
 
         static async IAsyncEnumerable<TResponse> ThrowOnError(
             IAsyncEnumerable<ApiResult<TResponse, TError>> pages,
@@ -152,7 +151,7 @@ internal sealed class RawClient
                     yield break;
 
                 var next = state.Next(page, result.Headers);
-                if (next == null)
+                if (next is null)
                     yield break;
 
                 state = next;

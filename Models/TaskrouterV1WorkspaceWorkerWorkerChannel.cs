@@ -1,10 +1,10 @@
 using System;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using Twilio.Core.Validation;
-using Twilio.Core.Validation.Attributes;
+using TwilioSdk.Core.Validation;
+using TwilioSdk.Core.Validation.Attributes;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record TaskrouterV1WorkspaceWorkerWorkerChannel
 {

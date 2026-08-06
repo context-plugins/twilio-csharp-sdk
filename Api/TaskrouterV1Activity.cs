@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class TaskrouterV1Activity
 {
@@ -30,7 +30,7 @@ public sealed class TaskrouterV1Activity
         bool? available,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Activities"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Activities"),
             [new TemplateParam("WorkspaceSid", workspaceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -47,7 +47,7 @@ public sealed class TaskrouterV1Activity
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Activities/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Activities/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -63,7 +63,7 @@ public sealed class TaskrouterV1Activity
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Activities/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Activities/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -83,7 +83,7 @@ public sealed class TaskrouterV1Activity
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Activities"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Activities"),
             [new TemplateParam("WorkspaceSid", workspaceSid)],
             [new Param("FriendlyName", friendlyName),
                 new Param("Available", available),
@@ -104,7 +104,7 @@ public sealed class TaskrouterV1Activity
         string? friendlyName,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Activities/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Activities/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1ServiceApi
 {
@@ -49,7 +49,7 @@ public sealed class MessagingV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="MessagingV1Service"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<MessagingV1Service> CreateService2(string friendlyName,
+    public Task<MessagingV1Service> CreateService(string friendlyName,
         string? inboundRequestUrl,
         AmdStatusCallbackMethod? inboundMethod,
         string? fallbackUrl,
@@ -67,7 +67,7 @@ public sealed class MessagingV1ServiceApi
         bool? useInboundWebhookOnNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services"),
+        _rawClient.Execute(_server.Default1("/v1/Services"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -102,8 +102,8 @@ public sealed class MessagingV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task DeleteService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{Sid}"),
+    public Task DeleteService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
+        _rawClient.Execute(_server.Default1("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -123,10 +123,10 @@ public sealed class MessagingV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="MessagingV1Service"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<MessagingV1Service> FetchService2(string sid,
+    public Task<MessagingV1Service> FetchService(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -146,20 +146,20 @@ public sealed class MessagingV1ServiceApi
     /// <param name="pageToken">The page token. This is provided by the API.</param>
     /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
     /// <param name="ct">Cancellation token</param>
-    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse1"/> instance.</returns>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<ListServiceResponse1> ListService2(long? pageSize,
+    public Task<ListServiceResponse> ListService(long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services"),
+        _rawClient.Execute(_server.Default1("/v1/Services"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
             HttpMethod.Get,
             EmptyBody.Instance,
-            JsonResponse.Create<ListServiceResponse1>(),
+            JsonResponse.Create<ListServiceResponse>(),
             RawErrorResponse.Instance,
             [_auth.AccountSidAuthToken],
             requestOptions,
@@ -208,7 +208,7 @@ public sealed class MessagingV1ServiceApi
         bool? useInboundWebhookOnNumber,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

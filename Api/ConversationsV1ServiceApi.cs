@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1ServiceApi
 {
@@ -36,10 +36,10 @@ public sealed class ConversationsV1ServiceApi
     /// <remarks>
     /// Create a new conversation service on your account
     /// </remarks>
-    public Task<ConversationsV1Service> CreateService(string friendlyName,
+    public Task<ConversationsV1Service> CreateService3(string friendlyName,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services"),
+        _rawClient.Execute(_server.Default7("/v1/Services"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -62,8 +62,8 @@ public sealed class ConversationsV1ServiceApi
     /// <remarks>
     /// Remove a conversation service with all its nested resources from your account
     /// </remarks>
-    public Task DeleteService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{Sid}"),
+    public Task DeleteService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
+        _rawClient.Execute(_server.Default7("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -86,10 +86,10 @@ public sealed class ConversationsV1ServiceApi
     /// <remarks>
     /// Fetch a conversation service from your account
     /// </remarks>
-    public Task<ConversationsV1Service> FetchService(string sid,
+    public Task<ConversationsV1Service> FetchService3(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -109,23 +109,23 @@ public sealed class ConversationsV1ServiceApi
     /// <param name="pageToken">The page token. This is provided by the API.</param>
     /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
     /// <param name="ct">Cancellation token</param>
-    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse"/> instance.</returns>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse2"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     /// <remarks>
     /// Retrieve a list of all conversation services on your account
     /// </remarks>
-    public Task<ListServiceResponse> ListService(long? pageSize,
+    public Task<ListServiceResponse2> ListService3(long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services"),
+        _rawClient.Execute(_server.Default7("/v1/Services"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
             HttpMethod.Get,
             EmptyBody.Instance,
-            JsonResponse.Create<ListServiceResponse>(),
+            JsonResponse.Create<ListServiceResponse2>(),
             RawErrorResponse.Instance,
             [_auth.AccountSidAuthToken],
             requestOptions,

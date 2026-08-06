@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class TaskrouterV1TaskReservation
 {
@@ -42,7 +42,7 @@ public sealed class TaskrouterV1TaskReservation
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks/{TaskSid}/Reservations/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks/{TaskSid}/Reservations/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid),
                 new TemplateParam("TaskSid", taskSid),
                 new TemplateParam("Sid", sid)],
@@ -79,7 +79,7 @@ public sealed class TaskrouterV1TaskReservation
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks/{TaskSid}/Reservations"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks/{TaskSid}/Reservations"),
             [new TemplateParam("WorkspaceSid", workspaceSid), new TemplateParam("TaskSid", taskSid)],
             [new Param("ReservationStatus", reservationStatus),
                 new Param("WorkerSid", workerSid),
@@ -220,7 +220,7 @@ public sealed class TaskrouterV1TaskReservation
         string? jitterBufferSize,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{WorkspaceSid}/Tasks/{TaskSid}/Reservations/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{WorkspaceSid}/Tasks/{TaskSid}/Reservations/{Sid}"),
             [new TemplateParam("WorkspaceSid", workspaceSid),
                 new TemplateParam("TaskSid", taskSid),
                 new TemplateParam("Sid", sid)],

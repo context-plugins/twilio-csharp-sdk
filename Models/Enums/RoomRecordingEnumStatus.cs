@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The status of the recording. Can be: <c>processing</c>, <c>completed</c>, or <c>deleted</c>. <c>processing</c> indicates the Recording is still being captured. <c>completed</c> indicates the Recording has been captured and is now available for download. <c>deleted</c> means the recording media has been deleted from the system, but its metadata is still available for historical purposes.

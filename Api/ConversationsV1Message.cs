@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class ConversationsV1Message
 {
@@ -60,7 +60,7 @@ public sealed class ConversationsV1Message
         string? subject,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages"),
             [new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -117,7 +117,7 @@ public sealed class ConversationsV1Message
         string? subject,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("ConversationSid", conversationSid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -156,7 +156,7 @@ public sealed class ConversationsV1Message
         Confirmation? xTwilioWebhookEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -189,7 +189,7 @@ public sealed class ConversationsV1Message
         Confirmation? xTwilioWebhookEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("Sid", sid)],
@@ -220,7 +220,7 @@ public sealed class ConversationsV1Message
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -250,7 +250,7 @@ public sealed class ConversationsV1Message
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("Sid", sid)],
@@ -280,13 +280,13 @@ public sealed class ConversationsV1Message
     /// Retrieve a list of all messages in the conversation
     /// </remarks>
     public Task<ListConversationMessageResponse> ListConversationMessage(string conversationSid,
-        ConversationMessageEnumOrderType? order,
+        ChallengeEnumListOrders? order,
         long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages"),
             [new TemplateParam("ConversationSid", conversationSid)],
             [new Param("Order", order),
                 new Param("PageSize", pageSize),
@@ -319,13 +319,13 @@ public sealed class ConversationsV1Message
     /// </remarks>
     public Task<ListServiceConversationMessageResponse> ListServiceConversationMessage(string chatServiceSid,
         string conversationSid,
-        ServiceConversationMessageEnumOrderType? order,
+        ChallengeEnumListOrders? order,
         long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages"),
             [new TemplateParam("ChatServiceSid", chatServiceSid), new TemplateParam("ConversationSid", conversationSid)],
             [new Param("Order", order),
                 new Param("PageSize", pageSize),
@@ -370,7 +370,7 @@ public sealed class ConversationsV1Message
         string? subject,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Conversations/{ConversationSid}/Messages/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Conversations/{ConversationSid}/Messages/{Sid}"),
             [new TemplateParam("ConversationSid", conversationSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("X-Twilio-Webhook-Enabled", xTwilioWebhookEnabled),
@@ -420,7 +420,7 @@ public sealed class ConversationsV1Message
         string? subject,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{Sid}"),
+        _rawClient.Execute(_server.Default7("/v1/Services/{ChatServiceSid}/Conversations/{ConversationSid}/Messages/{Sid}"),
             [new TemplateParam("ChatServiceSid", chatServiceSid),
                 new TemplateParam("ConversationSid", conversationSid),
                 new TemplateParam("Sid", sid)],

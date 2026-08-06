@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
-/// Conversation status.
+/// The status of the country for the sender Id
 /// </summary>
 [JsonConverter(typeof(StringEnumConverter<Status>))]
 public sealed record Status : StringEnum<Status>
@@ -13,11 +13,9 @@ public sealed record Status : StringEnum<Status>
     {
     }
 
-    public static readonly Status Active = new("ACTIVE");
+    public static readonly Status Live = new("LIVE");
 
-    public static readonly Status Inactive = new("INACTIVE");
-
-    public static readonly Status Closed = new("CLOSED");
+    public static readonly Status NotLive = new("NOT_LIVE");
 
     public static Status FromValue(string value) => FromValueCore(value);
 }

@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class NumbersV2Evaluation
 {
@@ -39,7 +39,7 @@ public sealed class NumbersV2Evaluation
     public Task<NumbersV2RegulatoryComplianceBundleEvaluation> CreateEvaluation(string bundleSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations"),
+        _rawClient.Execute(_server.Default5("/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations"),
             [new TemplateParam("BundleSid", bundleSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -67,7 +67,7 @@ public sealed class NumbersV2Evaluation
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations/{Sid}"),
+        _rawClient.Execute(_server.Default5("/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations/{Sid}"),
             [new TemplateParam("BundleSid", bundleSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -99,7 +99,7 @@ public sealed class NumbersV2Evaluation
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default7("/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations"),
+        _rawClient.Execute(_server.Default5("/v2/RegulatoryCompliance/Bundles/{BundleSid}/Evaluations"),
             [new TemplateParam("BundleSid", bundleSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],

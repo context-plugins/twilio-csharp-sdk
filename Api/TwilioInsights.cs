@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 /// <summary>
 /// Twilio Insights API.
@@ -44,7 +44,7 @@ public sealed class TwilioInsights
         InsightsQueryRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v3/InsightsDomains/Conversations/Query"),
+        _rawClient.Execute(_server.Default14("/v3/InsightsDomains/Conversations/Query"),
             [],
             [new Param("pageSize", pageSize)],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -68,7 +68,7 @@ public sealed class TwilioInsights
     /// </remarks>
     public Task<InsightsMetadataResponse> FetchMetadata(RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v3/InsightsDomains/Conversations/Metadata"),
+        _rawClient.Execute(_server.Default14("/v3/InsightsDomains/Conversations/Metadata"),
             [],
             [],
             [],
@@ -91,7 +91,7 @@ public sealed class TwilioInsights
     public Task<InsightsQueryResponse> FetchQueryResults(string pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v3/InsightsDomains/Conversations/Query"),
+        _rawClient.Execute(_server.Default14("/v3/InsightsDomains/Conversations/Query"),
             [],
             [new Param("pageToken", pageToken)],
             [],

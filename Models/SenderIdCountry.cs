@@ -1,8 +1,8 @@
 using System;
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record SenderIdCountry
 {
@@ -40,7 +40,7 @@ public record SenderIdCountry
     /// The status of the country for the sender Id
     /// </summary>
     [JsonPropertyName("status")]
-    public required Status5 Status { get; init; }
+    public required Status Status { get; init; }
 
     /// <summary>
     /// The override status of the country for the sender Id

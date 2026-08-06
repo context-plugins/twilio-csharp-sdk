@@ -1,15 +1,15 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class StudioV2FlowRevision
 {
@@ -40,7 +40,7 @@ public sealed class StudioV2FlowRevision
         string revision,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default9("/v2/Flows/{Sid}/Revisions/{Revision}"),
+        _rawClient.Execute(_server.Default11("/v2/Flows/{Sid}/Revisions/{Revision}"),
             [new TemplateParam("Sid", sid), new TemplateParam("Revision", revision)],
             [],
             [],
@@ -72,7 +72,7 @@ public sealed class StudioV2FlowRevision
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default9("/v2/Flows/{Sid}/Revisions"),
+        _rawClient.Execute(_server.Default11("/v2/Flows/{Sid}/Revisions"),
             [new TemplateParam("Sid", sid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],

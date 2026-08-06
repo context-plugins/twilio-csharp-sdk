@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// Type of bank account if payment source is ACH. One of <c>consumer-checking</c>, <c>consumer-savings</c>, or <c>commercial-checking</c>. The default value is <c>consumer-checking</c>.

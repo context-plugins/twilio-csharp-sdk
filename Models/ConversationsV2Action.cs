@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ConversationsV2Action
 {
@@ -26,7 +26,7 @@ public record ConversationsV2Action
     /// - FAILED: Downstream backend reported a failure
     /// </summary>
     [JsonPropertyName("status")]
-    public required Status1 Status { get; init; }
+    public required Status11 Status { get; init; }
 
     /// <summary>
     /// The conversation this action belongs to.

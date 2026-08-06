@@ -1,9 +1,9 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Validation;
-using Twilio.Core.Validation.Attributes;
-using Twilio.Models.Enums;
+using TwilioSdk.Core.Validation;
+using TwilioSdk.Core.Validation.Attributes;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record LosingCarrierInformation
 {
@@ -36,7 +36,7 @@ public record LosingCarrierInformation
 
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("address")]
-    public Address2? Address { get; init; }
+    public Address? Address { get; init; }
 
     /// <summary>
     /// The first and last name of the person listed with the losing carrier who is authorized to make changes on the account.

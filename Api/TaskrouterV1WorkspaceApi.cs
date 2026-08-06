@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class TaskrouterV1WorkspaceApi
 {
@@ -34,7 +34,7 @@ public sealed class TaskrouterV1WorkspaceApi
         WorkspaceEnumQueueOrder? prioritizeQueueOrder,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -52,7 +52,7 @@ public sealed class TaskrouterV1WorkspaceApi
             ct);
 
     public Task DeleteWorkspace(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -67,7 +67,7 @@ public sealed class TaskrouterV1WorkspaceApi
     public Task<TaskrouterV1Workspace> FetchWorkspace(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -85,7 +85,7 @@ public sealed class TaskrouterV1WorkspaceApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces"),
             [],
             [new Param("FriendlyName", friendlyName),
                 new Param("PageSize", pageSize),
@@ -110,7 +110,7 @@ public sealed class TaskrouterV1WorkspaceApi
         WorkspaceEnumQueueOrder? prioritizeQueueOrder,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default11("/v1/Workspaces/{Sid}"),
+        _rawClient.Execute(_server.Default8("/v1/Workspaces/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

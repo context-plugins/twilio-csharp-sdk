@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// A string specifying the conversion status of the verification. A conversion happens when the user is able to provide the correct code. Possible values are <c>CONVERTED</c> and <c>UNCONVERTED</c>.

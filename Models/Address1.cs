@@ -1,12 +1,12 @@
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record Address1
 {
     [JsonPropertyName("channel")]
-    public required Channel6 Channel { get; init; }
+    public required Channel5 Channel { get; init; }
 
     [JsonPropertyName("address")]
     public required string Address { get; init; }

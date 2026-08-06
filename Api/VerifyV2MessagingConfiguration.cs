@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2MessagingConfiguration
 {
@@ -43,7 +43,7 @@ public sealed class VerifyV2MessagingConfiguration
         string messagingServiceSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/MessagingConfigurations"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/MessagingConfigurations"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -72,7 +72,7 @@ public sealed class VerifyV2MessagingConfiguration
         string country,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/MessagingConfigurations/{Country}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/MessagingConfigurations/{Country}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Country", country)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -100,7 +100,7 @@ public sealed class VerifyV2MessagingConfiguration
         string country,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/MessagingConfigurations/{Country}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/MessagingConfigurations/{Country}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Country", country)],
             [],
             [],
@@ -132,7 +132,7 @@ public sealed class VerifyV2MessagingConfiguration
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/MessagingConfigurations"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/MessagingConfigurations"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -162,7 +162,7 @@ public sealed class VerifyV2MessagingConfiguration
         string messagingServiceSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/MessagingConfigurations/{Country}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/MessagingConfigurations/{Country}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Country", country)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

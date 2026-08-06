@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2RateLimit
 {
@@ -43,7 +43,7 @@ public sealed class VerifyV2RateLimit
         string? description,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/RateLimits"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/RateLimits"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -72,7 +72,7 @@ public sealed class VerifyV2RateLimit
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/RateLimits/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/RateLimits/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -100,7 +100,7 @@ public sealed class VerifyV2RateLimit
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/RateLimits/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/RateLimits/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [],
@@ -132,7 +132,7 @@ public sealed class VerifyV2RateLimit
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/RateLimits"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/RateLimits"),
             [new TemplateParam("ServiceSid", serviceSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -162,7 +162,7 @@ public sealed class VerifyV2RateLimit
         string? description,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/RateLimits/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/RateLimits/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

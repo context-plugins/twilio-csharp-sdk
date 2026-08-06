@@ -1,7 +1,6 @@
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ContentText
 {
@@ -9,7 +8,7 @@ public record ContentText
     /// Content type discriminator.
     /// </summary>
     [JsonPropertyName("type")]
-    public required Type1 Type { get; init; }
+    public string Type { get; } = "TEXT";
 
     /// <summary>
     /// Message text content.

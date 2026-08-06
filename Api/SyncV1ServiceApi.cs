@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class SyncV1ServiceApi
 {
@@ -39,7 +39,7 @@ public sealed class SyncV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="SyncV1Service"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<SyncV1Service> CreateService4(string? friendlyName,
+    public Task<SyncV1Service> CreateService5(string? friendlyName,
         string? webhookUrl,
         bool? reachabilityWebhooksEnabled,
         bool? aclEnabled,
@@ -48,7 +48,7 @@ public sealed class SyncV1ServiceApi
         bool? webhooksFromRestEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services"),
+        _rawClient.Execute(_server.Default12("/v1/Services"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -74,8 +74,8 @@ public sealed class SyncV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task DeleteService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{Sid}"),
+    public Task DeleteService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
+        _rawClient.Execute(_server.Default12("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -95,10 +95,10 @@ public sealed class SyncV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="SyncV1Service"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<SyncV1Service> FetchService4(string sid,
+    public Task<SyncV1Service> FetchService5(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -118,20 +118,20 @@ public sealed class SyncV1ServiceApi
     /// <param name="pageToken">The page token. This is provided by the API.</param>
     /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
     /// <param name="ct">Cancellation token</param>
-    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse3"/> instance.</returns>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse4"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<ListServiceResponse3> ListService4(long? pageSize,
+    public Task<ListServiceResponse4> ListService5(long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services"),
+        _rawClient.Execute(_server.Default12("/v1/Services"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
             HttpMethod.Get,
             EmptyBody.Instance,
-            JsonResponse.Create<ListServiceResponse3>(),
+            JsonResponse.Create<ListServiceResponse4>(),
             RawErrorResponse.Instance,
             [_auth.AccountSidAuthToken],
             requestOptions,
@@ -152,7 +152,7 @@ public sealed class SyncV1ServiceApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="SyncV1Service"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<SyncV1Service> UpdateService3(string sid,
+    public Task<SyncV1Service> UpdateService4(string sid,
         string? webhookUrl,
         string? friendlyName,
         bool? reachabilityWebhooksEnabled,
@@ -162,7 +162,7 @@ public sealed class SyncV1ServiceApi
         bool? webhooksFromRestEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{Sid}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

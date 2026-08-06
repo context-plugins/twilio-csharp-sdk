@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
-/// Channel type for the Participant address.
+/// The channel for Communication.
 /// </summary>
 [JsonConverter(typeof(StringEnumConverter<Channel1>))]
 public sealed record Channel1 : StringEnum<Channel1>

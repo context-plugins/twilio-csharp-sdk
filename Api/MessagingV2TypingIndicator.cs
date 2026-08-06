@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV2TypingIndicator
 {
@@ -38,11 +38,11 @@ public sealed class MessagingV2TypingIndicator
     /// <remarks>
     /// Send a typing indicator to notify the recipient that you are composing a message. Currently supported for whatsapp channel only. For WhatsApp, <c>messageId</c> is required.
     /// </remarks>
-    public Task<V2IndicatorsTypingJsonResponse> CreateTypingIndicator(Channel7 channel,
+    public Task<V2IndicatorsTypingJsonResponse> CreateTypingIndicator(Channel channel,
         string messageId,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v2/Indicators/Typing.json"),
+        _rawClient.Execute(_server.Default1("/v2/Indicators/Typing.json"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

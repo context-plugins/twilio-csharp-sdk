@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The status of the Message. Possible values: <c>accepted</c>, <c>scheduled</c>, <c>canceled</c>, <c>queued</c>, <c>sending</c>, <c>sent</c>, <c>failed</c>, <c>delivered</c>, <c>undelivered</c>, <c>receiving</c>, <c>received</c>, or <c>read</c> (WhatsApp only). For more information, See <see href="https://www.twilio.com/docs/sms/api/message-resource#message-status-values">detailed descriptions</see>.

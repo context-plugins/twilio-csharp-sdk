@@ -1,15 +1,15 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class InsightsV1Participant
 {
@@ -40,7 +40,7 @@ public sealed class InsightsV1Participant
         string participantSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v1/Video/Rooms/{RoomSid}/Participants/{ParticipantSid}"),
+        _rawClient.Execute(_server.Default14("/v1/Video/Rooms/{RoomSid}/Participants/{ParticipantSid}"),
             [new TemplateParam("RoomSid", roomSid), new TemplateParam("ParticipantSid", participantSid)],
             [],
             [],
@@ -72,7 +72,7 @@ public sealed class InsightsV1Participant
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v1/Video/Rooms/{RoomSid}/Participants"),
+        _rawClient.Execute(_server.Default14("/v1/Video/Rooms/{RoomSid}/Participants"),
             [new TemplateParam("RoomSid", roomSid)],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],

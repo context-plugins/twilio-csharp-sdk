@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class MessagingV1TollfreeVerificationApi
 {
@@ -113,7 +113,7 @@ public sealed class MessagingV1TollfreeVerificationApi
         string? vettingId,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Tollfree/Verifications"),
+        _rawClient.Execute(_server.Default1("/v1/Tollfree/Verifications"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -175,7 +175,7 @@ public sealed class MessagingV1TollfreeVerificationApi
     public Task DeleteTollfreeVerification(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Tollfree/Verifications/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Tollfree/Verifications/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -201,7 +201,7 @@ public sealed class MessagingV1TollfreeVerificationApi
     public Task<MessagingV1TollfreeVerification> FetchTollfreeVerification(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Tollfree/Verifications/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Tollfree/Verifications/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -241,7 +241,7 @@ public sealed class MessagingV1TollfreeVerificationApi
         IReadOnlyList<string>? trustProductSid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Tollfree/Verifications"),
+        _rawClient.Execute(_server.Default1("/v1/Tollfree/Verifications"),
             [],
             [new Param("TollfreePhoneNumberSid", tollfreePhoneNumberSid),
                 new Param("Status", status),
@@ -344,7 +344,7 @@ public sealed class MessagingV1TollfreeVerificationApi
         string? vettingId,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default6("/v1/Tollfree/Verifications/{Sid}"),
+        _rawClient.Execute(_server.Default1("/v1/Tollfree/Verifications/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

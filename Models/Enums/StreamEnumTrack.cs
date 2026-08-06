@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The tracks to be included in the Stream. Possible values are <c>inbound_track</c>, <c>outbound_track</c>, <c>both_tracks</c>. Default value is <c>inbound_track</c>.

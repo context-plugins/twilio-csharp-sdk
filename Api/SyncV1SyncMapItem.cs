@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class SyncV1SyncMapItem
 {
@@ -49,7 +49,7 @@ public sealed class SyncV1SyncMapItem
         int? collectionTtl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("MapSid", mapSid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -82,7 +82,7 @@ public sealed class SyncV1SyncMapItem
         string? ifMatch,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("MapSid", mapSid),
                 new TemplateParam("Key", key)],
@@ -111,7 +111,7 @@ public sealed class SyncV1SyncMapItem
         string key,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("MapSid", mapSid),
                 new TemplateParam("Key", key)],
@@ -142,7 +142,7 @@ public sealed class SyncV1SyncMapItem
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     public Task<ListSyncMapItemResponse> ListSyncMapItem(string serviceSid,
         string mapSid,
-        ConversationMessageEnumOrderType? order,
+        ChallengeEnumListOrders? order,
         string? from,
         SyncMapItemEnumQueryFromBoundType? bounds,
         long? pageSize,
@@ -150,7 +150,7 @@ public sealed class SyncV1SyncMapItem
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("MapSid", mapSid)],
             [new Param("Order", order),
                 new Param("From", from),
@@ -192,7 +192,7 @@ public sealed class SyncV1SyncMapItem
         int? collectionTtl,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default10("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}"),
+        _rawClient.Execute(_server.Default12("/v1/Services/{ServiceSid}/Maps/{MapSid}/Items/{Key}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("MapSid", mapSid),
                 new TemplateParam("Key", key)],

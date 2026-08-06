@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2ServiceApi
 {
@@ -61,7 +61,7 @@ public sealed class VerifyV2ServiceApi
     /// <remarks>
     /// Create a new Verification Service.
     /// </remarks>
-    public Task<VerifyV2Service> CreateService5(string friendlyName,
+    public Task<VerifyV2Service> CreateService2(string friendlyName,
         int? codeLength,
         bool? lookupEnabled,
         bool? skipSmsToLandlines,
@@ -89,7 +89,7 @@ public sealed class VerifyV2ServiceApi
         bool? verifyEventSubscriptionEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services"),
+        _rawClient.Execute(_server.Default3("/v2/Services"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -137,8 +137,8 @@ public sealed class VerifyV2ServiceApi
     /// <remarks>
     /// Delete a specific Verification Service Instance.
     /// </remarks>
-    public Task DeleteService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{Sid}"),
+    public Task DeleteService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default) =>
+        _rawClient.Execute(_server.Default3("/v2/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -161,10 +161,10 @@ public sealed class VerifyV2ServiceApi
     /// <remarks>
     /// Fetch specific Verification Service Instance.
     /// </remarks>
-    public Task<VerifyV2Service> FetchService5(string sid,
+    public Task<VerifyV2Service> FetchService2(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -184,23 +184,23 @@ public sealed class VerifyV2ServiceApi
     /// <param name="pageToken">The page token. This is provided by the API.</param>
     /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
     /// <param name="ct">Cancellation token</param>
-    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse4"/> instance.</returns>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListServiceResponse1"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     /// <remarks>
     /// Retrieve a list of all Verification Services for an account.
     /// </remarks>
-    public Task<ListServiceResponse4> ListService5(long? pageSize,
+    public Task<ListServiceResponse1> ListService2(long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services"),
+        _rawClient.Execute(_server.Default3("/v2/Services"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
             HttpMethod.Get,
             EmptyBody.Instance,
-            JsonResponse.Create<ListServiceResponse4>(),
+            JsonResponse.Create<ListServiceResponse1>(),
             RawErrorResponse.Instance,
             [_auth.AccountSidAuthToken],
             requestOptions,
@@ -243,7 +243,7 @@ public sealed class VerifyV2ServiceApi
     /// <remarks>
     /// Update a specific Verification Service.
     /// </remarks>
-    public Task<VerifyV2Service> UpdateService4(string sid,
+    public Task<VerifyV2Service> UpdateService2(string sid,
         string? friendlyName,
         int? codeLength,
         bool? lookupEnabled,
@@ -272,7 +272,7 @@ public sealed class VerifyV2ServiceApi
         bool? verifyEventSubscriptionEnabled,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

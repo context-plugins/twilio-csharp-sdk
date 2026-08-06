@@ -4,7 +4,7 @@ using System.Text.Json.Serialization;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace Twilio.Core.Response;
+namespace TwilioSdk.Core.Response;
 
 internal sealed class JsonResponse<TResponse> : IResponse<TResponse>
 {

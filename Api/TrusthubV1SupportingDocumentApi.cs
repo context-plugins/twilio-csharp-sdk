@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class TrusthubV1SupportingDocumentApi
 {
@@ -43,7 +43,7 @@ public sealed class TrusthubV1SupportingDocumentApi
         object? attributes,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default12("/v1/SupportingDocuments"),
+        _rawClient.Execute(_server.Default9("/v1/SupportingDocuments"),
             [],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -71,7 +71,7 @@ public sealed class TrusthubV1SupportingDocumentApi
     public Task DeleteSupportingDocument2(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default12("/v1/SupportingDocuments/{Sid}"),
+        _rawClient.Execute(_server.Default9("/v1/SupportingDocuments/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -97,7 +97,7 @@ public sealed class TrusthubV1SupportingDocumentApi
     public Task<TrusthubV1SupportingDocument> FetchSupportingDocument2(string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default12("/v1/SupportingDocuments/{Sid}"),
+        _rawClient.Execute(_server.Default9("/v1/SupportingDocuments/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [],
@@ -127,7 +127,7 @@ public sealed class TrusthubV1SupportingDocumentApi
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default12("/v1/SupportingDocuments"),
+        _rawClient.Execute(_server.Default9("/v1/SupportingDocuments"),
             [],
             [new Param("PageSize", pageSize), new Param("Page", page), new Param("PageToken", pageToken)],
             [],
@@ -157,7 +157,7 @@ public sealed class TrusthubV1SupportingDocumentApi
         object? attributes,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default12("/v1/SupportingDocuments/{Sid}"),
+        _rawClient.Execute(_server.Default9("/v1/SupportingDocuments/{Sid}"),
             [new TemplateParam("Sid", sid)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],

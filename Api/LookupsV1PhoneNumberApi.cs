@@ -2,15 +2,15 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class LookupsV1PhoneNumberApi
 {
@@ -37,14 +37,14 @@ public sealed class LookupsV1PhoneNumberApi
     /// <param name="ct">Cancellation token</param>
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="LookupsV1PhoneNumber"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
-    public Task<LookupsV1PhoneNumber> FetchPhoneNumber(string phoneNumber,
+    public Task<LookupsV1PhoneNumber> FetchPhoneNumber2(string phoneNumber,
         string? countryCode,
         IReadOnlyList<string>? type,
         IReadOnlyList<string>? addOns,
         object? addOnsData,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default5("/v1/PhoneNumbers/{PhoneNumber}"),
+        _rawClient.Execute(_server.Default4("/v1/PhoneNumbers/{PhoneNumber}"),
             [new TemplateParam("PhoneNumber", phoneNumber)],
             [new Param("CountryCode", countryCode),
                 new Param("Type", type),

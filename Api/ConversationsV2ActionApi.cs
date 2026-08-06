@@ -2,15 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Errors;
-using Twilio.Models;
+using TwilioSdk.Core;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Errors;
+using TwilioSdk.Models;
+using TwilioSdk.Models.OneOf;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 /// <summary>
 /// Perform actions within a Conversation. Actions trigger side effects such as sending messages and return 202 Accepted.
@@ -46,10 +47,10 @@ public sealed class ConversationsV2ActionApi
     /// </para>
     /// </remarks>
     public Task<ConversationsV2Action> CreateConversationAction(string conversationId,
-        ConversationsV2SendMessageActionRequest body,
+        V2ConversationsActionsRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{ConversationId}/Actions"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{ConversationId}/Actions"),
             [new TemplateParam("ConversationId", conversationId)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -77,7 +78,7 @@ public sealed class ConversationsV2ActionApi
         string actionId,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default2("/v2/Conversations/{ConversationId}/Actions/{ActionId}"),
+        _rawClient.Execute(_server.Default7("/v2/Conversations/{ConversationId}/Actions/{ActionId}"),
             [new TemplateParam("ConversationId", conversationId), new TemplateParam("ActionId", actionId)],
             [],
             [],

@@ -1,16 +1,16 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class InsightsV1Event
 {
@@ -35,19 +35,19 @@ public sealed class InsightsV1Event
     /// <param name="pageToken">The page token. This is provided by the API.</param>
     /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
     /// <param name="ct">Cancellation token</param>
-    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListEventResponse"/> instance.</returns>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListEventResponse1"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     /// <remarks>
     /// Get a list of Call Insight Events for a Call.
     /// </remarks>
-    public Task<ListEventResponse> ListEvent(string callSid,
+    public Task<ListEventResponse1> ListEvent2(string callSid,
         EventEnumTwilioEdge? edge,
         long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default4("/v1/Voice/{CallSid}/Events"),
+        _rawClient.Execute(_server.Default14("/v1/Voice/{CallSid}/Events"),
             [new TemplateParam("CallSid", callSid)],
             [new Param("Edge", edge),
                 new Param("PageSize", pageSize),
@@ -56,7 +56,7 @@ public sealed class InsightsV1Event
             [],
             HttpMethod.Get,
             EmptyBody.Instance,
-            JsonResponse.Create<ListEventResponse>(),
+            JsonResponse.Create<ListEventResponse1>(),
             RawErrorResponse.Instance,
             [_auth.AccountSidAuthToken],
             requestOptions,

@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// Participant type. Can be: <c>agent</c>, <c>customer</c>, <c>supervisor</c>, <c>external</c>, <c>unknown</c>

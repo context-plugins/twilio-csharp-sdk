@@ -3,16 +3,16 @@ using System.Collections.Generic;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Exceptions;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
-using Twilio.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Api;
+namespace TwilioSdk.Api;
 
 public sealed class VerifyV2Challenge
 {
@@ -55,7 +55,7 @@ public sealed class VerifyV2Challenge
         string? authPayload,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Identity", identity)],
             [],
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
@@ -90,7 +90,7 @@ public sealed class VerifyV2Challenge
         string sid,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("Identity", identity),
                 new TemplateParam("Sid", sid)],
@@ -126,13 +126,13 @@ public sealed class VerifyV2Challenge
         string identity,
         string? factorSid,
         ChallengeEnumChallengeStatuses? status,
-        ConversationMessageEnumOrderType? order,
+        ChallengeEnumListOrders? order,
         long? pageSize,
         int? page,
         string? pageToken,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges"),
             [new TemplateParam("ServiceSid", serviceSid), new TemplateParam("Identity", identity)],
             [new Param("FactorSid", factorSid),
                 new Param("Status", status),
@@ -171,7 +171,7 @@ public sealed class VerifyV2Challenge
         object? metadata,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
-        _rawClient.Execute(_server.Default13("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{Sid}"),
+        _rawClient.Execute(_server.Default3("/v2/Services/{ServiceSid}/Entities/{Identity}/Challenges/{Sid}"),
             [new TemplateParam("ServiceSid", serviceSid),
                 new TemplateParam("Identity", identity),
                 new TemplateParam("Sid", sid)],

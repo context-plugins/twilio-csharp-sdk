@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Models.Enums;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record VerifyPasskeysFactorRequest
 {
@@ -32,7 +32,7 @@ public record VerifyPasskeysFactorRequest
     /// The values of this enumeration are used for versioning the <c>AuthenticatorAssertion</c> and <c>AuthenticatorAttestation</c> structures according to the type of the authenticator.
     /// </summary>
     [JsonPropertyName("type")]
-    public Type6? Type { get; init; } = Type6.PublicKey;
+    public TypeEnum? Type { get; init; } = TypeEnum.PublicKey;
 
     /// <summary>
     /// The result of a WebAuthn credential registration via <c>navigator.credentials.create()</c>, as specified in <see href="https://developer.mozilla.org/en-US/docs/Web/API/AuthenticatorAttestationResponse">AuthenticatorAttestationResponse</see>.
