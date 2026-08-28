@@ -1,8 +1,9 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Configuration for a specific keyword type (STOP, START, HELP, etc.)
@@ -22,4 +23,7 @@ public record KeywordTypeConfig
     [JsonPropertyName("message")]
     [StringLength(1600, MinimumLength = 1)]
     public required string Message { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

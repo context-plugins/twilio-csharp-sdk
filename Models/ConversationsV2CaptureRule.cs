@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Defines a capture rule with from and to addresses. Supports wildcard <c>*</c> for omnidirectional matching.
@@ -26,4 +27,7 @@ public record ConversationsV2CaptureRule
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("metadata")]
     public IReadOnlyDictionary<string, string>? Metadata { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApiV2010AccountSipSipDomainSipIpAccessControlListMapping
 {
@@ -59,4 +60,7 @@ public record ApiV2010AccountSipSipDomainSipIpAccessControlListMapping
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("uri")]
     public string? Uri { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

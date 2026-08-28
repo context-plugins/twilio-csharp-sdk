@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// The set of Boolean properties that describes the SMS, MMS, Voice, and Fax capabilities of the phone number.
@@ -42,4 +43,7 @@ public record Capabilities1
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("Sip")]
     public bool? Sip { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

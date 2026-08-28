@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// The profile information for the sender.
@@ -127,4 +128,7 @@ public record MessagingV2ChannelsSenderProfile
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("phone_numbers")]
     public object? PhoneNumbers { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

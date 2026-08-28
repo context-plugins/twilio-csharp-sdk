@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ErrorRelayData
 {
@@ -18,4 +19,7 @@ public record ErrorRelayData
 
     [JsonPropertyName("error")]
     public required ErrorEvent Error { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace TwilioSdk.Core.Webhooks.Signing;
+namespace Twilio.Core.Webhooks.Signing;
 
 internal abstract record SignatureHeaderFormat
 {

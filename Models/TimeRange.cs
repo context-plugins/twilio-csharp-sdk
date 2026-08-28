@@ -1,7 +1,8 @@
 using System;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Optional start and end date time for the report window. Defaults to the most recent 7 days when omitted.
@@ -21,4 +22,7 @@ public record TimeRange
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("end_datetime")]
     public DateTimeOffset? EndDatetime { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApiV2010AccountQueueMember
 {
@@ -48,4 +49,7 @@ public record ApiV2010AccountQueueMember
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^QU[0-9a-fA-F]{32}$")]
     public string? QueueSid { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

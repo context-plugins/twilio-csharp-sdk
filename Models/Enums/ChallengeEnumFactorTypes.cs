@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The Factor Type of this Challenge. Currently <c>push</c> and <c>totp</c> are supported.

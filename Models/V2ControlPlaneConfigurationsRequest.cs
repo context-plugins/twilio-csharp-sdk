@@ -1,9 +1,10 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record V2ControlPlaneConfigurationsRequest
 {
@@ -58,4 +59,7 @@ public record V2ControlPlaneConfigurationsRequest
     /// </summary>
     [JsonPropertyName("memoryExtractionEnabled")]
     public bool? MemoryExtractionEnabled { get; init; } = false;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

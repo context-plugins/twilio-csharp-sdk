@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Network-quality indicators for SDK and Twilio Gateway traffic during the report period.
@@ -20,4 +21,7 @@ public record NetworkIssues
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("twilio_gateway")]
     public TwilioGateway? TwilioGateway { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

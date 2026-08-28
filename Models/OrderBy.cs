@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record OrderBy
 {
@@ -18,4 +19,7 @@ public record OrderBy
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("direction")]
     public BundleEnumSortDirection? Direction { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,9 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ConversationsV2Participant
 {
@@ -69,4 +70,7 @@ public record ConversationsV2Participant
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("updatedAt")]
     public DateTimeOffset? UpdatedAt { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

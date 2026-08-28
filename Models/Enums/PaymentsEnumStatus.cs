@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// Indicates whether the current payment session should be cancelled or completed. When <c>cancel</c> the payment session is cancelled. When <c>complete</c>, Twilio sends the payment information to the selected Pay Connector for processing.

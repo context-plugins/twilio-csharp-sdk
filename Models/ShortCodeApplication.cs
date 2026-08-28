@@ -2,9 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ShortCodeApplication
 {
@@ -160,4 +161,7 @@ public record ShortCodeApplication
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("updated_by")]
     public string? UpdatedBy { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

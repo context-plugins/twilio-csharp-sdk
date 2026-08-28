@@ -1,7 +1,8 @@
 using System;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record MessagingV2PresignedUrlResponse
 {
@@ -20,4 +21,7 @@ public record MessagingV2PresignedUrlResponse
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("uploadFields")]
     public object? UploadFields { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

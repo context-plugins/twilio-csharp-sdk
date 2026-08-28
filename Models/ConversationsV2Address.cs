@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ConversationsV2Address
 {
@@ -9,7 +10,7 @@ public record ConversationsV2Address
     /// The channel for Communication.
     /// </summary>
     [JsonPropertyName("channel")]
-    public required Channel1 Channel { get; init; }
+    public required Channel2 Channel { get; init; }
 
     /// <summary>
     /// The address value formatted according to channel type:
@@ -27,4 +28,7 @@ public record ConversationsV2Address
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("channelId")]
     public string? ChannelId { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

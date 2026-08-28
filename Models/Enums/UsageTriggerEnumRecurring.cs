@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The frequency of a recurring UsageTrigger.  Can be: <c>daily</c>, <c>monthly</c>, or <c>yearly</c> for recurring triggers or empty for non-recurring triggers. A trigger will only fire once during each period. Recurring times are in GMT.

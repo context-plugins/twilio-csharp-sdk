@@ -1,9 +1,10 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ListSipIpAccessControlListMappingResponse
 {
@@ -46,4 +47,7 @@ public record ListSipIpAccessControlListMappingResponse
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("ip_access_control_list_mappings")]
     public IReadOnlyList<ApiV2010AccountSipSipDomainSipIpAccessControlListMapping>? IpAccessControlListMappings { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

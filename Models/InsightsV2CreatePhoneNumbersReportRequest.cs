@@ -1,8 +1,9 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record InsightsV2CreatePhoneNumbersReportRequest
 {
@@ -21,4 +22,7 @@ public record InsightsV2CreatePhoneNumbersReportRequest
     [Minimum(1)]
     [Maximum(6000)]
     public int? Size { get; init; } = 1000;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

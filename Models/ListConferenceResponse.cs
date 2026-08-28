@@ -1,9 +1,10 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ListConferenceResponse
 {
@@ -46,4 +47,7 @@ public record ListConferenceResponse
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("conferences")]
     public IReadOnlyList<ApiV2010AccountConference>? Conferences { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

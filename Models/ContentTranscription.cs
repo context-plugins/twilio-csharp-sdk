@@ -1,6 +1,8 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ContentTranscription
 {
@@ -8,7 +10,7 @@ public record ContentTranscription
     /// Content type discriminator.
     /// </summary>
     [JsonPropertyName("type")]
-    public string Type { get; } = "TRANSCRIPTION";
+    public required Type21 Type { get; init; }
 
     /// <summary>
     /// Transcribed text.
@@ -22,4 +24,7 @@ public record ContentTranscription
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("transcription")]
     public Transcription? Transcription { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

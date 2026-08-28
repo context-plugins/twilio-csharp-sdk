@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The reason why a conference ended. When a conference is in progress, will be <c>null</c>. When conference is completed, can be: <c>conference-ended-via-api</c>, <c>participant-with-end-conference-on-exit-left</c>, <c>participant-with-end-conference-on-exit-kicked</c>, <c>last-participant-kicked</c>, or <c>last-participant-left</c>.

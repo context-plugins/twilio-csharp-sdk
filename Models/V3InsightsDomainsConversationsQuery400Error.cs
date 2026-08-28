@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record V3InsightsDomainsConversationsQuery400Error
 {
@@ -36,4 +37,7 @@ public record V3InsightsDomainsConversationsQuery400Error
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("params")]
     public IReadOnlyDictionary<string, string>? Params { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

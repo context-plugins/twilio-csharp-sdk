@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record TtsLatencyRelayData
 {
@@ -18,4 +19,7 @@ public record TtsLatencyRelayData
 
     [JsonPropertyName("tts_latency")]
     public required LatencyEvent TtsLatency { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

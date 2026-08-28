@@ -1,8 +1,9 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record V2ConversationsParticipantsRequest
 {
@@ -12,7 +13,7 @@ public record V2ConversationsParticipantsRequest
 
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("type")]
-    public Type3? Type { get; init; }
+    public Type5? Type { get; init; }
 
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("profileId")]
@@ -20,4 +21,7 @@ public record V2ConversationsParticipantsRequest
 
     [JsonPropertyName("addresses")]
     public required IReadOnlyList<Address11> Addresses { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

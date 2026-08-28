@@ -1,9 +1,10 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record SenderIdRegistration
 {
@@ -55,4 +56,7 @@ public record SenderIdRegistration
     [JsonPropertyName("emails_for_notification")]
     [MaxLength(5)]
     public required IReadOnlyList<string> EmailsForNotification { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record LastTokenReceivedRelayData
 {
@@ -18,4 +19,7 @@ public record LastTokenReceivedRelayData
 
     [JsonPropertyName("last_token_received")]
     public required LastTokenReceivedEvent LastTokenReceived { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

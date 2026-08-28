@@ -1,8 +1,9 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApiV2010AccountConference
 {
@@ -95,4 +96,7 @@ public record ApiV2010AccountConference
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^CA[0-9a-fA-F]{32}$")]
     public string? CallSidEndingConference { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

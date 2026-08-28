@@ -1,10 +1,11 @@
 using System;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ProxyV1ServicePhoneNumber
 {
@@ -97,4 +98,7 @@ public record ProxyV1ServicePhoneNumber
     /// </summary>
     [JsonPropertyName("in_use")]
     public int? InUse { get; init; } = 0;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

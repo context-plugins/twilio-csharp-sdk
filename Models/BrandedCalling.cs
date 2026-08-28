@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Metrics related to Branded Calling bundled calls including CTIA for the report period.
@@ -49,4 +50,7 @@ public record BrandedCalling
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("by_use_case")]
     public IReadOnlyList<BrandedUseCaseDetail>? ByUseCase { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

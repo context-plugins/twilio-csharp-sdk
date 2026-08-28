@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// The KYC compliance information. This section consists of response to the request launch.
@@ -20,4 +21,7 @@ public record MessagingV2RcsCompliancePatchUpdateResponse
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("countries")]
     public IReadOnlyList<MessagingV2RcsComplianceCountryUpdatePatchResponse>? Countries { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

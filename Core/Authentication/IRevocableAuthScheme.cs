@@ -1,4 +1,4 @@
-namespace TwilioSdk.Core.Authentication;
+namespace Twilio.Core.Authentication;
 
 /// <summary>
 /// Implemented by auth schemes that maintain cached credential state (e.g., an OAuth2 access token)

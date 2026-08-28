@@ -1,4 +1,4 @@
-namespace TwilioSdk.Core.Authentication.OAuth2.Password;
+namespace Twilio.Core.Authentication.OAuth2.Password;
 
 public sealed class OAuth2PasswordCredentials
 {

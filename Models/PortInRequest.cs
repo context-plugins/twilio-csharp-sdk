@@ -2,8 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record PortInRequest
 {
@@ -81,4 +82,7 @@ public record PortInRequest
     [JsonPropertyName("auto_cancel_approval_numbers")]
     [MinLength(0)]
     public string? AutoCancelApprovalNumbers { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

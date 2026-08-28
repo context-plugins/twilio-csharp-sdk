@@ -2,16 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core;
-using TwilioSdk.Core.Exceptions;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Core.Request;
-using TwilioSdk.Core.Response;
-using TwilioSdk.Errors;
-using TwilioSdk.Models;
-using TwilioSdk.Models.OneOf;
+using Twilio.Core;
+using Twilio.Core.Exceptions;
+using Twilio.Core.Models;
+using Twilio.Core.Request;
+using Twilio.Core.Response;
+using Twilio.Errors;
+using Twilio.Models;
 
-namespace TwilioSdk.Api;
+namespace Twilio.Api;
 
 /// <summary>
 /// Perform actions within a Conversation. Actions trigger side effects such as sending messages and return 202 Accepted.
@@ -47,7 +46,7 @@ public sealed class ConversationsV2ActionApi
     /// </para>
     /// </remarks>
     public Task<ConversationsV2Action> CreateConversationAction(string conversationId,
-        V2ConversationsActionsRequest body,
+        ConversationsV2SendMessageActionRequest body,
         RequestOptions? requestOptions = null,
         CancellationToken ct = default) =>
         _rawClient.Execute(_server.Default7("/v2/Conversations/{ConversationId}/Actions"),

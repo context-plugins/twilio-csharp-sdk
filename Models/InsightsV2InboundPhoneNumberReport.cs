@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record InsightsV2InboundPhoneNumberReport
 {
@@ -39,4 +40,7 @@ public record InsightsV2InboundPhoneNumberReport
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("silent_calls_percentage")]
     public double? SilentCallsPercentage { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

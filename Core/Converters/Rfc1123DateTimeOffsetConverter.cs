@@ -1,9 +1,9 @@
 using System;
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Extensions;
+using Twilio.Core.Extensions;
 
-namespace TwilioSdk.Core.Converters;
+namespace Twilio.Core.Converters;
 
 internal sealed class Rfc1123DateTimeOffsetConverter : JsonConverter<DateTimeOffset>
 {

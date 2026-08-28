@@ -1,7 +1,7 @@
 using System;
 using System.Net.Http.Headers;
 
-namespace TwilioSdk.Core.Models;
+namespace Twilio.Core.Models;
 
 public sealed class ErrorByteContent
 {

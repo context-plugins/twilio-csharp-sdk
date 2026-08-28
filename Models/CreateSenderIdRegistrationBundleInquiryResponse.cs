@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record CreateSenderIdRegistrationBundleInquiryResponse
 {
@@ -36,4 +37,7 @@ public record CreateSenderIdRegistrationBundleInquiryResponse
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^BU[0-9a-fA-F]{32}$")]
     public string? BundleSid { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

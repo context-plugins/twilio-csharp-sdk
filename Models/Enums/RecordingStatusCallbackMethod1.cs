@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The HTTP method we should use to call <c>recording_status_callback</c>. Can be: <c>GET</c> or <c>POST</c> and the default is <c>POST</c>.

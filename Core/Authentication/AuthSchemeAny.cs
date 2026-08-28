@@ -4,9 +4,9 @@ using System.Linq;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core.Exceptions;
+using Twilio.Core.Exceptions;
 
-namespace TwilioSdk.Core.Authentication;
+namespace Twilio.Core.Authentication;
 
 /// <summary>
 /// Represents multiple alternative schemes (OR logic).

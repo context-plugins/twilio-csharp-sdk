@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApiV2010AccountQueue
 {
@@ -68,4 +69,7 @@ public record ApiV2010AccountQueue
     /// </summary>
     [JsonPropertyName("max_size")]
     public int? MaxSize { get; init; } = 0;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

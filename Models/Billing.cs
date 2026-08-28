@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// The billing information for the phone number.
@@ -19,4 +20,7 @@ public record Billing
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^BI[0-9a-fA-F]{32}$")]
     public string? SetupBillableItemSid { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The HTTP method that we should use to call <c>voice_url</c>. Can be: <c>GET</c> or <c>POST</c> and defaults to <c>POST</c>.

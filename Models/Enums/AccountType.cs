@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The account type for ISV Account Type Migration. Set to 'ISV' or 'ISVSubAccount' to configure, empty string to clear, or omit to preserve the existing value.
@@ -15,7 +15,7 @@ public sealed record AccountType : StringEnum<AccountType>
 
     public static readonly AccountType Isv = new("ISV");
 
-    public static readonly AccountType IsvsubAccount = new("ISVSubAccount");
+    public static readonly AccountType IsvSubAccount = new("ISVSubAccount");
 
     public static AccountType FromValue(string value) => FromValueCore(value);
 }

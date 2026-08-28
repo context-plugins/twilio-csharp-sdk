@@ -1,11 +1,11 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core.ErrorResponse;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Models;
+using Twilio.Core.ErrorResponse;
+using Twilio.Core.Models;
+using Twilio.Models;
 
-namespace TwilioSdk.Errors;
+namespace Twilio.Errors;
 
 public sealed class CreateConversationWithConfigError : ApiError
 {

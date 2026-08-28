@@ -1,10 +1,11 @@
 using System;
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record NumbersV1PortingWebhookConfigurationFetch
 {
@@ -52,4 +53,7 @@ public record NumbersV1PortingWebhookConfigurationFetch
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("port_out_target_date_created")]
     public DateTimeOffset? PortOutTargetDateCreated { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

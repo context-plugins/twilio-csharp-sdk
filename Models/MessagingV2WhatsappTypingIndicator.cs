@@ -1,7 +1,9 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// <list type="bullet">
@@ -14,7 +16,7 @@ public record MessagingV2WhatsappTypingIndicator
     /// Shared channel identifier
     /// </summary>
     [JsonPropertyName("channel")]
-    public string Channel { get; } = "whatsapp";
+    public required Channel Channel { get; init; }
 
     /// <summary>
     /// Message SID that identifies the conversation thread for the typing indicator. Must be a valid Twilio Message SID (SM*) or Media SID (MM*) from an existing WhatsApp conversation.
@@ -22,4 +24,7 @@ public record MessagingV2WhatsappTypingIndicator
     [JsonPropertyName("messageId")]
     [RegularExpression("^(SM|MM)[0-9a-fA-F]{32}$")]
     public required string MessageId { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

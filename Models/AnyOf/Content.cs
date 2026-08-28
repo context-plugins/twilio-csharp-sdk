@@ -1,10 +1,10 @@
 using System;
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Extensions;
-using TwilioSdk.Core.Models;
+using Twilio.Core.Extensions;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models.AnyOf;
+namespace Twilio.Models.AnyOf;
 
 /// <summary>
 /// The content of the Communication using type field for discrimination.

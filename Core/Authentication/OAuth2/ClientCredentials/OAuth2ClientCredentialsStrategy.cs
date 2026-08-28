@@ -4,12 +4,12 @@ using System.Net.Http;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core.ErrorResponse;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Core.Request;
-using TwilioSdk.Core.Response;
+using Twilio.Core.ErrorResponse;
+using Twilio.Core.Models;
+using Twilio.Core.Request;
+using Twilio.Core.Response;
 
-namespace TwilioSdk.Core.Authentication.OAuth2.ClientCredentials;
+namespace Twilio.Core.Authentication.OAuth2.ClientCredentials;
 
 internal sealed class OAuth2ClientCredentialsStrategy : IOAuth2TokenStrategy<OAuth2ClientCredentials>
 {

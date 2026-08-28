@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn
 {
@@ -87,4 +88,7 @@ public record ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("subresource_uris")]
     public object? SubresourceUris { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

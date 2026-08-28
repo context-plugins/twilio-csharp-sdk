@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// How to pass the update request data. Can be <c>GET</c> or <c>POST</c> and the default is <c>POST</c>. <c>POST</c> sends the data as encoded form data and <c>GET</c> sends the data as query parameters.

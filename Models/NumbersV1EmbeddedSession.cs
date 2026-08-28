@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record NumbersV1EmbeddedSession
 {
@@ -15,4 +16,7 @@ public record NumbersV1EmbeddedSession
     /// </summary>
     [JsonPropertyName("sessionToken")]
     public required string SessionToken { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

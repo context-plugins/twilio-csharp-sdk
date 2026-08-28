@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record OptOutMessagesEntity
 {
@@ -31,4 +32,7 @@ public record OptOutMessagesEntity
     [JsonPropertyName("message")]
     [StringLength(320, MinimumLength = 1)]
     public required string Message { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

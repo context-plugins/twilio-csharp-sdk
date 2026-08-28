@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record InsightsV2OutboundPhoneNumberReport
 {
@@ -91,4 +92,7 @@ public record InsightsV2OutboundPhoneNumberReport
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("answering_machine_detection")]
     public AnsweringMachineDetection1? AnsweringMachineDetection { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,8 +1,9 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.AnyOf;
+using Twilio.Core.Models;
+using Twilio.Models.AnyOf;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ListUsAppToPersonResponse
 {
@@ -13,4 +14,7 @@ public record ListUsAppToPersonResponse
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("meta")]
     public Meta? Meta { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,8 +1,9 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record CreateRegistrationRequest
 {
@@ -63,4 +64,7 @@ public record CreateRegistrationRequest
     /// </summary>
     [JsonPropertyName("isv_opt_in_consent")]
     public bool? IsvOptInConsent { get; init; } = true;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

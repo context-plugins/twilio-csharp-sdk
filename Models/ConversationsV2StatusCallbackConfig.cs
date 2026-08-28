@@ -1,9 +1,10 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Default webhook configuration for Conversation-level events under this Configuration.
@@ -22,4 +23,7 @@ public record ConversationsV2StatusCallbackConfig
     /// </summary>
     [JsonPropertyName("method")]
     public AmdStatusCallbackMethod? Method { get; init; } = AmdStatusCallbackMethod.Post;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

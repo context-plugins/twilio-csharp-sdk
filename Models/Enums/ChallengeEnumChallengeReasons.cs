@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// Reason for the Challenge to be in certain <c>status</c>. One of <c>none</c>, <c>not_needed</c> or <c>not_requested</c>.

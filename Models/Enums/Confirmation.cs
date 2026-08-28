@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// Whether to prompt the caller to confirm their payment information before submitting to the payment gateway. If <c>true</c>, the caller will hear the last 4 digits of their card or account number and must press 1 to confirm or 2 to cancel. Default is <c>false</c>.

@@ -1,7 +1,8 @@
 using System;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record TimeRange1
 {
@@ -18,4 +19,7 @@ public record TimeRange1
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("end_datetime")]
     public DateTimeOffset? EndDatetime { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

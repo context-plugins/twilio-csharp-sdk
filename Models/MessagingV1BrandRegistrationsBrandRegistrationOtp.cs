@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record MessagingV1BrandRegistrationsBrandRegistrationOtp
 {
@@ -22,4 +23,7 @@ public record MessagingV1BrandRegistrationsBrandRegistrationOtp
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^BN[0-9a-fA-F]{32}$")]
     public string? BrandRegistrationSid { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

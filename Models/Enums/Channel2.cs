@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
-/// Channel type for sending communications. Note: VOICE is receive-only and not supported for send operations.
+/// The channel for Communication.
 /// </summary>
 [JsonConverter(typeof(StringEnumConverter<Channel2>))]
 public sealed record Channel2 : StringEnum<Channel2>
@@ -12,6 +12,8 @@ public sealed record Channel2 : StringEnum<Channel2>
     private Channel2(string value) : base(value)
     {
     }
+
+    public static readonly Channel2 Voice = new("VOICE");
 
     public static readonly Channel2 Sms = new("SMS");
 

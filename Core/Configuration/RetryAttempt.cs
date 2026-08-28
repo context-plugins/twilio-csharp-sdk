@@ -1,7 +1,7 @@
 using System;
 using System.Net;
 
-namespace TwilioSdk.Core.Configuration;
+namespace Twilio.Core.Configuration;
 
 public sealed record RetryAttempt
 {

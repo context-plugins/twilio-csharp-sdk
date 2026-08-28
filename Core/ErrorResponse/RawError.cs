@@ -6,7 +6,7 @@ using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace TwilioSdk.Core.ErrorResponse;
+namespace Twilio.Core.ErrorResponse;
 
 public sealed class RawError
 {

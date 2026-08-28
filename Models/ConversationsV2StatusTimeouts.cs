@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Timeout settings for channel status transitions.
@@ -23,4 +24,7 @@ public record ConversationsV2StatusTimeouts
     [JsonPropertyName("closed")]
     [Minimum(1)]
     public int? Closed { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

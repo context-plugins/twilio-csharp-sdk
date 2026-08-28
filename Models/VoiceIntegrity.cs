@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Metrics related to Voice Integrity enabled calls for the report period.
@@ -28,4 +29,7 @@ public record VoiceIntegrity
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("calls_per_bundle")]
     public IReadOnlyList<VoiceIntegrityCallsPerBundle>? CallsPerBundle { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

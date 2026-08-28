@@ -1,6 +1,6 @@
 # Reference
 
-> Source: [TwilioSdkClient](TwilioSdkClient.cs)
+> Source: [TwilioClient](TwilioClient.cs)
 
 <details>
 <summary><code>Task&lt;LookupResponse1&gt; CreateBulkLookup(LookupRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
@@ -99,9 +99,9 @@ try
 }
 catch (SdkException<CreateLookupPhoneNumberOverridesError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateLookupPhoneNumberOverridesError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -168,9 +168,9 @@ try
 }
 catch (SdkException<DeleteLookupPhoneNumberOverridesError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type DeleteLookupPhoneNumberOverridesError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -226,9 +226,9 @@ try
 }
 catch (SdkException<DeleteLookupRateLimitError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type DeleteLookupRateLimitError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -296,9 +296,9 @@ try
 }
 catch (SdkException<FetchLookupAccountRateLimitsError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchLookupAccountRateLimitsError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -364,9 +364,9 @@ try
 }
 catch (SdkException<FetchLookupPhoneNumberOverridesError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchLookupPhoneNumberOverridesError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -423,9 +423,9 @@ try
 }
 catch (SdkException<FetchLookupRateLimitError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchLookupRateLimitError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -558,9 +558,9 @@ try
 }
 catch (SdkException<UpdateLookupPhoneNumberOverridesError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type UpdateLookupPhoneNumberOverridesError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -618,9 +618,9 @@ try
 }
 catch (SdkException<UpdateLookupRateLimitError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type UpdateLookupRateLimitError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -4640,9 +4640,9 @@ try
 }
 catch (SdkException<UpdateCallRecordingError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type UpdateCallRecordingError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -24860,7 +24860,7 @@ catch (SdkException<RawError> ex)
 > Source: [ConversationsV2ActionApi](Api/ConversationsV2ActionApi.cs)
 
 <details>
-<summary><code>Task&lt;ConversationsV2Action&gt; CreateConversationAction(string conversationId, V2ConversationsActionsRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;ConversationsV2Action&gt; CreateConversationAction(string conversationId, ConversationsV2SendMessageActionRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -24893,9 +24893,9 @@ try
 }
 catch (SdkException<CreateConversationActionError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateConversationActionError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -24911,7 +24911,7 @@ catch (SdkException<CreateConversationActionError> ex)
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>conversationId</code> | <code>string</code> | - |
-| <code>body</code> | <code>[V2ConversationsActionsRequest](Models/OneOf/V2ConversationsActionsRequest.cs)</code> | - |
+| <code>body</code> | <code>[ConversationsV2SendMessageActionRequest](Models/ConversationsV2SendMessageActionRequest.cs)</code> | - |
 
 </dd>
 </dl>
@@ -24962,9 +24962,9 @@ try
 }
 catch (SdkException<FetchConversationActionError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchConversationActionError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25036,9 +25036,9 @@ try
 }
 catch (SdkException<CreateCommunicationInConversationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateCommunicationInConversationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25105,9 +25105,9 @@ try
 }
 catch (SdkException<FetchCommunicationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchCommunicationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25176,9 +25176,9 @@ try
 }
 catch (SdkException<ListCommunicationByConversationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type ListCommunicationByConversationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25251,9 +25251,9 @@ try
 }
 catch (SdkException<CreateConfigurationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateConfigurationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25320,9 +25320,9 @@ try
 }
 catch (SdkException<DeleteConfigurationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type DeleteConfigurationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25389,9 +25389,9 @@ try
 }
 catch (SdkException<FetchConfiguration2Error> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchConfiguration2Error
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25457,9 +25457,9 @@ try
 }
 catch (SdkException<ListConfigurationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type ListConfigurationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25527,9 +25527,9 @@ try
 }
 catch (SdkException<UpdateConfiguration2Error> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type UpdateConfiguration2Error
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25601,9 +25601,9 @@ try
 }
 catch (SdkException<CreateConversationWithConfigError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateConversationWithConfigError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25671,9 +25671,9 @@ try
 }
 catch (SdkException<DeleteConversationAsyncError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type DeleteConversationAsyncError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25740,9 +25740,9 @@ try
 }
 catch (SdkException<FetchConversation2Error> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchConversation2Error
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25808,9 +25808,9 @@ try
 }
 catch (SdkException<ListConversationByAccountError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type ListConversationByAccountError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25879,9 +25879,9 @@ try
 }
 catch (SdkException<PatchConversationByIdError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type PatchConversationByIdError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -25948,9 +25948,9 @@ try
 }
 catch (SdkException<UpdateConversationByIdError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type UpdateConversationByIdError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -26023,9 +26023,9 @@ try
 }
 catch (SdkException<FetchOperationStatusError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchOperationStatusError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -26095,9 +26095,9 @@ try
 }
 catch (SdkException<CreateParticipantInConversationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateParticipantInConversationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -26164,9 +26164,9 @@ try
 }
 catch (SdkException<FetchParticipant2Error> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchParticipant2Error
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -26233,9 +26233,9 @@ try
 }
 catch (SdkException<ListParticipantByConversationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type ListParticipantByConversationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -26305,9 +26305,9 @@ try
 }
 catch (SdkException<UpdateParticipantInConversationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type UpdateParticipantInConversationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -33695,7 +33695,7 @@ catch (SdkException<RawError> ex)
 > Source: [MessagingV1BrandRegistration](Api/MessagingV1BrandRegistration.cs)
 
 <details>
-<summary><code>Task&lt;MessagingV1BrandRegistrations&gt; CreateBrandRegistrations(string customerProfileBundleSid, string a2PprofileBundleSid, string? brandType, bool? mock, bool? skipAutomaticSecVet, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
+<summary><code>Task&lt;MessagingV1BrandRegistrations&gt; CreateBrandRegistrations(string customerProfileBundleSid, string a2PProfileBundleSid, string? brandType, bool? mock, bool? skipAutomaticSecVet, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>
 
 <dl>
 <dd>
@@ -33719,7 +33719,7 @@ A Messaging Service resource to add and fetch Brand Registrations.
 try
 {
     var response = await client.MessagingV1BrandRegistration.CreateBrandRegistrations(customerProfileBundleSid,
-        a2PprofileBundleSid,
+        a2PProfileBundleSid,
         brandType,
         mock,
         skipAutomaticSecVet);
@@ -33742,7 +33742,7 @@ catch (SdkException<RawError> ex)
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>customerProfileBundleSid</code> | <code>string</code> | - |
-| <code>a2PprofileBundleSid</code> | <code>string</code> | - |
+| <code>a2PProfileBundleSid</code> | <code>string</code> | - |
 | <code>brandType</code> | <code>string?</code> | - |
 | <code>mock</code> | <code>bool?</code> | - |
 | <code>skipAutomaticSecVet</code> | <code>bool?</code> | - |
@@ -38009,9 +38009,9 @@ try
 }
 catch (SdkException<CreateV3TypingIndicatorError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateV3TypingIndicatorError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -38960,9 +38960,9 @@ try
 }
 catch (SdkException<CreateSenderIdRegistrationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateSenderIdRegistrationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -39033,9 +39033,9 @@ try
 }
 catch (SdkException<CreateSenderIdRegistrationEmbeddedSessionError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateSenderIdRegistrationEmbeddedSessionError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```
@@ -58324,9 +58324,9 @@ try
 }
 catch (SdkException<CreateQueryResultsError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetV3InsightsDomainsConversationsQuery400Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateQueryResultsError
+        // TODO: Handle 'error' of type V3InsightsDomainsConversationsQuery400Error1
     }
 }
 ```
@@ -58393,9 +58393,9 @@ try
 }
 catch (SdkException<FetchMetadataError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetV3InsightsDomainsConversationsMetadata400Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchMetadataError
+        // TODO: Handle 'error' of type V3InsightsDomainsConversationsMetadata400Error1
     }
 }
 ```
@@ -58439,9 +58439,9 @@ try
 }
 catch (SdkException<FetchQueryResultsError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetV3InsightsDomainsConversationsQuery400Error1(out var error))
     {
-        // TODO: Handle 'error' of type FetchQueryResultsError
+        // TODO: Handle 'error' of type V3InsightsDomainsConversationsQuery400Error1
     }
 }
 ```
@@ -61844,9 +61844,9 @@ try
 }
 catch (SdkException<CreateVerificationError> ex)
 {
-    if (ex.Error.TryGetError(out var error))
+    if (ex.Error.TryGetAccountsCallsRecordingsSidJson201041408Error1(out var error))
     {
-        // TODO: Handle 'error' of type CreateVerificationError
+        // TODO: Handle 'error' of type AccountsCallsRecordingsSidJson201041408Error1
     }
 }
 ```

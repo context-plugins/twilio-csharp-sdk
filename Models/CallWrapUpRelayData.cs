@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record CallWrapUpRelayData
 {
@@ -18,4 +19,7 @@ public record CallWrapUpRelayData
 
     [JsonPropertyName("call_wrap_up")]
     public required CallWrapUpEvent CallWrapUp { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

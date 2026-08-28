@@ -1,9 +1,10 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record StatusCallback1
 {
@@ -13,4 +14,7 @@ public record StatusCallback1
 
     [JsonPropertyName("method")]
     public Method21? Method { get; init; } = Method21.Post;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

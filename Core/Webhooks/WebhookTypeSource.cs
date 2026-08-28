@@ -1,7 +1,7 @@
 using System;
 using System.Text.Json;
 
-namespace TwilioSdk.Core.Webhooks;
+namespace Twilio.Core.Webhooks;
 
 internal abstract record WebhookTypeSource
 {

@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 [JsonConverter(typeof(StringEnumConverter<Method21>))]
 public sealed record Method21 : StringEnum<Method21>

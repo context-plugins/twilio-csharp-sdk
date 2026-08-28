@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
-/// Type of Participant in the Conversation.
+/// Content type discriminator.
 /// </summary>
 [JsonConverter(typeof(StringEnumConverter<Type11>))]
 public sealed record Type11 : StringEnum<Type11>
@@ -13,11 +13,7 @@ public sealed record Type11 : StringEnum<Type11>
     {
     }
 
-    public static readonly Type11 HumanAgent = new("HUMAN_AGENT");
-
-    public static readonly Type11 Customer = new("CUSTOMER");
-
-    public static readonly Type11 AiAgent = new("AI_AGENT");
+    public static readonly Type11 Text = new("TEXT");
 
     public static Type11 FromValue(string value) => FromValueCore(value);
 }

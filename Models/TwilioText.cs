@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Type containing only plain text-based content

@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The type of the requested phone number. One of <c>LOCAL</c>, <c>UNKNOWN</c>, <c>MOBILE</c>, <c>TOLL-FREE</c>.

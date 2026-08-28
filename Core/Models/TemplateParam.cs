@@ -1,4 +1,4 @@
-namespace TwilioSdk.Core.Models;
+namespace Twilio.Core.Models;
 
 internal readonly record struct TemplateParam(string Key, object? Value)
 {

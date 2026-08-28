@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApiV2010AccountAvailablePhoneNumberCountryAvailablePhoneNumberLocal
 {
@@ -94,4 +95,7 @@ public record ApiV2010AccountAvailablePhoneNumberCountryAvailablePhoneNumberLoca
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("capabilities")]
     public Capabilities? Capabilities { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

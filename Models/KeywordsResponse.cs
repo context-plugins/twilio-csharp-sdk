@@ -1,8 +1,9 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record KeywordsResponse
 {
@@ -25,4 +26,7 @@ public record KeywordsResponse
     /// </summary>
     [JsonPropertyName("config")]
     public required IReadOnlyList<KeywordConfiguration> Config { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

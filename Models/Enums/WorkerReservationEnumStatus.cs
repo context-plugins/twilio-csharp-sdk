@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The current status of the reservation. Can be: <c>pending</c>, <c>accepted</c>, <c>rejected</c>, <c>timeout</c>, <c>canceled</c>, or <c>rescinded</c>.

@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Business information associated with the application.
@@ -12,4 +13,7 @@ public record BusinessInformation
     /// </summary>
     [JsonPropertyName("customer_facing_profile")]
     public required string CustomerFacingProfile { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

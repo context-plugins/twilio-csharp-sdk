@@ -2,16 +2,16 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core;
-using TwilioSdk.Core.Exceptions;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Core.Request;
-using TwilioSdk.Core.Response;
-using TwilioSdk.Errors;
-using TwilioSdk.Models;
-using TwilioSdk.Models.OneOf;
+using Twilio.Core;
+using Twilio.Core.Exceptions;
+using Twilio.Core.Models;
+using Twilio.Core.Request;
+using Twilio.Core.Response;
+using Twilio.Errors;
+using Twilio.Models;
+using Twilio.Models.OneOf;
 
-namespace TwilioSdk.Api;
+namespace Twilio.Api;
 
 /// <summary>
 /// Send typing indicators to OTT channel recipients (WhatsApp, Apple Messages for Business).

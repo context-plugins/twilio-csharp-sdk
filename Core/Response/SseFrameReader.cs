@@ -5,9 +5,9 @@ using System.Net.ServerSentEvents;
 using System.Runtime.CompilerServices;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core.Exceptions;
+using Twilio.Core.Exceptions;
 
-namespace TwilioSdk.Core.Response;
+namespace Twilio.Core.Response;
 
 internal static class SseFrameReader
 {

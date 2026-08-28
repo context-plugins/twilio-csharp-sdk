@@ -1,6 +1,6 @@
-using TwilioSdk.Servers;
+using Twilio.Servers;
 
-namespace TwilioSdk;
+namespace Twilio;
 
 public class ServerOptions
 {

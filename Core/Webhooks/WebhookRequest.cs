@@ -6,7 +6,7 @@ using System.Linq;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace TwilioSdk.Core.Webhooks;
+namespace Twilio.Core.Webhooks;
 
 public sealed class WebhookRequest
 {

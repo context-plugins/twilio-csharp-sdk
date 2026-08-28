@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// Reported outcome indicating whether there is confirmation that the Message recipient performed a tracked user action. Can be: <c>unconfirmed</c> or <c>confirmed</c>. For more details see <see href="https://www.twilio.com/docs/messaging/guides/send-message-feedback-to-twilio">How to Optimize Message Deliverability with Message Feedback</see>.

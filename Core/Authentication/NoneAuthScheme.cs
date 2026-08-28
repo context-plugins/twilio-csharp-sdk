@@ -2,7 +2,7 @@ using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace TwilioSdk.Core.Authentication;
+namespace Twilio.Core.Authentication;
 
 internal sealed class NoneAuthScheme : IAuthScheme
 {

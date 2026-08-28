@@ -1,8 +1,9 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Partial configuration update for an existing conversation. Only statusCallbacks can be modified.
@@ -16,4 +17,7 @@ public record ConversationsV2PatchConversationConfiguration
     [JsonPropertyName("statusCallbacks")]
     [MaxLength(20)]
     public IReadOnlyList<ConversationsV2StatusCallbackConfig>? StatusCallbacks { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

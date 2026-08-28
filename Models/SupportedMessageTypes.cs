@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record SupportedMessageTypes
 {
@@ -10,4 +11,7 @@ public record SupportedMessageTypes
     /// </summary>
     [JsonPropertyName("message_types")]
     public required IReadOnlyList<MessageTypeConfig> MessageTypes { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

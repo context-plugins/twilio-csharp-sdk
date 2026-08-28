@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using System.Net.Http.Headers;
-using TwilioSdk.Core.Models;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Core.Extensions;
+namespace Twilio.Core.Extensions;
 
 internal static class HttpRequestExtensions
 {

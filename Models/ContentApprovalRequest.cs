@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Content approval request body
@@ -18,4 +19,7 @@ public record ContentApprovalRequest
     /// </summary>
     [JsonPropertyName("category")]
     public required string Category { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

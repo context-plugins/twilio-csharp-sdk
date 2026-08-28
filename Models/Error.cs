@@ -1,8 +1,9 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Error details if the operation failed. Follows RFC 9457 Problem Details.
@@ -45,4 +46,7 @@ public record Error
     [JsonPropertyName("instance")]
     [Format(FormatKind.Uri)]
     public string? Instance { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

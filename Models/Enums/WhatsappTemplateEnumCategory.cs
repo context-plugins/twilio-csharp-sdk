@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The Category of this WhatsApp Template. One of <c>ACCOUNT_UPDATE</c>, <c>ALERT_UPDATE</c>, <c>APPOINTMENT_UPDATE</c>, <c>AUTO_REPLY</c>, <c>ISSUE_RESOLUTION</c>, <c>PAYMENT_UPDATE</c>, <c>PERSONAL_FINANCE_UPDATE</c>, <c>RESERVATION_UPDATE</c>, <c>SHIPPING_UPDATE</c>, <c>TICKET_UPDATE</c>, <c>TRANSPORTATION_UPDATE</c>, <c>MARKETING</c>, <c>AUTHENTICATION</c>, <c>UTILITY</c>, <c>OTP</c> or <c>TRANSACTIONAL</c>.

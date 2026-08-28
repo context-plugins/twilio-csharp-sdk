@@ -1,6 +1,7 @@
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record CallSummaryCrelayInterruptions
 {
@@ -9,4 +10,7 @@ public record CallSummaryCrelayInterruptions
 
     [JsonPropertyName("agent_to_customer")]
     public int? AgentToCustomer { get; init; } = 0;
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -1,4 +1,4 @@
-namespace TwilioSdk.Core.Validation;
+namespace Twilio.Core.Validation;
 
 public enum FormatKind
 {

@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace TwilioSdk.Core.Models;
+namespace Twilio.Core.Models;
 
 [DebuggerDisplay("{GetDebuggerDisplay(),nq}")]
 internal readonly record struct Optional<TValue>

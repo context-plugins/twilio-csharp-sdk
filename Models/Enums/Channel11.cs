@@ -1,10 +1,10 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
-/// Channel type for the Participant address.
+/// The messaging channel. Must be "APPLE".
 /// </summary>
 [JsonConverter(typeof(StringEnumConverter<Channel11>))]
 public sealed record Channel11 : StringEnum<Channel11>
@@ -13,15 +13,7 @@ public sealed record Channel11 : StringEnum<Channel11>
     {
     }
 
-    public static readonly Channel11 Voice = new("VOICE");
-
-    public static readonly Channel11 Sms = new("SMS");
-
-    public static readonly Channel11 Rcs = new("RCS");
-
-    public static readonly Channel11 Whatsapp = new("WHATSAPP");
-
-    public static readonly Channel11 Chat = new("CHAT");
+    public static readonly Channel11 Apple = new("APPLE");
 
     public static Channel11 FromValue(string value) => FromValueCore(value);
 }

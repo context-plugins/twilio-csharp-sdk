@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using Microsoft.Extensions.Logging;
 
-namespace TwilioSdk.Core.Configuration;
+namespace Twilio.Core.Configuration;
 
 public record LoggingOptions
 {

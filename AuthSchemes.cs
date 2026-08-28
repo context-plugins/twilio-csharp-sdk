@@ -1,13 +1,13 @@
-using TwilioSdk.Core.Authentication;
-using TwilioSdk.Core.Authentication.Basic;
+using Twilio.Core.Authentication;
+using Twilio.Core.Authentication.Basic;
 
-namespace TwilioSdk;
+namespace Twilio;
 
 internal sealed class AuthSchemes
 {
     public IAuthScheme AccountSidAuthToken { get; }
 
-    public AuthSchemes(TwilioSdkClientOptions options)
+    public AuthSchemes(TwilioClientOptions options)
     {
         AccountSidAuthToken = BasicAuthScheme.Create(options.AccountSidAuthToken);
     }

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Net;
 using System.Net.Http;
 
-namespace TwilioSdk.Core.Configuration;
+namespace Twilio.Core.Configuration;
 
 public record RetryOptions
 {

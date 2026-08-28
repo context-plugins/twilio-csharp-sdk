@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// whatsapp/flows templates allow you to send multiple messages in a set order with text or select options

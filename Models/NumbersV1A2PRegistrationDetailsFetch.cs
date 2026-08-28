@@ -1,8 +1,9 @@
 using System;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 /// <summary>
 /// Single A2P registration details response including brand and campaign compliance registration SIDs
@@ -80,4 +81,7 @@ public record NumbersV1A2PRegistrationDetailsFetch
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^BU[0-9a-fA-F]{32}$")]
     public string? BrandComplianceRegistrationSid { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

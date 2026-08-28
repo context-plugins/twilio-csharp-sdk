@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The messaging use case type for the RCS sender. Allowed values are <c>PROMOTIONAL</c>, <c>TRANSACTIONAL</c>, <c>OTP</c>, <c>MULTI_USE</c>. Defaults to <c>MULTI_USE</c> if not provided. Cannot be modified after launch.

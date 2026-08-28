@@ -1,11 +1,12 @@
 using System.Text.Json.Serialization;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record AuthenticationAction
 {
     [JsonPropertyName("type")]
-    public string Type { get; } = "COPY_CODE";
+    public required AuthenticationActionType Type { get; init; }
 
     [JsonPropertyName("copy_code_text")]
     public required string CopyCodeText { get; init; }

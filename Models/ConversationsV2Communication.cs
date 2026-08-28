@@ -2,9 +2,10 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.AnyOf;
+using Twilio.Core.Models;
+using Twilio.Models.AnyOf;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ConversationsV2Communication
 {
@@ -76,4 +77,7 @@ public record ConversationsV2Communication
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("occurredAt")]
     public DateTimeOffset? OccurredAt { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

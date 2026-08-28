@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The type of phone number of the Bundle's ownership request.  Can be <c>local</c>, <c>mobile</c>, <c>national</c>, or <c>toll-free</c>.

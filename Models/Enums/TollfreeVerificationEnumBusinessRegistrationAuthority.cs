@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The organizational authority for business registrations. Required for all business types except SOLE_PROPRIETOR.
@@ -35,7 +35,7 @@ public sealed record TollfreeVerificationEnumBusinessRegistrationAuthority : Str
 
     public static readonly TollfreeVerificationEnumBusinessRegistrationAuthority Nzbn = new("NZBN");
 
-    public static readonly TollfreeVerificationEnumBusinessRegistrationAuthority UstIdNr = new("USt-IdNr");
+    public static readonly TollfreeVerificationEnumBusinessRegistrationAuthority UStIdNr = new("USt-IdNr");
 
     public static readonly TollfreeVerificationEnumBusinessRegistrationAuthority Cif = new("CIF");
 

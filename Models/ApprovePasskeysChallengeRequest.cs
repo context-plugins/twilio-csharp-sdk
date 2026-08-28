@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ApprovePasskeysChallengeRequest
 {
@@ -34,4 +35,7 @@ public record ApprovePasskeysChallengeRequest
     /// </summary>
     [JsonPropertyName("response")]
     public required Response1 Response { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

@@ -2,10 +2,10 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Core.Response;
+using Twilio.Core.Models;
+using Twilio.Core.Response;
 
-namespace TwilioSdk.Core.ErrorResponse;
+namespace Twilio.Core.ErrorResponse;
 
 public abstract class ApiError
 {

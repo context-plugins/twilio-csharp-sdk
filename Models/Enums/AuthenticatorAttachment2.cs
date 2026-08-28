@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// A string that indicates the mechanism by which the WebAuthn implementation is attached to the authenticator at the time the associated <c>navigator.credentials.create()</c> or <c>navigator.credentials.get()</c> call completes.

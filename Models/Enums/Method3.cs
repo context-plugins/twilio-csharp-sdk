@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Enum;
+using Twilio.Core.Enum;
 
-namespace TwilioSdk.Models.Enums;
+namespace Twilio.Models.Enums;
 
 /// <summary>
 /// The HTTP method Twilio will use when requesting the above <c>Url</c>. Either <c>GET</c> or <c>POST</c>. Default is <c>POST</c>.

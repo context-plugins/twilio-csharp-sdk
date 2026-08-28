@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record RiskParameters
 {
@@ -9,4 +10,7 @@ public record RiskParameters
     [JsonPropertyName("partner_sub_id")]
     [MaxLength(64)]
     public string? PartnerSubId { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

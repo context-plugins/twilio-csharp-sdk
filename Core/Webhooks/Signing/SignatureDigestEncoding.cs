@@ -1,6 +1,6 @@
 using System;
 
-namespace TwilioSdk.Core.Webhooks.Signing;
+namespace Twilio.Core.Webhooks.Signing;
 
 internal abstract record SignatureDigestEncoding
 {

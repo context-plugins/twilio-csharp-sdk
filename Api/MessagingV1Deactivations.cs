@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core;
-using TwilioSdk.Core.ErrorResponse;
-using TwilioSdk.Core.Exceptions;
-using TwilioSdk.Core.Extensions;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Core.Request;
-using TwilioSdk.Core.Response;
+using Twilio.Core;
+using Twilio.Core.ErrorResponse;
+using Twilio.Core.Exceptions;
+using Twilio.Core.Extensions;
+using Twilio.Core.Models;
+using Twilio.Core.Request;
+using Twilio.Core.Response;
 
-namespace TwilioSdk.Api;
+namespace Twilio.Api;
 
 public sealed class MessagingV1Deactivations
 {

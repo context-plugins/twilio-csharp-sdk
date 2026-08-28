@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
 using System.Net.Http.Headers;
-using TwilioSdk.Core.Models;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Core.Pagination.States;
+namespace Twilio.Core.Pagination.States;
 
 internal sealed record LinkState<TResponse> : IPageState<TResponse, LinkState<TResponse>>
 {

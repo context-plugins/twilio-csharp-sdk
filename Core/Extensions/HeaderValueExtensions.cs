@@ -3,7 +3,7 @@ using System.Globalization;
 using System.Linq;
 using System.Net.Http.Headers;
 
-namespace TwilioSdk.Core.Extensions;
+namespace Twilio.Core.Extensions;
 
 internal static class HeaderValueExtensions
 {

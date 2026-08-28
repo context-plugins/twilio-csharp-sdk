@@ -1,3 +1,3 @@
-namespace TwilioSdk.Core.Models;
+namespace Twilio.Core.Models;
 
 public readonly record struct HeaderParam(string Key, object? Value);

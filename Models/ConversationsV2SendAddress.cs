@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record ConversationsV2SendAddress
 {
@@ -19,7 +20,7 @@ public record ConversationsV2SendAddress
     /// Channel type for sending communications. Note: VOICE is receive-only and not supported for send operations.
     /// </summary>
     [JsonPropertyName("channel")]
-    public required Channel2 Channel { get; init; }
+    public required Channel21 Channel { get; init; }
 
     /// <summary>
     /// Optional Participant ID. If omitted, the system will resolve or create the participant based on address and channel.
@@ -27,4 +28,7 @@ public record ConversationsV2SendAddress
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("participantId")]
     public string? ParticipantId { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

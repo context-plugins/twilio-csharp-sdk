@@ -1,6 +1,6 @@
 using System;
 
-namespace TwilioSdk.Core.Exceptions;
+namespace Twilio.Core.Exceptions;
 
 public sealed class SseTimeoutException : SseException
 {

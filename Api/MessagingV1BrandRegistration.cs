@@ -2,15 +2,15 @@ using System;
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core;
-using TwilioSdk.Core.ErrorResponse;
-using TwilioSdk.Core.Exceptions;
-using TwilioSdk.Core.Models;
-using TwilioSdk.Core.Request;
-using TwilioSdk.Core.Response;
-using TwilioSdk.Models;
+using Twilio.Core;
+using Twilio.Core.ErrorResponse;
+using Twilio.Core.Exceptions;
+using Twilio.Core.Models;
+using Twilio.Core.Request;
+using Twilio.Core.Response;
+using Twilio.Models;
 
-namespace TwilioSdk.Api;
+namespace Twilio.Api;
 
 public sealed class MessagingV1BrandRegistration
 {
@@ -29,7 +29,7 @@ public sealed class MessagingV1BrandRegistration
     /// A Messaging Service resource to add and fetch Brand Registrations.
     /// </summary>
     /// <param name="customerProfileBundleSid"></param>
-    /// <param name="a2PprofileBundleSid"></param>
+    /// <param name="a2PProfileBundleSid"></param>
     /// <param name="brandType"></param>
     /// <param name="mock"></param>
     /// <param name="skipAutomaticSecVet"></param>
@@ -38,7 +38,7 @@ public sealed class MessagingV1BrandRegistration
     /// <returns>A <see cref="Task{TResult}"/> of <see cref="MessagingV1BrandRegistrations"/> instance.</returns>
     /// <exception cref="SdkException{TResult}"> of <see cref="RawError"/> when the server returns an error response.</exception>
     public Task<MessagingV1BrandRegistrations> CreateBrandRegistrations(string customerProfileBundleSid,
-        string a2PprofileBundleSid,
+        string a2PProfileBundleSid,
         string? brandType,
         bool? mock,
         bool? skipAutomaticSecVet,
@@ -50,7 +50,7 @@ public sealed class MessagingV1BrandRegistration
             [new HeaderParam("Idempotency-Key", Guid.NewGuid())],
             HttpMethod.Post,
             FormUrlEncodedRequest.Create([new Param("CustomerProfileBundleSid", customerProfileBundleSid),
-                    new Param("A2PProfileBundleSid", a2PprofileBundleSid),
+                    new Param("A2PProfileBundleSid", a2PProfileBundleSid),
                     new Param("BrandType", brandType),
                     new Param("Mock", mock),
                     new Param("SkipAutomaticSecVet", skipAutomaticSecVet)]),

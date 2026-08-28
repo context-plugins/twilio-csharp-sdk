@@ -1,11 +1,12 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using TwilioSdk.Core.Validation;
-using TwilioSdk.Core.Validation.Attributes;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Core.Validation;
+using Twilio.Core.Validation.Attributes;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record CreateHostedNumbersHostedNumberOrderRequest
 {
@@ -133,4 +134,7 @@ public record CreateHostedNumbersHostedNumberOrderRequest
     [StringLength(34, MinimumLength = 34)]
     [RegularExpression("^RI[0-9a-fA-F]{32}$")]
     public string? VerificationDocumentSid { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

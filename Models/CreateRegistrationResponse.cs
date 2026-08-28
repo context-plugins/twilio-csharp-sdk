@@ -1,7 +1,8 @@
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record CreateRegistrationResponse
 {
@@ -24,4 +25,7 @@ public record CreateRegistrationResponse
     /// </summary>
     [JsonPropertyName("inquiry_session_token")]
     public required string InquirySessionToken { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

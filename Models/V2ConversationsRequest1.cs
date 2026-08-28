@@ -1,7 +1,8 @@
 using System.Text.Json.Serialization;
-using TwilioSdk.Models.Enums;
+using Twilio.Core.Models;
+using Twilio.Models.Enums;
 
-namespace TwilioSdk.Models;
+namespace Twilio.Models;
 
 public record V2ConversationsRequest1
 {
@@ -17,4 +18,7 @@ public record V2ConversationsRequest1
     /// </summary>
     [JsonPropertyName("status")]
     public required Status7 Status { get; init; }
+
+    [JsonExtensionData]
+    public AdditionalProperties AdditionalProperties { get; init; } = [];
 }

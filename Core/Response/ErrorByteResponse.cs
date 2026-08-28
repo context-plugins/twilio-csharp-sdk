@@ -1,9 +1,9 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using TwilioSdk.Core.Models;
+using Twilio.Core.Models;
 
-namespace TwilioSdk.Core.Response;
+namespace Twilio.Core.Response;
 
 internal sealed class ErrorByteResponse : IResponse<ErrorByteContent>
 {
