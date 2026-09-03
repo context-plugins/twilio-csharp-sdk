@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `Api/FlexV
 ### CreateInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInsightsQuestionnairesCategory(string? authorization, string name, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsQuestionnairesCategory`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `Api/FlexV
 ### DeleteInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteInsightsQuestionnairesCategory(string categorySid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -29,6 +31,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `Api/FlexV
 ### ListInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsQuestionnairesCategory(long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`pageSize` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -42,6 +45,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `Api/FlexV
 ### UpdateInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInsightsQuestionnairesCategory(string categorySid, string? authorization, string name, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsQuestionnairesCategory`

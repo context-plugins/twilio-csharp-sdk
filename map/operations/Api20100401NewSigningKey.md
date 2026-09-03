@@ -8,6 +8,7 @@ Accessor: `client.Api20100401NewSigningKey` · Source: `Api/Api20100401NewSignin
 
 ### CreateNewSigningKey
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateNewSigningKey(string accountSid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountNewSigningKey`

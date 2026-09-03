@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// Brand Registration status. One of "PENDING", "APPROVED", "FAILED", "IN_REVIEW", "DELETION_PENDING", "DELETION_FAILED", "SUSPENDED".

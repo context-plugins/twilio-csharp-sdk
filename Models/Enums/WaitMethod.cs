@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The HTTP method we should use to call <c>wait_url</c>. Can be <c>GET</c> or <c>POST</c> and the default is <c>POST</c>. When using a static audio file, this should be <c>GET</c> so that we can cache the file.

@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1CustomerProfilesChannelEndpointAssignment` · Source
 ### CreateCustomerProfileChannelEndpointAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCustomerProfileChannelEndpointAssignment(string customerProfileSid, string channelEndpointType, string channelEndpointSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileChannelEndpointAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1CustomerProfilesChannelEndpointAssignment` · Source
 ### DeleteCustomerProfileChannelEndpointAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteCustomerProfileChannelEndpointAssignment(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.TrusthubV1CustomerProfilesChannelEndpointAssignment` · Source
 ### FetchCustomerProfileChannelEndpointAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCustomerProfileChannelEndpointAssignment(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileChannelEndpointAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.TrusthubV1CustomerProfilesChannelEndpointAssignment` · Source
 ### ListCustomerProfileChannelEndpointAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCustomerProfileChannelEndpointAssignment(string customerProfileSid, string? channelEndpointSid, string? channelEndpointSids, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`channelEndpointSid` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `ChannelEndpointSid` ← `channelEndpointSid`, `ChannelEndpointSids` ← `channelEndpointSids`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

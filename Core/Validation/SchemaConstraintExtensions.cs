@@ -3,7 +3,7 @@ using System.Net;
 using System.Net.Sockets;
 using System.Text.RegularExpressions;
 
-namespace Twilio.Core.Validation;
+namespace TwilioSdk.Core.Validation;
 
 internal static class SchemaConstraintExtensions
 {

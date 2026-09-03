@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AuthCallsIpAccessControlListMapping` · Source: `Ap
 
 ### CreateSipAuthCallsIpAccessControlListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, string ipAccessControlListSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SipAuthCallsIpAccessControlListMapping`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401AuthCallsIpAccessControlListMapping` · Source: `Ap
 
 ### DeleteSipAuthCallsIpAccessControlListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipAuthCallsIpAccessControlListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SipAuthCallsIpAccessControlListMapping`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401AuthCallsIpAccessControlListMapping` · Source: `Ap
 
 ### ListSipAuthCallsIpAccessControlListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

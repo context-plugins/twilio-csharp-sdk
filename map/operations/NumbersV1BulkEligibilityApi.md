@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1BulkEligibilityApi` · Source: `Api/NumbersV1BulkElig
 ### CreateBulkEligibility
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBulkEligibility(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV1BulkEligibility`
@@ -21,6 +22,7 @@ Accessor: `client.NumbersV1BulkEligibilityApi` · Source: `Api/NumbersV1BulkElig
 ### FetchBulkEligibility
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBulkEligibility(string requestId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1BulkEligibility`
 - **Error**: `SdkException<RawError>` — **Case B**

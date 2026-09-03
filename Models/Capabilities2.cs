@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Set of booleans describing the capabilities hosted on Twilio's platform. SMS is currently only supported.

@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1PoliciesApi` · Source: `Api/TrusthubV1PoliciesApi.c
 ### FetchPolicies
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPolicies(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1Policies`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1PoliciesApi` · Source: `Api/TrusthubV1PoliciesApi.c
 ### ListPolicies
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPolicies(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

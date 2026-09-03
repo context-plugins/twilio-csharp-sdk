@@ -8,6 +8,7 @@ Accessor: `client.Api20100401UserDefinedMessageSubscription` · Source: `Api/Api
 
 ### CreateUserDefinedMessageSubscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateUserDefinedMessageSubscription(string accountSid, string callSid, string callback, string? idempotencyKey, Method3? method, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `idempotencyKey` — nullable, no default → **must pass explicitly**
   - `method` — nullable, no default → **must pass explicitly**
@@ -21,6 +22,7 @@ Accessor: `client.Api20100401UserDefinedMessageSubscription` · Source: `Api/Api
 
 ### DeleteUserDefinedMessageSubscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteUserDefinedMessageSubscription(string accountSid, string callSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**

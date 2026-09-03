@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
-using Twilio.Models.AnyOf;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Models.AnyOf;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ListUsAppToPersonResponse
 {

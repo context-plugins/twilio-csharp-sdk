@@ -9,6 +9,7 @@ Accessor: `client.ProxyV1Participant` · Source: `Api/ProxyV1Participant.cs` · 
 ### CreateParticipant2
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateParticipant2(string serviceSid, string sessionSid, string identifier, string? friendlyName, string? proxyIdentifier, string? proxyIdentifierSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
   - `proxyIdentifier` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.ProxyV1Participant` · Source: `Api/ProxyV1Participant.cs` · 
 ### DeleteParticipant2
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteParticipant2(string serviceSid, string sessionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.ProxyV1Participant` · Source: `Api/ProxyV1Participant.cs` · 
 ### FetchParticipant3
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchParticipant3(string serviceSid, string sessionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ProxyV1ServiceSessionParticipant`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.ProxyV1Participant` · Source: `Api/ProxyV1Participant.cs` · 
 ### ListParticipant2
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListParticipant2(string serviceSid, string sessionSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

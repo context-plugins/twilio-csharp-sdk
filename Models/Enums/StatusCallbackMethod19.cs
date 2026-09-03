@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The HTTP method Twilio uses when sending <c>status_callback</c> requests. Possible values are <c>GET</c> and <c>POST</c>. Default is <c>POST</c>.

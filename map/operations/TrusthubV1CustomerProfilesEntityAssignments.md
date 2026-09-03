@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `Api/T
 ### CreateCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCustomerProfileEntityAssignment(string customerProfileSid, string objectSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEntityAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `Api/T
 ### DeleteCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteCustomerProfileEntityAssignment(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `Api/T
 ### FetchCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCustomerProfileEntityAssignment(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEntityAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `Api/T
 ### ListCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCustomerProfileEntityAssignment(string customerProfileSid, string? objectType, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`objectType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `ObjectType` ← `objectType`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

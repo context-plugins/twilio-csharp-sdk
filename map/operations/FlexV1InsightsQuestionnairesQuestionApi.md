@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesQuestionApi` · Source: `Api/FlexV
 ### CreateInsightsQuestionnairesQuestion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInsightsQuestionnairesQuestion(string? authorization, string categorySid, string question, string answerSetId, bool allowNa, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
   - `description` — nullable, no default → **must pass explicitly**
@@ -22,6 +23,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesQuestionApi` · Source: `Api/FlexV
 ### DeleteInsightsQuestionnairesQuestion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteInsightsQuestionnairesQuestion(string questionSid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -30,6 +32,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesQuestionApi` · Source: `Api/FlexV
 ### ListInsightsQuestionnairesQuestion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsQuestionnairesQuestion(IReadOnlyList<string>? categorySid, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`categorySid` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `CategorySid` ← `categorySid`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -43,6 +46,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesQuestionApi` · Source: `Api/FlexV
 ### UpdateInsightsQuestionnairesQuestion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInsightsQuestionnairesQuestion(string questionSid, string? authorization, bool allowNa, string? categorySid, string? question, string? description, string? answerSetId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`authorization` … `answerSetId`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV1InsightsQuestionnairesQuestion`

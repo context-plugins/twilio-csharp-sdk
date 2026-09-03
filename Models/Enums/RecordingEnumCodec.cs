@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The codec used to encode the track. Can be: <c>VP8</c>, <c>H264</c>, <c>OPUS</c>, and <c>PCMU</c>.

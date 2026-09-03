@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The Interaction Channel's type. Can be: <c>sms</c>, <c>email</c>, <c>chat</c>, <c>whatsapp</c>, <c>web</c>, <c>messenger</c>, or <c>gbm</c>.

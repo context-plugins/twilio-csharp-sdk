@@ -1,4 +1,4 @@
-namespace Twilio.Core.Models;
+namespace TwilioSdk.Core.Models;
 
 internal enum SerializationFormat
 {

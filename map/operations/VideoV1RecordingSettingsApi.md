@@ -9,6 +9,7 @@ Accessor: `client.VideoV1RecordingSettingsApi` · Source: `Api/VideoV1RecordingS
 ### CreateRecordingSettings
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateRecordingSettings(string friendlyName, string? awsCredentialsSid, string? encryptionKeySid, string? awsS3Url, bool? awsStorageEnabled, bool? encryptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`awsCredentialsSid` … `encryptionEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VideoV1RecordingSettings`
@@ -21,6 +22,7 @@ Accessor: `client.VideoV1RecordingSettingsApi` · Source: `Api/VideoV1RecordingS
 ### FetchRecordingSettings
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRecordingSettings(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RecordingSettings`
 - **Error**: `SdkException<RawError>` — **Case B**

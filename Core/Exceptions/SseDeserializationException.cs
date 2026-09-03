@@ -1,6 +1,6 @@
 using System;
 
-namespace Twilio.Core.Exceptions;
+namespace TwilioSdk.Core.Exceptions;
 
 public sealed class SseDeserializationException : SseException
 {

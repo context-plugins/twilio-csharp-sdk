@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2Notification` · Source: `Api/VerifyV2Notification.cs`
 ### CreateNotification
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateNotification(string serviceSid, string identity, string challengeSid, int? ttl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ttl` — nullable, no default → **must pass explicitly**
 - **Returns**: `VerifyV2ServiceEntityChallengeNotification`

@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InteractionApi` · Source: `Api/FlexV1InteractionApi.cs`
 ### CreateInteraction
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInteraction(object channel, object? routing, string? interactionContextSid, string? webhookTtid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `routing` — nullable, no default → **must pass explicitly**
   - `interactionContextSid` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.FlexV1InteractionApi` · Source: `Api/FlexV1InteractionApi.cs`
 ### FetchInteraction2
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInteraction2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1Interaction`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +36,7 @@ Accessor: `client.FlexV1InteractionApi` · Source: `Api/FlexV1InteractionApi.cs`
 ### UpdateInteraction
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInteraction(string sid, string? webhookTtid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `webhookTtid` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1Interaction`

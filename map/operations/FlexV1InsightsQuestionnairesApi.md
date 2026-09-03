@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1Insight
 ### CreateInsightsQuestionnaires
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInsightsQuestionnaires(string? authorization, string name, string? description, bool? active, IReadOnlyList<string>? questionSids, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`authorization` … `questionSids`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV1InsightsQuestionnaires`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1Insight
 ### DeleteInsightsQuestionnaires
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteInsightsQuestionnaires(string questionnaireSid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -29,6 +31,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1Insight
 ### FetchInsightsQuestionnaires
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInsightsQuestionnaires(string questionnaireSid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsQuestionnaires`
@@ -41,6 +44,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1Insight
 ### ListInsightsQuestionnaires
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsQuestionnaires(bool? includeInactive, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`includeInactive` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `IncludeInactive` ← `includeInactive`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -54,6 +58,7 @@ Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1Insight
 ### UpdateInsightsQuestionnaires
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInsightsQuestionnaires(string questionnaireSid, string? authorization, bool active, string? name, string? description, IReadOnlyList<string>? questionSids, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`authorization` … `questionSids`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV1InsightsQuestionnaires`

@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Balance` · Source: `Api/Api20100401Balance.cs` · 
 
 ### FetchBalance
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBalance(string accountSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountBalance`
 - **Error**: `SdkException<RawError>` — **Case B**

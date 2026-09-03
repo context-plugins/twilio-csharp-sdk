@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// Indicates whether the payment method should be tokenized as a <c>one-time</c>, <c>reusable</c>, or <c>payment-method</c> token. The default value is <c>reusable</c>. Do not enter a charge amount when tokenizing. If a charge amount is entered, the payment method will be charged and not tokenized.

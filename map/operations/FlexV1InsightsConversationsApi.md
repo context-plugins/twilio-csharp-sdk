@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsConversationsApi` · Source: `Api/FlexV1Insights
 ### ListInsightsConversations
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsConversations(string? segmentId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

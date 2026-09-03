@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Partial configuration update for an existing conversation. Only statusCallbacks can be modified.

@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Application` · Source: `Api/Api20100401Application
 
 ### CreateApplication
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateApplication(string accountSid, string? apiVersion, string? voiceUrl, VoiceMethod7? voiceMethod, string? voiceFallbackUrl, VoiceFallbackMethod7? voiceFallbackMethod, string? statusCallback, StatusCallbackMethod6? statusCallbackMethod, bool? voiceCallerIdLookup, string? smsUrl, SmsMethod7? smsMethod, string? smsFallbackUrl, SmsFallbackMethod7? smsFallbackMethod, string? smsStatusCallback, string? messageStatusCallback, string? friendlyName, bool? publicApplicationConnectEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 16 params (`apiVersion` … `publicApplicationConnectEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountApplication`
@@ -24,12 +25,14 @@ Accessor: `client.Api20100401Application` · Source: `Api/Api20100401Application
 
 ### DeleteApplication
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteApplication(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchApplication
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchApplication(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountApplication`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.Api20100401Application` · Source: `Api/Api20100401Application
 
 ### ListApplication
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListApplication(string accountSid, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -52,6 +56,7 @@ Accessor: `client.Api20100401Application` · Source: `Api/Api20100401Application
 
 ### UpdateApplication
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateApplication(string accountSid, string sid, string? friendlyName, string? apiVersion, string? voiceUrl, VoiceMethod7? voiceMethod, string? voiceFallbackUrl, VoiceFallbackMethod7? voiceFallbackMethod, string? statusCallback, StatusCallbackMethod6? statusCallbackMethod, bool? voiceCallerIdLookup, string? smsUrl, SmsMethod7? smsMethod, string? smsFallbackUrl, SmsFallbackMethod7? smsFallbackMethod, string? smsStatusCallback, string? messageStatusCallback, bool? publicApplicationConnectEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 16 params (`friendlyName` … `publicApplicationConnectEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountApplication`

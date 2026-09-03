@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2Evaluation` · Source: `Api/NumbersV2Evaluation.cs` �
 ### CreateEvaluation
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateEvaluation(string bundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleEvaluation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.NumbersV2Evaluation` · Source: `Api/NumbersV2Evaluation.cs` �
 ### FetchEvaluation
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEvaluation(string bundleSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleEvaluation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -31,6 +33,7 @@ Accessor: `client.NumbersV2Evaluation` · Source: `Api/NumbersV2Evaluation.cs` �
 ### ListEvaluation
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEvaluation(string bundleSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

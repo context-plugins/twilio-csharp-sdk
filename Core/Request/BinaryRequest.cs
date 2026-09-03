@@ -1,9 +1,9 @@
 using System.Net.Http;
 using System.Net.Http.Headers;
-using Twilio.Core.Extensions;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Extensions;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Core.Request;
+namespace TwilioSdk.Core.Request;
 
 internal sealed class BinaryRequest : IRequest
 {

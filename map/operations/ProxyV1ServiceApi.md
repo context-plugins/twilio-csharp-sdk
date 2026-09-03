@@ -9,6 +9,7 @@ Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 
 ### CreateService4
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateService4(string uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`defaultTtl` … `chatInstanceSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ProxyV1Service`
@@ -23,6 +24,7 @@ Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 
 ### DeleteService4
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 
 ### FetchService4
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ProxyV1Service`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 
 ### ListService4
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListService4(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -56,6 +60,7 @@ Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 
 ### UpdateService3
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateService3(string sid, string? uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 8 params (`uniqueName` … `chatInstanceSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ProxyV1Service`

@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The software that will handle inbound messages. <see href="https://www.twilio.com/docs/flex/developer/messaging/manage-flows#integration-types">Integration Type</see> can be: <c>studio</c>, <c>external</c>,  or <c>task</c>.

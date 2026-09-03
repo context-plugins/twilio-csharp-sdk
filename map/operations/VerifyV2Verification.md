@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2Verification` · Source: `Api/VerifyV2Verification.cs`
 ### CreateVerification
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateVerification(string serviceSid, string to, string channel, string? customFriendlyName, string? customMessage, string? sendDigits, string? locale, string? customCode, string? amount, string? payee, object? rateLimits, object? channelConfiguration, string? appHash, string? templateSid, string? templateCustomSubstitutions, string? deviceIp, bool? enableSnaClientToken, MessageEnumRiskCheck? riskCheck, string? tags, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 16 params (`customFriendlyName` … `tags`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2ServiceVerification`
@@ -25,6 +26,7 @@ Accessor: `client.VerifyV2Verification` · Source: `Api/VerifyV2Verification.cs`
 ### FetchVerification
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchVerification(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceVerification`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -36,6 +38,7 @@ Accessor: `client.VerifyV2Verification` · Source: `Api/VerifyV2Verification.cs`
 ### UpdateVerification
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateVerification(string serviceSid, string sid, VerificationEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceVerification`
 - **Error**: `SdkException<RawError>` — **Case B**

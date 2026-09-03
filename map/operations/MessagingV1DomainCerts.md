@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1DomainCerts` · Source: `Api/MessagingV1DomainCerts
 ### DeleteDomainCertV4
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteDomainCertV4(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.MessagingV1DomainCerts` · Source: `Api/MessagingV1DomainCerts
 ### FetchDomainCertV4
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDomainCertV4(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1DomainCertV4`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.MessagingV1DomainCerts` · Source: `Api/MessagingV1DomainCerts
 ### UpdateDomainCertV4
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateDomainCertV4(string domainSid, string tlsCert, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1DomainCertV4`
 - **Error**: `SdkException<RawError>` — **Case B**

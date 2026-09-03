@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `Api/ConversationsV
 ### FetchConversationMessageReceipt
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConversationMessageReceipt(string conversationSid, string messageSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ConversationConversationMessageConversationMessageReceipt`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `Api/ConversationsV
 ### FetchServiceConversationMessageReceipt
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceConversationMessageReceipt(string chatServiceSid, string conversationSid, string messageSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ServiceConversationMessageReceipt`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -31,6 +33,7 @@ Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `Api/ConversationsV
 ### ListConversationMessageReceipt
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConversationMessageReceipt(string conversationSid, string messageSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -46,6 +49,7 @@ Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `Api/ConversationsV
 ### ListServiceConversationMessageReceipt
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceConversationMessageReceipt(string chatServiceSid, string conversationSid, string messageSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

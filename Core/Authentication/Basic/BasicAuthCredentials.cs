@@ -1,7 +1,7 @@
 using System;
 using System.Text;
 
-namespace Twilio.Core.Authentication.Basic;
+namespace TwilioSdk.Core.Authentication.Basic;
 
 public sealed class BasicAuthCredentials
 {

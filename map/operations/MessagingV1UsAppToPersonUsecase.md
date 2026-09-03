@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1UsAppToPersonUsecase` · Source: `Api/MessagingV1Us
 ### FetchUsAppToPersonUsecase
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchUsAppToPersonUsecase(string messagingServiceSid, string? brandRegistrationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `brandRegistrationSid` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `BrandRegistrationSid` ← `brandRegistrationSid`

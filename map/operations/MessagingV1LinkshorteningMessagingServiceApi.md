@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1LinkshorteningMessagingServiceApi` · Source: `Api/
 ### CreateLinkshorteningMessagingService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateLinkshorteningMessagingService(string domainSid, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1LinkshorteningMessagingService`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.MessagingV1LinkshorteningMessagingServiceApi` · Source: `Api/
 ### DeleteLinkshorteningMessagingService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteLinkshorteningMessagingService(string domainSid, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**

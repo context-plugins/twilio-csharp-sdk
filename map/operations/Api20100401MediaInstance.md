@@ -8,12 +8,14 @@ Accessor: `client.Api20100401MediaInstance` · Source: `Api/Api20100401MediaInst
 
 ### DeleteMedia
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteMedia(string accountSid, string messageSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchMedia
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchMedia(string accountSid, string messageSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountMessageMedia`
 - **Error**: `SdkException<RawError>` — **Case B**

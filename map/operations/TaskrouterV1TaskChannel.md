@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChann
 ### CreateTaskChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateTaskChannel(string workspaceSid, string friendlyName, string uniqueName, bool? channelOptimizedRouting, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `channelOptimizedRouting` — nullable, no default → **must pass explicitly**
 - **Returns**: `TaskrouterV1WorkspaceTaskChannel`
@@ -21,6 +22,7 @@ Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChann
 ### DeleteTaskChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteTaskChannel(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChann
 ### FetchTaskChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTaskChannel(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TaskrouterV1WorkspaceTaskChannel`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChann
 ### ListTaskChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListTaskChannel(string workspaceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChann
 ### UpdateTaskChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateTaskChannel(string workspaceSid, string sid, string? friendlyName, bool? channelOptimizedRouting, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
   - `channelOptimizedRouting` — nullable, no default → **must pass explicitly**

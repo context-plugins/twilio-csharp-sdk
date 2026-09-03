@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1TaskQueueRealTimeStatistics` · Source: `Api/Taskr
 ### FetchTaskQueueRealTimeStatistics
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTaskQueueRealTimeStatistics(string workspaceSid, string taskQueueSid, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `taskChannel` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `TaskChannel` ← `taskChannel`

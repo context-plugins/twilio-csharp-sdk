@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV2ActionApi` · Source: `Api/ConversationsV2Actio
 ### CreateConversationAction
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateConversationAction(string conversationId, ConversationsV2SendMessageActionRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2Action`
 - **Error**: `SdkException<CreateConversationActionError>` — **Case A (typed)**
@@ -24,6 +25,7 @@ Accessor: `client.ConversationsV2ActionApi` · Source: `Api/ConversationsV2Actio
 ### FetchConversationAction
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConversationAction(string conversationId, string actionId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2Action`
 - **Error**: `SdkException<FetchConversationActionError>` — **Case A (typed)**

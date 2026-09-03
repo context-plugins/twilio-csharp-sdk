@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2EndUser` · Source: `Api/NumbersV2EndUser.cs` · 5 op
 ### CreateEndUser
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateEndUser(string friendlyName, EndUserEnumType type, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `attributes` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV2RegulatoryComplianceEndUser`
@@ -22,6 +23,7 @@ Accessor: `client.NumbersV2EndUser` · Source: `Api/NumbersV2EndUser.cs` · 5 op
 ### DeleteEndUser
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteEndUser(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.NumbersV2EndUser` · Source: `Api/NumbersV2EndUser.cs` · 5 op
 ### FetchEndUser
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEndUser(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceEndUser`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.NumbersV2EndUser` · Source: `Api/NumbersV2EndUser.cs` · 5 op
 ### ListEndUser
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEndUser(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -55,6 +59,7 @@ Accessor: `client.NumbersV2EndUser` · Source: `Api/NumbersV2EndUser.cs` · 5 op
 ### UpdateEndUser
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateEndUser(string sid, string? friendlyName, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
   - `attributes` — nullable, no default → **must pass explicitly**

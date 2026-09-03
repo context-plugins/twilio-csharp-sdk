@@ -8,12 +8,14 @@ Accessor: `client.Api20100401RecordingTranscription` · Source: `Api/Api20100401
 
 ### DeleteRecordingTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteRecordingTranscription(string accountSid, string recordingSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchRecordingTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRecordingTranscription(string accountSid, string recordingSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountRecordingRecordingTranscription`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401RecordingTranscription` · Source: `Api/Api20100401
 
 ### ListRecordingTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRecordingTranscription(string accountSid, string recordingSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

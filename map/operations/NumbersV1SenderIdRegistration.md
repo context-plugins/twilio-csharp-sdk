@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1SenderIdRegistration` · Source: `Api/NumbersV1Sender
 ### CreateSenderIdRegistration
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSenderIdRegistration(NumbersV1CreateEmbeddedRegistrationRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1CreateEmbeddedRegistrationResponse`
 - **Error**: `SdkException<CreateSenderIdRegistrationError>` — **Case A (typed)**

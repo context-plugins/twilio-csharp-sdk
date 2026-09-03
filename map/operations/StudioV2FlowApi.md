@@ -9,6 +9,7 @@ Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 oper
 ### CreateFlow
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateFlow(string friendlyName, FlowEnumStatus status, object definition, string? commitMessage, string? authorSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `commitMessage` — nullable, no default → **must pass explicitly**
   - `authorSid` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 oper
 ### DeleteFlow2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteFlow2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 oper
 ### FetchFlow2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchFlow2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV2Flow`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 oper
 ### ListFlow2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListFlow2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -56,6 +60,7 @@ Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 oper
 ### UpdateFlow
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateFlow(string sid, FlowEnumStatus status, string? friendlyName, object? definition, string? commitMessage, string? authorSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`friendlyName` … `authorSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `StudioV2Flow`

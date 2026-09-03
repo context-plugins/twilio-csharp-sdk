@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsUserRolesApi` · Source: `Api/FlexV1InsightsUser
 ### FetchInsightsUserRoles
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInsightsUserRoles(string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsUserRoles`

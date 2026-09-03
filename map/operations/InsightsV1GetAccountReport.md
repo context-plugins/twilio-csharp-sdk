@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1GetAccountReport` · Source: `Api/InsightsV1GetAccou
 ### FetchAccountReport
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAccountReport(string reportId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsV2AccountReport`
 - **Error**: `SdkException<RawError>` — **Case B**

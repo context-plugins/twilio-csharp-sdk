@@ -9,6 +9,7 @@ Accessor: `client.NumbersV3HostedNumbersHostedNumberOrderApi` · Source: `Api/Nu
 ### CreateHostedNumbersHostedNumberOrder
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateHostedNumbersHostedNumberOrder(string phoneNumber, bool smsCapability, string? accountSid, string? friendlyName, string? uniqueName, IReadOnlyList<string>? ccEmails, string? smsUrl, AmdStatusCallbackMethod? smsMethod, string? smsFallbackUrl, AmdStatusCallbackMethod? smsFallbackMethod, string? statusCallbackUrl, AmdStatusCallbackMethod? statusCallbackMethod, string? smsApplicationSid, string? addressSid, string? email, DependentOrderEnumVerificationType? verificationType, string? verificationDocumentSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 15 params (`accountSid` … `verificationDocumentSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `NumbersV3HostedNumbersHostedNumberOrder`

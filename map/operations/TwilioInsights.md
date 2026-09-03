@@ -9,6 +9,7 @@ Accessor: `client.TwilioInsights` · Source: `Api/TwilioInsights.cs` · 3 operat
 ### CreateQueryResults
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateQueryResults(int? pageSize, InsightsQueryRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `pageSize` ← `pageSize`
@@ -28,6 +29,7 @@ Accessor: `client.TwilioInsights` · Source: `Api/TwilioInsights.cs` · 3 operat
 ### FetchMetadata
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchMetadata(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsMetadataResponse`
 - **Error**: `SdkException<FetchMetadataError>` — **Case A (typed)**
@@ -44,6 +46,7 @@ Accessor: `client.TwilioInsights` · Source: `Api/TwilioInsights.cs` · 3 operat
 ### FetchQueryResults
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchQueryResults(string pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Query params (wire ← C#)**: `pageToken` ← `pageToken`
 - **Returns**: `InsightsQueryResponse`

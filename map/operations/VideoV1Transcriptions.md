@@ -9,6 +9,7 @@ Accessor: `client.VideoV1Transcriptions` · Source: `Api/VideoV1Transcriptions.c
 ### CreateRoomTranscriptions
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateRoomTranscriptions(string roomSid, object? configuration, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `configuration` — nullable, no default → **must pass explicitly**
 - **Returns**: `VideoV1RoomRoomTranscriptions`
@@ -21,6 +22,7 @@ Accessor: `client.VideoV1Transcriptions` · Source: `Api/VideoV1Transcriptions.c
 ### FetchRoomTranscriptions
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRoomTranscriptions(string roomSid, string ttid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RoomRoomTranscriptions`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -32,6 +34,7 @@ Accessor: `client.VideoV1Transcriptions` · Source: `Api/VideoV1Transcriptions.c
 ### ListRoomTranscriptions
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRoomTranscriptions(string roomSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -47,6 +50,7 @@ Accessor: `client.VideoV1Transcriptions` · Source: `Api/VideoV1Transcriptions.c
 ### UpdateRoomTranscriptions
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRoomTranscriptions(string roomSid, string ttid, RoomTranscriptionsEnumStatus? status, object? configuration, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `status` — nullable, no default → **must pass explicitly**
   - `configuration` — nullable, no default → **must pass explicitly**

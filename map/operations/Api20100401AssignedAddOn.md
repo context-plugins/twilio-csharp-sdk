@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AssignedAddOn` · Source: `Api/Api20100401AssignedA
 
 ### CreateIncomingPhoneNumberAssignedAddOn
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, string installedAddOnSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401AssignedAddOn` · Source: `Api/Api20100401AssignedA
 
 ### DeleteIncomingPhoneNumberAssignedAddOn
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchIncomingPhoneNumberAssignedAddOn
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401AssignedAddOn` · Source: `Api/Api20100401AssignedA
 
 ### ListIncomingPhoneNumberAssignedAddOn
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

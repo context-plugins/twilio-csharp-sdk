@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2EndUserType` · Source: `Api/NumbersV2EndUserType.cs`
 ### FetchEndUserType
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEndUserType(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceEndUserType`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.NumbersV2EndUserType` · Source: `Api/NumbersV2EndUserType.cs`
 ### ListEndUserType
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEndUserType(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

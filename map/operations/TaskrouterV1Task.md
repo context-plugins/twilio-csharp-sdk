@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 op
 ### CreateTask
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateTask(string workspaceSid, int? timeout, int? priority, string? taskChannel, string? workflowSid, string? attributes, DateTimeOffset? virtualStartTime, string? routingTarget, string? ignoreCapacity, string? taskQueueSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 9 params (`timeout` … `taskQueueSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TaskrouterV1WorkspaceTask`
@@ -21,6 +22,7 @@ Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 op
 ### DeleteTask
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteTask(string workspaceSid, string sid, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ifMatch` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -29,6 +31,7 @@ Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 op
 ### FetchTask
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTask(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TaskrouterV1WorkspaceTask`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 op
 ### ListTask
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListTask(string workspaceSid, int? priority, IReadOnlyList<string>? assignmentStatus, string? workflowSid, string? workflowName, string? taskQueueSid, string? taskQueueName, string? evaluateTaskAttributes, string? routingTarget, string? ordering, bool? hasAddons, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 13 params (`priority` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Priority` ← `priority`, `AssignmentStatus` ← `assignmentStatus`, `WorkflowSid` ← `workflowSid`, `WorkflowName` ← `workflowName`, `TaskQueueSid` ← `taskQueueSid`, `TaskQueueName` ← `taskQueueName`, `EvaluateTaskAttributes` ← `evaluateTaskAttributes`, `RoutingTarget` ← `routingTarget`, `Ordering` ← `ordering`, `HasAddons` ← `hasAddons`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -53,6 +57,7 @@ Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 op
 ### UpdateTask
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateTask(string workspaceSid, string sid, string? ifMatch, string? attributes, TaskEnumStatus? assignmentStatus, string? reason, int? priority, string? taskChannel, DateTimeOffset? virtualStartTime, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`ifMatch` … `virtualStartTime`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TaskrouterV1WorkspaceTask`

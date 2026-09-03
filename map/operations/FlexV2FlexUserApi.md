@@ -9,6 +9,7 @@ Accessor: `client.FlexV2FlexUserApi` · Source: `Api/FlexV2FlexUserApi.cs` · 2 
 ### FetchFlexUser
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchFlexUser(string instanceSid, string flexUserSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV2FlexUser`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.FlexV2FlexUserApi` · Source: `Api/FlexV2FlexUserApi.cs` · 2 
 ### UpdateFlexUser
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateFlexUser(string instanceSid, string flexUserSid, string? email, string? userSid, string? locale, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `email` — nullable, no default → **must pass explicitly**
   - `userSid` — nullable, no default → **must pass explicitly**

@@ -9,6 +9,7 @@ Accessor: `client.VideoV1Anonymize` · Source: `Api/VideoV1Anonymize.cs` · 1 op
 ### UpdateRoomParticipantAnonymize
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRoomParticipantAnonymize(string roomSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantAnonymize`
 - **Error**: `SdkException<RawError>` — **Case B**

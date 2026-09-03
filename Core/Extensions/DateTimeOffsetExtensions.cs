@@ -1,7 +1,7 @@
 using System;
 using System.Globalization;
 
-namespace Twilio.Core.Extensions;
+namespace TwilioSdk.Core.Extensions;
 
 internal static class DateTimeOffsetExtensions
 {

@@ -8,12 +8,14 @@ Accessor: `client.Api20100401Transcription` · Source: `Api/Api20100401Transcrip
 
 ### DeleteTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteTranscription(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTranscription(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountTranscription`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401Transcription` · Source: `Api/Api20100401Transcrip
 
 ### ListTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListTranscription(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

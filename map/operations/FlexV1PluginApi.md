@@ -9,6 +9,7 @@ Accessor: `client.FlexV1PluginApi` · Source: `Api/FlexV1PluginApi.cs` · 4 oper
 ### CreatePlugin
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePlugin(string? flexMetadata, string uniqueName, string? friendlyName, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
   - `friendlyName` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.FlexV1PluginApi` · Source: `Api/FlexV1PluginApi.cs` · 4 oper
 ### FetchPlugin
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPlugin(string sid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1Plugin`
@@ -35,6 +37,7 @@ Accessor: `client.FlexV1PluginApi` · Source: `Api/FlexV1PluginApi.cs` · 4 oper
 ### ListPlugin
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPlugin(long? pageSize, int? page, string? pageToken, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`pageSize` … `flexMetadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -48,6 +51,7 @@ Accessor: `client.FlexV1PluginApi` · Source: `Api/FlexV1PluginApi.cs` · 4 oper
 ### UpdatePlugin
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdatePlugin(string sid, string? flexMetadata, string? friendlyName, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
   - `friendlyName` — nullable, no default → **must pass explicitly**

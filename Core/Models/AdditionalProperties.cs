@@ -4,9 +4,9 @@ using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Text.Json;
-using Twilio.Core.Extensions;
+using TwilioSdk.Core.Extensions;
 
-namespace Twilio.Core.Models;
+namespace TwilioSdk.Core.Models;
 
 public sealed class AdditionalProperties : IDictionary<string, JsonElement>, IEquatable<AdditionalProperties>
 {

@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The field in the <see href="https://www.twilio.com/docs/usage/api/usage-record">UsageRecord</see> resource that fires the trigger.  Can be: <c>count</c>, <c>usage</c>, or <c>price</c>, as described in the <see href="https://www.twilio.com/docs/usage/api/usage-record#usage-count-price">UsageRecords documentation</see>.

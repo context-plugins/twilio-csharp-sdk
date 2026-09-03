@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 oper
 ### CreateWebhook
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateWebhook(string serviceSid, string friendlyName, IReadOnlyList<string> eventTypes, string webhookUrl, WebhookEnumStatus? status, WebhookEnumVersion? version, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `status` — nullable, no default → **must pass explicitly**
   - `version` — nullable, no default → **must pass explicitly**
@@ -24,6 +25,7 @@ Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 oper
 ### DeleteWebhook
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteWebhook(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -31,6 +33,7 @@ Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 oper
 ### FetchWebhook
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWebhook(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceWebhook`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -42,6 +45,7 @@ Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 oper
 ### ListWebhook
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListWebhook(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -57,6 +61,7 @@ Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 oper
 ### UpdateWebhook
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateWebhook(string serviceSid, string sid, string? friendlyName, IReadOnlyList<string>? eventTypes, string? webhookUrl, WebhookEnumStatus? status, WebhookEnumVersion? version, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`friendlyName` … `version`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2ServiceWebhook`

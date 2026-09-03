@@ -9,6 +9,7 @@ Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 
 ### CreateSyncMapItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSyncMapItem(string serviceSid, string mapSid, string key, object data, int? ttl, int? itemTtl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ttl` — nullable, no default → **must pass explicitly**
   - `itemTtl` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 
 ### DeleteSyncMapItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSyncMapItem(string serviceSid, string mapSid, string key, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ifMatch` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -31,6 +33,7 @@ Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 
 ### FetchSyncMapItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSyncMapItem(string serviceSid, string mapSid, string key, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapItem`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -42,6 +45,7 @@ Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 
 ### ListSyncMapItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSyncMapItem(string serviceSid, string mapSid, ChallengeEnumListOrders? order, string? from, SyncMapItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`order` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Order` ← `order`, `From` ← `from`, `Bounds` ← `bounds`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -57,6 +61,7 @@ Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 
 ### UpdateSyncMapItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSyncMapItem(string serviceSid, string mapSid, string key, string? ifMatch, object? data, int? ttl, int? itemTtl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`ifMatch` … `collectionTtl`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `SyncV1ServiceSyncMapSyncMapItem`

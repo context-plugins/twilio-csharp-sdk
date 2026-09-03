@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `Api/MessagingV1
 ### CreateDestinationAlphaSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateDestinationAlphaSender(string serviceSid, string alphaSender, string? isoCountryCode, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `isoCountryCode` — nullable, no default → **must pass explicitly**
 - **Returns**: `MessagingV1ServiceDestinationAlphaSender`
@@ -21,6 +22,7 @@ Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `Api/MessagingV1
 ### DeleteDestinationAlphaSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteDestinationAlphaSender(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `Api/MessagingV1
 ### FetchDestinationAlphaSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDestinationAlphaSender(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1ServiceDestinationAlphaSender`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `Api/MessagingV1
 ### ListDestinationAlphaSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListDestinationAlphaSender(string serviceSid, string? isoCountryCode, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`isoCountryCode` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `IsoCountryCode` ← `isoCountryCode`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

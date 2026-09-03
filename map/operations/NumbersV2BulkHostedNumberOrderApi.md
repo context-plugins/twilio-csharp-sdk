@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2BulkHostedNumberOrderApi` · Source: `Api/NumbersV2Bu
 ### CreateBulkHostedNumberOrder
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBulkHostedNumberOrder(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV2BulkHostedNumberOrder`
@@ -21,6 +22,7 @@ Accessor: `client.NumbersV2BulkHostedNumberOrderApi` · Source: `Api/NumbersV2Bu
 ### FetchBulkHostedNumberOrder
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBulkHostedNumberOrder(string bulkHostingSid, string? orderStatus, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `orderStatus` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `OrderStatus` ← `orderStatus`

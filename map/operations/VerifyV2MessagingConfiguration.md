@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2Messag
 ### CreateMessagingConfiguration
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateMessagingConfiguration(string serviceSid, string country, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceMessagingConfiguration`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2Messag
 ### DeleteMessagingConfiguration
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteMessagingConfiguration(string serviceSid, string country, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2Messag
 ### FetchMessagingConfiguration
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchMessagingConfiguration(string serviceSid, string country, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceMessagingConfiguration`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2Messag
 ### ListMessagingConfiguration
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListMessagingConfiguration(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -53,6 +57,7 @@ Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2Messag
 ### UpdateMessagingConfiguration
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateMessagingConfiguration(string serviceSid, string country, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceMessagingConfiguration`
 - **Error**: `SdkException<RawError>` — **Case B**

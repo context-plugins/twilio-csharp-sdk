@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsSettingsAnswerSetsApi` · Source: `Api/FlexV1Ins
 ### FetchInsightsSettingsAnswersets
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInsightsSettingsAnswersets(string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsSettingsAnswersets`

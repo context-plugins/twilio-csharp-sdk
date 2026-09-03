@@ -8,6 +8,7 @@ Accessor: `client.Api20100401IpAccessControlList` · Source: `Api/Api20100401IpA
 
 ### CreateSipIpAccessControlList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipIpAccessControlList(string accountSid, string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipIpAccessControlList`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401IpAccessControlList` · Source: `Api/Api20100401IpA
 
 ### DeleteSipIpAccessControlList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipIpAccessControlList(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipIpAccessControlList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipIpAccessControlList(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipIpAccessControlList`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401IpAccessControlList` · Source: `Api/Api20100401IpA
 
 ### ListSipIpAccessControlList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipIpAccessControlList(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -48,6 +52,7 @@ Accessor: `client.Api20100401IpAccessControlList` · Source: `Api/Api20100401IpA
 
 ### UpdateSipIpAccessControlList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSipIpAccessControlList(string accountSid, string sid, string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipIpAccessControlList`
 - **Error**: `SdkException<RawError>` — **Case B**

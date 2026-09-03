@@ -8,6 +8,7 @@ Accessor: `client.Api20100401NewKey` · Source: `Api/Api20100401NewKey.cs` · 1 
 
 ### CreateNewKey
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateNewKey(string accountSid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountNewKey`

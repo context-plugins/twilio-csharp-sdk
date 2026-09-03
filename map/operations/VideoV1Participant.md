@@ -9,6 +9,7 @@ Accessor: `client.VideoV1Participant` · Source: `Api/VideoV1Participant.cs` · 
 ### FetchRoomParticipant
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRoomParticipant(string roomSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RoomRoomParticipant`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VideoV1Participant` · Source: `Api/VideoV1Participant.cs` · 
 ### ListRoomParticipant
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRoomParticipant(string roomSid, RoomParticipantEnumStatus? status, string? identity, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Status` ← `status`, `Identity` ← `identity`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -34,6 +36,7 @@ Accessor: `client.VideoV1Participant` · Source: `Api/VideoV1Participant.cs` · 
 ### UpdateRoomParticipant
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRoomParticipant(string roomSid, string sid, RoomParticipantEnumStatus? status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `status` — nullable, no default → **must pass explicitly**
 - **Returns**: `VideoV1RoomRoomParticipant`

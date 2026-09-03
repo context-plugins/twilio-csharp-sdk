@@ -8,6 +8,7 @@ Accessor: `client.Api20100401CallTranscription` · Source: `Api/Api20100401CallT
 
 ### CreateRealtimeTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateRealtimeTranscription(string accountSid, string callSid, string? name, RealtimeTranscriptionEnumTrack? track, string? statusCallbackUrl, StatusCallbackMethod17? statusCallbackMethod, string? inboundTrackLabel, string? outboundTrackLabel, bool? partialResults, string? languageCode, string? transcriptionEngine, bool? profanityFilter, string? speechModel, string? hints, bool? enableAutomaticPunctuation, string? intelligenceService, string? conversationConfiguration, string? conversationId, string? transcriptionConfigurationId, bool? enableProviderData, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 18 params (`name` … `enableProviderData`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountCallRealtimeTranscription`
@@ -21,6 +22,7 @@ Accessor: `client.Api20100401CallTranscription` · Source: `Api/Api20100401CallT
 
 ### UpdateRealtimeTranscription
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRealtimeTranscription(string accountSid, string callSid, string sid, RealtimeTranscriptionEnumUpdateStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountCallRealtimeTranscription`
 - **Error**: `SdkException<RawError>` — **Case B**

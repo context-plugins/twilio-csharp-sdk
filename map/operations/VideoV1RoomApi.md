@@ -9,6 +9,7 @@ Accessor: `client.VideoV1RoomApi` · Source: `Api/VideoV1RoomApi.cs` · 4 operat
 ### CreateRoom
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateRoom(bool? enableTurn, RoomEnumRoomType? type, string? uniqueName, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, int? maxParticipants, bool? recordParticipantsOnConnect, bool? transcribeParticipantsOnConnect, IReadOnlyList<RoomEnumVideoCodec>? videoCodecs, string? mediaRegion, object? recordingRules, object? transcriptionsConfiguration, bool? audioOnly, int? maxParticipantDuration, int? emptyRoomTimeout, int? unusedRoomTimeout, bool? largeRoom, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 17 params (`enableTurn` … `largeRoom`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VideoV1Room`
@@ -24,6 +25,7 @@ Accessor: `client.VideoV1RoomApi` · Source: `Api/VideoV1RoomApi.cs` · 4 operat
 ### FetchRoom
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRoom(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1Room`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -35,6 +37,7 @@ Accessor: `client.VideoV1RoomApi` · Source: `Api/VideoV1RoomApi.cs` · 4 operat
 ### ListRoom
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRoom(RecordingTranscriptionEnumStatus? status, string? uniqueName, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Status` ← `status`, `UniqueName` ← `uniqueName`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -49,6 +52,7 @@ Accessor: `client.VideoV1RoomApi` · Source: `Api/VideoV1RoomApi.cs` · 4 operat
 ### UpdateRoom
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRoom(string sid, RecordingTranscriptionEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1Room`
 - **Error**: `SdkException<RawError>` — **Case B**

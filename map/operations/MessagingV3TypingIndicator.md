@@ -9,6 +9,7 @@ Accessor: `client.MessagingV3TypingIndicator` · Source: `Api/MessagingV3TypingI
 ### CreateV3TypingIndicator
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateV3TypingIndicator(TypingIndicatorRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `V2IndicatorsTypingJsonResponse`
 - **Error**: `SdkException<CreateV3TypingIndicatorError>` — **Case A (typed)**

@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 
 ### CreateWorker
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateWorker(string workspaceSid, string friendlyName, string? activitySid, string? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `activitySid` — nullable, no default → **must pass explicitly**
   - `attributes` — nullable, no default → **must pass explicitly**
@@ -22,6 +23,7 @@ Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 
 ### DeleteWorker
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteWorker(string workspaceSid, string sid, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ifMatch` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -30,6 +32,7 @@ Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 
 ### FetchWorker
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWorker(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TaskrouterV1WorkspaceWorker`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 
 ### ListWorker
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListWorker(string workspaceSid, string? activityName, string? activitySid, string? available, string? friendlyName, string? targetWorkersExpression, string? taskQueueName, string? taskQueueSid, string? ordering, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 11 params (`activityName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `ActivityName` ← `activityName`, `ActivitySid` ← `activitySid`, `Available` ← `available`, `FriendlyName` ← `friendlyName`, `TargetWorkersExpression` ← `targetWorkersExpression`, `TaskQueueName` ← `taskQueueName`, `TaskQueueSid` ← `taskQueueSid`, `Ordering` ← `ordering`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -54,6 +58,7 @@ Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 
 ### UpdateWorker
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateWorker(string workspaceSid, string sid, string? ifMatch, string? activitySid, string? attributes, string? friendlyName, bool? rejectPendingReservations, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`ifMatch` … `rejectPendingReservations`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TaskrouterV1WorkspaceWorker`

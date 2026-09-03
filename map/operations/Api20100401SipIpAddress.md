@@ -8,6 +8,7 @@ Accessor: `client.Api20100401SipIpAddress` · Source: `Api/Api20100401SipIpAddre
 
 ### CreateSipIpAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipIpAddress(string accountSid, string ipAccessControlListSid, string friendlyName, string ipAddress, int? cidrPrefixLength, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `cidrPrefixLength` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountSipSipIpAccessControlListSipIpAddress`
@@ -19,12 +20,14 @@ Accessor: `client.Api20100401SipIpAddress` · Source: `Api/Api20100401SipIpAddre
 
 ### DeleteSipIpAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipIpAddress(string accountSid, string ipAccessControlListSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipIpAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipIpAddress(string accountSid, string ipAccessControlListSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipIpAccessControlListSipIpAddress`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -35,6 +38,7 @@ Accessor: `client.Api20100401SipIpAddress` · Source: `Api/Api20100401SipIpAddre
 
 ### ListSipIpAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipIpAddress(string accountSid, string ipAccessControlListSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -49,6 +53,7 @@ Accessor: `client.Api20100401SipIpAddress` · Source: `Api/Api20100401SipIpAddre
 
 ### UpdateSipIpAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSipIpAddress(string accountSid, string ipAccessControlListSid, string sid, string? ipAddress, string? friendlyName, int? cidrPrefixLength, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ipAddress` — nullable, no default → **must pass explicitly**
   - `friendlyName` — nullable, no default → **must pass explicitly**

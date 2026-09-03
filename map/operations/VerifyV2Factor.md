@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2Factor` · Source: `Api/VerifyV2Factor.cs` · 4 operat
 ### DeleteFactor
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteFactor(string serviceSid, string identity, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.VerifyV2Factor` · Source: `Api/VerifyV2Factor.cs` · 4 operat
 ### FetchFactor
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchFactor(string serviceSid, string identity, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceEntityFactor`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.VerifyV2Factor` · Source: `Api/VerifyV2Factor.cs` · 4 operat
 ### ListFactor
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListFactor(string serviceSid, string identity, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -42,6 +45,7 @@ Accessor: `client.VerifyV2Factor` · Source: `Api/VerifyV2Factor.cs` · 4 operat
 ### UpdateFactor
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateFactor(string serviceSid, string identity, string sid, string? authPayload, string? friendlyName, string? configNotificationToken, string? configSdkVersion, int? configTimeStep, int? configSkew, int? configCodeLength, FactorEnumTotpAlgorithms? configAlg, string? configNotificationPlatform, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 9 params (`authPayload` … `configNotificationPlatform`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2ServiceEntityFactor`

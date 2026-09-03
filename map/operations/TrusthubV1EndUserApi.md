@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs`
 ### CreateEndUser2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateEndUser2(string friendlyName, string type, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `attributes` — nullable, no default → **must pass explicitly**
 - **Returns**: `TrusthubV1EndUser`
@@ -21,6 +22,7 @@ Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs`
 ### DeleteEndUser2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteEndUser2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs`
 ### FetchEndUser2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEndUser2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1EndUser`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs`
 ### ListEndUser2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEndUser2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs`
 ### UpdateEndUser2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateEndUser2(string sid, string? friendlyName, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
   - `attributes` — nullable, no default → **must pass explicitly**

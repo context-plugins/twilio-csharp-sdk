@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### CreateConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateConversationScopedWebhook(string conversationSid, ConversationScopedWebhookEnumTarget target, string? configurationUrl, ConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, int? configurationReplayAfter, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`configurationUrl` … `configurationReplayAfter`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ConversationConversationScopedWebhook`
@@ -23,6 +24,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### CreateServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, ServiceConversationScopedWebhookEnumTarget target, string? configurationUrl, ServiceConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, int? configurationReplayAfter, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`configurationUrl` … `configurationReplayAfter`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook`
@@ -37,6 +39,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### DeleteConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteConversationScopedWebhook(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -44,6 +47,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### DeleteServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -51,6 +55,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### FetchConfigurationWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConfigurationWebhook(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ConfigurationConfigurationWebhook`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -62,6 +67,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### FetchConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConversationScopedWebhook(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ConversationConversationScopedWebhook`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -73,6 +79,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### FetchServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -84,6 +91,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### FetchServiceWebhookConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceWebhookConfiguration(string chatServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -95,6 +103,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### ListConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConversationScopedWebhook(string conversationSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -110,6 +119,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### ListServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -125,6 +135,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### UpdateConfigurationWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConfigurationWebhook(string? method, IReadOnlyList<string>? filters, string? preWebhookUrl, string? postWebhookUrl, ConfigurationWebhookEnumTarget? target, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`method` … `target`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ConfigurationConfigurationWebhook`
@@ -138,6 +149,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### UpdateConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConversationScopedWebhook(string conversationSid, string sid, string? configurationUrl, ConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`configurationUrl` … `configurationFlowSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ConversationConversationScopedWebhook`
@@ -151,6 +163,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### UpdateServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, string sid, string? configurationUrl, ServiceConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`configurationUrl` … `configurationFlowSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook`
@@ -164,6 +177,7 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 ### UpdateServiceWebhookConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceWebhookConfiguration(string chatServiceSid, string? preWebhookUrl, string? postWebhookUrl, IReadOnlyList<string>? filters, string? method, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`preWebhookUrl` … `method`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration`

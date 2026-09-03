@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Defines a capture rule with from and to addresses. Supports wildcard <c>*</c> for omnidirectional matching.

@@ -9,6 +9,7 @@ Accessor: `client.VideoV1CompositionSettingsApi` · Source: `Api/VideoV1Composit
 ### CreateCompositionSettings
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCompositionSettings(string friendlyName, string? awsCredentialsSid, string? encryptionKeySid, string? awsS3Url, bool? awsStorageEnabled, bool? encryptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`awsCredentialsSid` … `encryptionEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VideoV1CompositionSettings`
@@ -21,6 +22,7 @@ Accessor: `client.VideoV1CompositionSettingsApi` · Source: `Api/VideoV1Composit
 ### FetchCompositionSettings
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCompositionSettings(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1CompositionSettings`
 - **Error**: `SdkException<RawError>` — **Case B**

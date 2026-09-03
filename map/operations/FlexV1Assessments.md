@@ -9,6 +9,7 @@ Accessor: `client.FlexV1Assessments` · Source: `Api/FlexV1Assessments.cs` · 3 
 ### CreateInsightsAssessments
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInsightsAssessments(string? authorization, string categorySid, string categoryName, string segmentId, string agentId, double offset, string metricId, string metricName, string answerText, string answerId, string questionnaireSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsAssessments`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1Assessments` · Source: `Api/FlexV1Assessments.cs` · 3 
 ### ListInsightsAssessments
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsAssessments(string? segmentId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -34,6 +36,7 @@ Accessor: `client.FlexV1Assessments` · Source: `Api/FlexV1Assessments.cs` · 3 
 ### UpdateInsightsAssessments
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInsightsAssessments(string assessmentSid, string? authorization, double offset, string answerText, string answerId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsAssessments`

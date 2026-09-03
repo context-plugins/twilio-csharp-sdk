@@ -9,6 +9,7 @@ Accessor: `client.FlexV1PluginArchiveApi` · Source: `Api/FlexV1PluginArchiveApi
 ### UpdatePluginArchive
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdatePluginArchive(string sid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1PluginArchive`

@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1Notification` · Source: `Api/ConversationsV1No
 ### FetchServiceNotification
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceNotification(string chatServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceNotification`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.ConversationsV1Notification` · Source: `Api/ConversationsV1No
 ### UpdateServiceNotification
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceNotification(string chatServiceSid, bool? logEnabled, bool? newMessageEnabled, string? newMessageTemplate, string? newMessageSound, bool? newMessageBadgeCountEnabled, bool? addedToConversationEnabled, string? addedToConversationTemplate, string? addedToConversationSound, bool? removedFromConversationEnabled, string? removedFromConversationTemplate, string? removedFromConversationSound, bool? newMessageWithMediaEnabled, string? newMessageWithMediaTemplate, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 13 params (`logEnabled` … `newMessageWithMediaTemplate`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceNotification`

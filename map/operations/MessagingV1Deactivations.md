@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1Deactivations` · Source: `Api/MessagingV1Deactivat
 ### FetchDeactivation
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDeactivation(DateTimeOffset? date, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `date` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `Date` ← `date`

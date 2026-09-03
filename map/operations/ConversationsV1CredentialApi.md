@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1C
 ### CreateCredential
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCredential(CredentialEnumPushType type, string? friendlyName, string? certificate, string? privateKey, bool? sandbox, string? apiKey, string? secret, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`friendlyName` … `secret`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1Credential`
@@ -22,6 +23,7 @@ Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1C
 ### DeleteCredential
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteCredential(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1C
 ### FetchCredential
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCredential(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1Credential`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1C
 ### ListCredential
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCredential(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -55,6 +59,7 @@ Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1C
 ### UpdateCredential
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateCredential(string sid, CredentialEnumPushType? type, string? friendlyName, string? certificate, string? privateKey, bool? sandbox, string? apiKey, string? secret, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`type` … `secret`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1Credential`

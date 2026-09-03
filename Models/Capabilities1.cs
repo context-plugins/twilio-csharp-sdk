@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// The set of Boolean properties that describes the SMS, MMS, Voice, and Fax capabilities of the phone number.

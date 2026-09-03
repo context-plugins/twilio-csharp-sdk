@@ -9,6 +9,7 @@ Accessor: `client.ProxyV1PhoneNumber` · Source: `Api/ProxyV1PhoneNumber.cs` · 
 ### CreatePhoneNumber2
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePhoneNumber2(string serviceSid, string? sid, string? phoneNumber, bool? isReserved, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `sid` — nullable, no default → **must pass explicitly**
   - `phoneNumber` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.ProxyV1PhoneNumber` · Source: `Api/ProxyV1PhoneNumber.cs` · 
 ### DeletePhoneNumber2
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeletePhoneNumber2(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.ProxyV1PhoneNumber` · Source: `Api/ProxyV1PhoneNumber.cs` · 
 ### FetchPhoneNumber4
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPhoneNumber4(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ProxyV1ServicePhoneNumber`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.ProxyV1PhoneNumber` · Source: `Api/ProxyV1PhoneNumber.cs` · 
 ### ListPhoneNumber2
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPhoneNumber2(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -56,6 +60,7 @@ Accessor: `client.ProxyV1PhoneNumber` · Source: `Api/ProxyV1PhoneNumber.cs` · 
 ### UpdatePhoneNumber
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdatePhoneNumber(string serviceSid, string sid, bool? isReserved, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `isReserved` — nullable, no default → **must pass explicitly**
 - **Returns**: `ProxyV1ServicePhoneNumber`

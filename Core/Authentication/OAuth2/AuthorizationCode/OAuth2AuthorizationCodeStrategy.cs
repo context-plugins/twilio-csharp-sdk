@@ -5,12 +5,12 @@ using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Models;
-using Twilio.Core.Request;
-using Twilio.Core.Response;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
 
-namespace Twilio.Core.Authentication.OAuth2.AuthorizationCode;
+namespace TwilioSdk.Core.Authentication.OAuth2.AuthorizationCode;
 
 internal sealed class OAuth2AuthorizationCodeStrategy
     : IOAuth2RefreshableTokenStrategy<OAuth2AuthorizationCodeCredentials>

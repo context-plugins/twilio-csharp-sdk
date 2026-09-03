@@ -1,8 +1,8 @@
-# Twilio
+# Twilio SDK
 
 [![Built with APIMatic][apimatic-badge]][apimatic-url] [![License: MIT][license-badge]][license-url]
 
-The Twilio SDK for .NET provides access to the Twilio REST APIs from .NET applications.
+The Twilio SDK SDK for .NET provides access to the Twilio SDK REST APIs from .NET applications.
 
 > [!TIP]
 > **Looking for a specific signature, model, enum, or error type?** This SDK ships a generated,
@@ -19,7 +19,7 @@ This is the public Twilio REST API., Manage configurations, conversations, parti
 Add the .NET SDK as a project reference into your solution:
 
 ```bash
-dotnet add reference <path-to-sdk>/Twilio.csproj
+dotnet add reference <path-to-sdk>/TwilioSdk.csproj
 ```
 
 ---
@@ -28,10 +28,10 @@ dotnet add reference <path-to-sdk>/Twilio.csproj
 
 ### Dependency Injection
 
-Register the client with `IServiceCollection` and resolve it from the container. The `HttpClient` is managed by `IHttpClientFactory`. Configure the client's behavior through [TwilioClientOptions](TwilioClientOptions.cs).
+Register the client with `IServiceCollection` and resolve it from the container. The `HttpClient` is managed by `IHttpClientFactory`. Configure the client's behavior through [TwilioSdkClientOptions](TwilioSdkClientOptions.cs).
 
 ```csharp
-services.AddTwilioClient(options =>
+services.AddTwilioSdkClient(options =>
     {
         options.AccountSidAuthToken =
             new BasicAuthCredentials
@@ -46,13 +46,13 @@ services.AddTwilioClient(options =>
 
 ### Direct Instantiation
 
-Create the client by passing an `HttpClient` you manage yourself. Configure the client's behavior through [TwilioClientOptions](TwilioClientOptions.cs).
+Create the client by passing an `HttpClient` you manage yourself. Configure the client's behavior through [TwilioSdkClientOptions](TwilioSdkClientOptions.cs).
 
 ```csharp
 var httpClient = new HttpClient();
 // TODO: configure more client options here
 var options =
-    new TwilioClientOptions
+    new TwilioSdkClientOptions
     {
         AccountSidAuthToken = new BasicAuthCredentials
         {
@@ -61,7 +61,7 @@ var options =
         },
         Environment = ServerEnvironment.Production,
     };
-var client = new TwilioClient(httpClient, options);
+var client = new TwilioSdkClient(httpClient, options);
 ```
 
 ---
@@ -99,7 +99,7 @@ The map and the [API Reference](api-reference.md) answer different questions, an
 ## Best Practices
 
 > [!TIP]
-> Use a **single `TwilioClient` instance** for the lifetime of your application and
+> Use a **single `TwilioSdkClient` instance** for the lifetime of your application and
 > reuse it across all requests. Creating a new instance per request might exhaust the
 > connection pool.
 

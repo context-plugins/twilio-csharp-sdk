@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1CallSummaryApi` · Source: `Api/InsightsV1CallSummar
 ### FetchSummary
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSummary(string callSid, SummaryEnumProcessingState? processingState, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `processingState` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `ProcessingState` ← `processingState`

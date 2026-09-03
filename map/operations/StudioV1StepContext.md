@@ -9,6 +9,7 @@ Accessor: `client.StudioV1StepContext` · Source: `Api/StudioV1StepContext.cs` �
 ### FetchStepContext
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchStepContext(string flowSid, string engagementSid, string stepSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowEngagementStepStepContext`
 - **Error**: `SdkException<RawError>` — **Case B**

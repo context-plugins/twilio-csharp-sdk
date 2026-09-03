@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1WorkerChannel` · Source: `Api/TaskrouterV1WorkerC
 ### FetchWorkerChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWorkerChannel(string workspaceSid, string workerSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerChannel`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TaskrouterV1WorkerChannel` · Source: `Api/TaskrouterV1WorkerC
 ### ListWorkerChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListWorkerChannel(string workspaceSid, string workerSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -35,6 +37,7 @@ Accessor: `client.TaskrouterV1WorkerChannel` · Source: `Api/TaskrouterV1WorkerC
 ### UpdateWorkerChannel
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateWorkerChannel(string workspaceSid, string workerSid, string sid, int? capacity, bool? available, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `capacity` — nullable, no default → **must pass explicitly**
   - `available` — nullable, no default → **must pass explicitly**

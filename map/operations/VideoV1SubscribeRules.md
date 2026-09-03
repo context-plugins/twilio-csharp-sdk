@@ -9,6 +9,7 @@ Accessor: `client.VideoV1SubscribeRules` · Source: `Api/VideoV1SubscribeRules.c
 ### FetchRoomParticipantSubscribeRule
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRoomParticipantSubscribeRule(string roomSid, string participantSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VideoV1SubscribeRules` · Source: `Api/VideoV1SubscribeRules.c
 ### UpdateRoomParticipantSubscribeRule
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRoomParticipantSubscribeRule(string roomSid, string participantSid, object? rules, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `rules` — nullable, no default → **must pass explicitly**
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule`

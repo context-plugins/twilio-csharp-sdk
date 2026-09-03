@@ -9,6 +9,7 @@ Accessor: `client.V2ShortCodeApplications` · Source: `Api/V2ShortCodeApplicatio
 ### CreateShortCodeApplication
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateShortCodeApplication(CreateShortCodeApplicationRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `CreateShortCodeApplicationResponse`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -21,6 +22,7 @@ Accessor: `client.V2ShortCodeApplications` · Source: `Api/V2ShortCodeApplicatio
 ### FetchShortCodeApplication
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchShortCodeApplication(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ShortCodeApplication`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -32,6 +34,7 @@ Accessor: `client.V2ShortCodeApplications` · Source: `Api/V2ShortCodeApplicatio
 ### ListShortCodeApplications
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListShortCodeApplications(string? accountSid, string? isoCountry, string? status, string? friendlyName, string? sid, int? pageSize, int? page = 0, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`accountSid` … `pageSize`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
   - defaults: `page` = `0`

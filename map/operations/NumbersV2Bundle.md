@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2Bundle` · Source: `Api/NumbersV2Bundle.cs` · 5 oper
 ### CreateBundle
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBundle(string friendlyName, string email, string? statusCallback, string? regulationSid, string? isoCountry, BundleEnumEndUserType? endUserType, string? numberType, bool? isTest, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`statusCallback` … `isTest`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `NumbersV2RegulatoryComplianceBundle`
@@ -22,6 +23,7 @@ Accessor: `client.NumbersV2Bundle` · Source: `Api/NumbersV2Bundle.cs` · 5 oper
 ### DeleteBundle
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteBundle(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.NumbersV2Bundle` · Source: `Api/NumbersV2Bundle.cs` · 5 oper
 ### FetchBundle
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBundle(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceBundle`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.NumbersV2Bundle` · Source: `Api/NumbersV2Bundle.cs` · 5 oper
 ### ListBundle
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListBundle(BundleEnumStatus? status, string? bundleSids, string? friendlyName, string? regulationSid, string? isoCountry, string? numberType, BundleEnumEndUserType? endUserType, bool? hasValidUntilDate, BundleEnumSortBy? sortBy, BundleEnumSortDirection? sortDirection, DateTimeOffset? validUntilDate, DateTimeOffset? validUntilDateQuery, DateTimeOffset? validUntilDateQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 16 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Status` ← `status`, `BundleSids` ← `bundleSids`, `FriendlyName` ← `friendlyName`, `RegulationSid` ← `regulationSid`, `IsoCountry` ← `isoCountry`, `NumberType` ← `numberType`, `EndUserType` ← `endUserType`, `HasValidUntilDate` ← `hasValidUntilDate`, `SortBy` ← `sortBy`, `SortDirection` ← `sortDirection`, `ValidUntilDate` ← `validUntilDate`, `ValidUntilDate<` ← `validUntilDateQuery`, `ValidUntilDate>` ← `validUntilDateQueryQuery`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -57,6 +61,7 @@ Accessor: `client.NumbersV2Bundle` · Source: `Api/NumbersV2Bundle.cs` · 5 oper
 ### UpdateBundle
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateBundle(string sid, BundleEnumStatus? status, string? statusCallback, string? friendlyName, string? email, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`status` … `email`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `NumbersV2RegulatoryComplianceBundle`

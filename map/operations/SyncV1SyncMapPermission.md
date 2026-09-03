@@ -9,6 +9,7 @@ Accessor: `client.SyncV1SyncMapPermission` · Source: `Api/SyncV1SyncMapPermissi
 ### DeleteSyncMapPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSyncMapPermission(string serviceSid, string mapSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.SyncV1SyncMapPermission` · Source: `Api/SyncV1SyncMapPermissi
 ### FetchSyncMapPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSyncMapPermission(string serviceSid, string mapSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapPermission`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.SyncV1SyncMapPermission` · Source: `Api/SyncV1SyncMapPermissi
 ### ListSyncMapPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSyncMapPermission(string serviceSid, string mapSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -42,6 +45,7 @@ Accessor: `client.SyncV1SyncMapPermission` · Source: `Api/SyncV1SyncMapPermissi
 ### UpdateSyncMapPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSyncMapPermission(string serviceSid, string mapSid, string identity, bool read, bool write, bool manage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapPermission`
 - **Error**: `SdkException<RawError>` — **Case B**

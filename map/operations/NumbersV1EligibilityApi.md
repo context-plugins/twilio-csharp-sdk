@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1EligibilityApi` · Source: `Api/NumbersV1EligibilityA
 ### CreateEligibility
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateEligibility(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV1Eligibility`

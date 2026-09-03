@@ -9,6 +9,7 @@ Accessor: `client.StudioV2ExecutionStep` · Source: `Api/StudioV2ExecutionStep.c
 ### FetchExecutionStep2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchExecutionStep2(string flowSid, string executionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowExecutionExecutionStep`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.StudioV2ExecutionStep` · Source: `Api/StudioV2ExecutionStep.c
 ### ListExecutionStep2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListExecutionStep2(string flowSid, string executionSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

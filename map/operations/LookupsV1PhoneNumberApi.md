@@ -9,6 +9,7 @@ Accessor: `client.LookupsV1PhoneNumberApi` · Source: `Api/LookupsV1PhoneNumberA
 ### FetchPhoneNumber2
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPhoneNumber2(string phoneNumber, string? countryCode, IReadOnlyList<string>? type, IReadOnlyList<string>? addOns, object? addOnsData, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`countryCode` … `addOnsData`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `CountryCode` ← `countryCode`, `Type` ← `type`, `AddOns` ← `addOns`, `AddOnsData` ← `addOnsData`

@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InteractionChannelParticipant` · Source: `Api/FlexV1Int
 ### CreateInteractionChannelParticipant
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInteractionChannelParticipant(string interactionSid, string channelSid, InteractionChannelParticipantEnumType type, object mediaProperties, object? routingProperties, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `routingProperties` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionChannelParticipant`
@@ -22,6 +23,7 @@ Accessor: `client.FlexV1InteractionChannelParticipant` · Source: `Api/FlexV1Int
 ### ListInteractionChannelParticipant
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInteractionChannelParticipant(string interactionSid, string channelSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -37,6 +39,7 @@ Accessor: `client.FlexV1InteractionChannelParticipant` · Source: `Api/FlexV1Int
 ### UpdateInteractionChannelParticipant
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInteractionChannelParticipant(string interactionSid, string channelSid, string sid, InteractionChannelParticipantEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionChannelParticipant`
 - **Error**: `SdkException<RawError>` — **Case B**

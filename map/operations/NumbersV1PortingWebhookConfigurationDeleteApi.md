@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1PortingWebhookConfigurationDeleteApi` · Source: `Api
 ### DeletePortingWebhookConfigurationDelete
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeletePortingWebhookConfigurationDelete(PortingWebhookConfigurationDeleteEnumWebhookType webhookType, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**

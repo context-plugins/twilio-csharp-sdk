@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InteractionChannel` · Source: `Api/FlexV1InteractionCha
 ### FetchInteractionChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInteractionChannel(string interactionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1InteractionInteractionChannel`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.FlexV1InteractionChannel` · Source: `Api/FlexV1InteractionCha
 ### ListInteractionChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInteractionChannel(string interactionSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -35,6 +37,7 @@ Accessor: `client.FlexV1InteractionChannel` · Source: `Api/FlexV1InteractionCha
 ### UpdateInteractionChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInteractionChannel(string interactionSid, string sid, InteractionChannelEnumUpdateChannelStatus status, object? routing, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `routing` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InteractionInteractionChannel`

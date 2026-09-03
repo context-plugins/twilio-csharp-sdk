@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InteractionChannelInvite` · Source: `Api/FlexV1Interact
 ### CreateInteractionChannelInvite
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInteractionChannelInvite(string interactionSid, string channelSid, object routing, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionChannelInvite`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.FlexV1InteractionChannelInvite` · Source: `Api/FlexV1Interact
 ### ListInteractionChannelInvite
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInteractionChannelInvite(string interactionSid, string channelSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

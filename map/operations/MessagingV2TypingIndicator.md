@@ -9,6 +9,7 @@ Accessor: `client.MessagingV2TypingIndicator` · Source: `Api/MessagingV2TypingI
 ### CreateTypingIndicator
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateTypingIndicator(Channel channel, string messageId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `V2IndicatorsTypingJsonResponse`
 - **Error**: `SdkException<RawError>` — **Case B**

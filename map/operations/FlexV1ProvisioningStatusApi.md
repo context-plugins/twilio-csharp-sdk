@@ -9,6 +9,7 @@ Accessor: `client.FlexV1ProvisioningStatusApi` · Source: `Api/FlexV1Provisionin
 ### FetchProvisioningStatus
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchProvisioningStatus(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1ProvisioningStatus`
 - **Error**: `SdkException<RawError>` — **Case B**

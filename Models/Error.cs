@@ -1,9 +1,9 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
-using Twilio.Core.Validation;
-using Twilio.Core.Validation.Attributes;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Validation;
+using TwilioSdk.Core.Validation.Attributes;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Error details if the operation failed. Follows RFC 9457 Problem Details.

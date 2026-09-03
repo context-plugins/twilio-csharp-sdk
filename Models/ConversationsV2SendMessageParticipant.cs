@@ -1,8 +1,8 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Identifies a participant for an Action. Supports three resolution modes:

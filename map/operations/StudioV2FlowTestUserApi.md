@@ -9,6 +9,7 @@ Accessor: `client.StudioV2FlowTestUserApi` · Source: `Api/StudioV2FlowTestUserA
 ### FetchTestUser
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTestUser(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV2FlowTestUser`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.StudioV2FlowTestUserApi` · Source: `Api/StudioV2FlowTestUserA
 ### UpdateTestUser
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateTestUser(string sid, IReadOnlyList<string> testUsers, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV2FlowTestUser`
 - **Error**: `SdkException<RawError>` — **Case B**

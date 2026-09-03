@@ -9,6 +9,7 @@ Accessor: `client.SyncV1StreamMessage` · Source: `Api/SyncV1StreamMessage.cs` �
 ### CreateStreamMessage
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateStreamMessage(string serviceSid, string streamSid, object data, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncStreamStreamMessage`
 - **Error**: `SdkException<RawError>` — **Case B**

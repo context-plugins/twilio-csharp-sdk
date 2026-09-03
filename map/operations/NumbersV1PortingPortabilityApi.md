@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1PortingPortabilityApi` · Source: `Api/NumbersV1Porti
 ### FetchPortingPortability
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPortingPortability(string phoneNumber, string? targetAccountSid, string? addressSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `targetAccountSid` — nullable, no default → **must pass explicitly**
   - `addressSid` — nullable, no default → **must pass explicitly**

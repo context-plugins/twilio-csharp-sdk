@@ -9,6 +9,7 @@ Accessor: `client.VideoV1CompositionApi` · Source: `Api/VideoV1CompositionApi.c
 ### CreateComposition
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateComposition(string roomSid, object? videoLayout, IReadOnlyList<string>? audioSources, IReadOnlyList<string>? audioSourcesExcluded, string? resolution, CompositionEnumFormat? format, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, bool? trim, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 8 params (`videoLayout` … `trim`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VideoV1Composition`
@@ -23,6 +24,7 @@ Accessor: `client.VideoV1CompositionApi` · Source: `Api/VideoV1CompositionApi.c
 ### DeleteComposition
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteComposition(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.VideoV1CompositionApi` · Source: `Api/VideoV1CompositionApi.c
 ### FetchComposition
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchComposition(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1Composition`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.VideoV1CompositionApi` · Source: `Api/VideoV1CompositionApi.c
 ### ListComposition
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListComposition(CompositionEnumStatus? status, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? roomSid, int? page, string? pageToken, long? pageSize = 50L, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
   - defaults: `pageSize` = `50L`

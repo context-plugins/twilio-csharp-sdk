@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AssignedAddOnExtension` · Source: `Api/Api20100401
 
 ### FetchIncomingPhoneNumberAssignedAddOnExtension
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchIncomingPhoneNumberAssignedAddOnExtension(string accountSid, string resourceSid, string assignedAddOnSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `IncomingPhoneNumberAssignedAddOnExtension`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401AssignedAddOnExtension` · Source: `Api/Api20100401
 
 ### ListIncomingPhoneNumberAssignedAddOnExtension
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListIncomingPhoneNumberAssignedAddOnExtension(string accountSid, string resourceSid, string assignedAddOnSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2VerificationCheck` · Source: `Api/VerifyV2Verificatio
 ### CreateVerificationCheck
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateVerificationCheck(string serviceSid, string? code, string? to, string? verificationSid, string? amount, string? payee, string? snaClientToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`code` … `snaClientToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2ServiceVerificationCheck`

@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsSessionApi` · Source: `Api/FlexV1InsightsSessio
 ### CreateInsightsSession
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInsightsSession(string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsSession`

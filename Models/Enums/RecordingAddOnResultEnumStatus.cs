@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Models.Enums;
+namespace TwilioSdk.Models.Enums;
 
 /// <summary>
 /// The status of the result. Can be: <c>canceled</c>, <c>completed</c>, <c>deleted</c>, <c>failed</c>, <c>in-progress</c>, <c>init</c>, <c>processing</c>, <c>queued</c>.

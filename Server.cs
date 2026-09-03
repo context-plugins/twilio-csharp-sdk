@@ -1,7 +1,7 @@
-using Twilio.Core.Models;
-using Twilio.Servers;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Servers;
 
-namespace Twilio;
+namespace TwilioSdk;
 
 public class Server
 {

@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1ParticipantConversationApi` · Source: `Api/Con
 ### ListParticipantConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListParticipantConversation(string? identity, string? address, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`identity` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Identity` ← `identity`, `Address` ← `address`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -22,6 +23,7 @@ Accessor: `client.ConversationsV1ParticipantConversationApi` · Source: `Api/Con
 ### ListServiceParticipantConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceParticipantConversation(string chatServiceSid, string? identity, string? address, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`identity` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Identity` ← `identity`, `Address` ← `address`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

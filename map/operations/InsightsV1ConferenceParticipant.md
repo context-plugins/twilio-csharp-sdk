@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1ConferenceParticipant` · Source: `Api/InsightsV1Con
 ### FetchConferenceParticipant
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConferenceParticipant(string conferenceSid, string participantSid, string? events, string? metrics, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `events` — nullable, no default → **must pass explicitly**
   - `metrics` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.InsightsV1ConferenceParticipant` · Source: `Api/InsightsV1Con
 ### ListConferenceParticipant
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConferenceParticipant(string conferenceSid, string? participantSid, string? label, string? events, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`participantSid` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `ParticipantSid` ← `participantSid`, `Label` ← `label`, `Events` ← `events`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

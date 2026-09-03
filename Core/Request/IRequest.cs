@@ -1,6 +1,6 @@
 using System.Net.Http;
 
-namespace Twilio.Core.Request;
+namespace TwilioSdk.Core.Request;
 
 internal interface IRequest
 {

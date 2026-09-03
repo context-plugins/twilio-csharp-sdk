@@ -1,7 +1,7 @@
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Response;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Response;
 
-namespace Twilio.Core.Models;
+namespace TwilioSdk.Core.Models;
 
 internal sealed class ApiResponse<TResponse, TError>
 {

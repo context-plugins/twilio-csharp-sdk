@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2Entity` · Source: `Api/VerifyV2Entity.cs` · 4 operat
 ### CreateEntity
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateEntity(string serviceSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceEntity`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VerifyV2Entity` · Source: `Api/VerifyV2Entity.cs` · 4 operat
 ### DeleteEntity
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteEntity(string serviceSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.VerifyV2Entity` · Source: `Api/VerifyV2Entity.cs` · 4 operat
 ### FetchEntity
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEntity(string serviceSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceEntity`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.VerifyV2Entity` · Source: `Api/VerifyV2Entity.cs` · 4 operat
 ### ListEntity
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEntity(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AuthCallsCredentialListMapping` · Source: `Api/Api
 
 ### CreateSipAuthCallsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipAuthCallsCredentialListMapping(string accountSid, string domainSid, string credentialListSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipDomainSipAuthSipAuthCallsSipAuthCallsCredentialListMapping`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401AuthCallsCredentialListMapping` · Source: `Api/Api
 
 ### DeleteSipAuthCallsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipAuthCallsCredentialListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipAuthCallsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipAuthCallsCredentialListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipDomainSipAuthSipAuthCallsSipAuthCallsCredentialListMapping`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401AuthCallsCredentialListMapping` · Source: `Api/Api
 
 ### ListSipAuthCallsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipAuthCallsCredentialListMapping(string accountSid, string domainSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

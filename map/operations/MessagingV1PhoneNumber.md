@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1PhoneNumber` · Source: `Api/MessagingV1PhoneNumber
 ### CreatePhoneNumber
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePhoneNumber(string serviceSid, string phoneNumberSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1ServicePhoneNumber`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.MessagingV1PhoneNumber` · Source: `Api/MessagingV1PhoneNumber
 ### DeletePhoneNumber
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeletePhoneNumber(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.MessagingV1PhoneNumber` · Source: `Api/MessagingV1PhoneNumber
 ### FetchPhoneNumber
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPhoneNumber(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1ServicePhoneNumber`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.MessagingV1PhoneNumber` · Source: `Api/MessagingV1PhoneNumber
 ### ListPhoneNumber
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPhoneNumber(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

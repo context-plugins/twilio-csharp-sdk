@@ -9,6 +9,7 @@ Accessor: `client.StudioV2ExecutionStepContext` · Source: `Api/StudioV2Executio
 ### FetchExecutionStepContext2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchExecutionStepContext2(string flowSid, string executionSid, string stepSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowExecutionExecutionStepExecutionStepContext`
 - **Error**: `SdkException<RawError>` — **Case B**

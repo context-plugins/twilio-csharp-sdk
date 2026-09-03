@@ -1,9 +1,9 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record Participant
 {
@@ -19,7 +19,7 @@ public record Participant
     /// </summary>
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("type")]
-    public Type3? Type { get; init; }
+    public Type11? Type { get; init; }
 
     /// <summary>
     /// Resolved profile ID.

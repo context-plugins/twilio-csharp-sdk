@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1EndUserType` · Source: `Api/TrusthubV1EndUserType.c
 ### FetchEndUserType2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEndUserType2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceEndUserType`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1EndUserType` · Source: `Api/TrusthubV1EndUserType.c
 ### ListEndUserType2
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEndUserType2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

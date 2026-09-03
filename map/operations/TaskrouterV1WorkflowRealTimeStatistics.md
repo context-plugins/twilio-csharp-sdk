@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1WorkflowRealTimeStatistics` · Source: `Api/Taskro
 ### FetchWorkflowRealTimeStatistics
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWorkflowRealTimeStatistics(string workspaceSid, string workflowSid, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `taskChannel` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `TaskChannel` ← `taskChannel`

@@ -1,9 +1,9 @@
 using System;
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models.OneOf;
+namespace TwilioSdk.Models.OneOf;
 
 /// <summary>
 /// Request body for sending a typing indicator. The schema varies by channel. Use the <c>channel</c> field to determine which properties are required.

@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Member` · Source: `Api/Api20100401Member.cs` · 3 
 
 ### FetchMember
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchMember(string accountSid, string queueSid, string callSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountQueueMember`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401Member` · Source: `Api/Api20100401Member.cs` · 3 
 
 ### ListMember
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListMember(string accountSid, string queueSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -32,6 +34,7 @@ Accessor: `client.Api20100401Member` · Source: `Api/Api20100401Member.cs` · 3 
 
 ### UpdateMember
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateMember(string accountSid, string queueSid, string callSid, string url, Method2? method, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `method` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountQueueMember`

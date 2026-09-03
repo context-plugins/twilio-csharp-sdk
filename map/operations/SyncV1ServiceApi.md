@@ -9,6 +9,7 @@ Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 op
 ### CreateService5
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateService5(string? friendlyName, string? webhookUrl, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`friendlyName` … `webhooksFromRestEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `SyncV1Service`
@@ -21,6 +22,7 @@ Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 op
 ### DeleteService5
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 op
 ### FetchService5
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1Service`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 op
 ### ListService5
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListService5(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 op
 ### UpdateService4
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateService4(string sid, string? webhookUrl, string? friendlyName, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`webhookUrl` … `webhooksFromRestEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `SyncV1Service`

@@ -9,6 +9,7 @@ Accessor: `client.FlexV2WebChannels` · Source: `Api/FlexV2WebChannels.cs` · 1 
 ### CreateWebChannel2
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateWebChannel2(string? uiVersion, string addressSid, string? chatFriendlyName, string? customerFriendlyName, string? preEngagementData, string? identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`uiVersion` … `identity`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV2WebChannel`

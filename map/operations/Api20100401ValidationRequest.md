@@ -8,6 +8,7 @@ Accessor: `client.Api20100401ValidationRequest` · Source: `Api/Api20100401Valid
 
 ### CreateValidationRequest
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateValidationRequest(string accountSid, string phoneNumber, string? friendlyName, int? callDelay, string? extension, string? statusCallback, StatusCallbackMethod15? statusCallbackMethod, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`friendlyName` … `statusCallbackMethod`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountValidationRequest`

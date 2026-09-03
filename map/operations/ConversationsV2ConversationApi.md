@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV2ConversationApi` · Source: `Api/ConversationsV
 ### CreateConversationWithConfig
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateConversationWithConfig(V2ConversationsRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2Conversation`
@@ -25,6 +26,7 @@ Accessor: `client.ConversationsV2ConversationApi` · Source: `Api/ConversationsV
 ### DeleteConversationAsync
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteConversationAsync(string sid, string? idempotencyKey, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `idempotencyKey` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2OperationAccepted`
@@ -40,6 +42,7 @@ Accessor: `client.ConversationsV2ConversationApi` · Source: `Api/ConversationsV
 ### FetchConversation2
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConversation2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2Conversation`
 - **Error**: `SdkException<FetchConversation2Error>` — **Case A (typed)**
@@ -54,6 +57,7 @@ Accessor: `client.ConversationsV2ConversationApi` · Source: `Api/ConversationsV
 ### ListConversationByAccount
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConversationByAccount(IReadOnlyList<Status31>? status, string? channelId, string? pageToken, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `status` — nullable, no default → **must pass explicitly**
   - `channelId` — nullable, no default → **must pass explicitly**
@@ -74,6 +78,7 @@ Accessor: `client.ConversationsV2ConversationApi` · Source: `Api/ConversationsV
 ### PatchConversationById
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `PatchConversationById(string sid, V2ConversationsRequest2? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2Conversation`
@@ -90,6 +95,7 @@ Accessor: `client.ConversationsV2ConversationApi` · Source: `Api/ConversationsV
 ### UpdateConversationById
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConversationById(string sid, V2ConversationsRequest1? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2Conversation`

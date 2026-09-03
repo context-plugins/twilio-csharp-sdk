@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `Api/Trus
 ### CreateTrustProductEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateTrustProductEntityAssignment(string trustProductSid, string objectSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1TrustProductTrustProductEntityAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `Api/Trus
 ### DeleteTrustProductEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteTrustProductEntityAssignment(string trustProductSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `Api/Trus
 ### FetchTrustProductEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTrustProductEntityAssignment(string trustProductSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1TrustProductTrustProductEntityAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `Api/Trus
 ### ListTrustProductEntityAssignment
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListTrustProductEntityAssignment(string trustProductSid, string? objectType, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`objectType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `ObjectType` ← `objectType`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

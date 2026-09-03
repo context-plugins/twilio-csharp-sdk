@@ -9,6 +9,7 @@ Accessor: `client.Contentv1LegacyContentApi` · Source: `Api/Contentv1LegacyCont
 ### ListLegacyContent
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListLegacyContent(int? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

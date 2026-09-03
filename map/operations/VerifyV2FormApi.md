@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2FormApi` · Source: `Api/VerifyV2FormApi.cs` · 1 oper
 ### FetchForm
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchForm(FormEnumFormTypes formType, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2Form`
 - **Error**: `SdkException<RawError>` — **Case B**

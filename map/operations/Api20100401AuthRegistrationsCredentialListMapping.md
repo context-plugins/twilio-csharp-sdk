@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AuthRegistrationsCredentialListMapping` · Source: 
 
 ### CreateSipAuthRegistrationsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipAuthRegistrationsCredentialListMapping(string accountSid, string domainSid, string credentialListSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SipAuthRegistrationsCredentialListMapping`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401AuthRegistrationsCredentialListMapping` · Source: 
 
 ### DeleteSipAuthRegistrationsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipAuthRegistrationsCredentialListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipAuthRegistrationsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipAuthRegistrationsCredentialListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SipAuthRegistrationsCredentialListMapping`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401AuthRegistrationsCredentialListMapping` · Source: 
 
 ### ListSipAuthRegistrationsCredentialListMapping
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipAuthRegistrationsCredentialListMapping(string accountSid, string domainSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

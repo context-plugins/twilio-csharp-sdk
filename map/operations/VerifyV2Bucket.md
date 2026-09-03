@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operat
 ### CreateBucket
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBucket(string serviceSid, string rateLimitSid, int max, int interval, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceRateLimitBucket`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operat
 ### DeleteBucket
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteBucket(string serviceSid, string rateLimitSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operat
 ### FetchBucket
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBucket(string serviceSid, string rateLimitSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2ServiceRateLimitBucket`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operat
 ### ListBucket
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListBucket(string serviceSid, string rateLimitSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -53,6 +57,7 @@ Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operat
 ### UpdateBucket
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateBucket(string serviceSid, string rateLimitSid, string sid, int? max, int? interval, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `max` — nullable, no default → **must pass explicitly**
   - `interval` — nullable, no default → **must pass explicitly**

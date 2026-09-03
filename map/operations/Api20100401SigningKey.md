@@ -8,12 +8,14 @@ Accessor: `client.Api20100401SigningKey` · Source: `Api/Api20100401SigningKey.c
 
 ### DeleteSigningKey
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSigningKey(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSigningKey
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSigningKey(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSigningKey`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401SigningKey` · Source: `Api/Api20100401SigningKey.c
 
 ### ListSigningKey
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSigningKey(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -38,6 +41,7 @@ Accessor: `client.Api20100401SigningKey` · Source: `Api/Api20100401SigningKey.c
 
 ### UpdateSigningKey
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSigningKey(string accountSid, string sid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountSigningKey`

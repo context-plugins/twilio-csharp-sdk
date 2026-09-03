@@ -9,6 +9,7 @@ Accessor: `client.MessagingV2ChannelsSender` · Source: `Api/MessagingV2Channels
 ### CreateChannelsSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateChannelsSender(MessagingV2ChannelsSenderRequestsCreate body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV2ChannelsSenderResponse`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -21,6 +22,7 @@ Accessor: `client.MessagingV2ChannelsSender` · Source: `Api/MessagingV2Channels
 ### DeleteChannelsSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteChannelsSender(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.MessagingV2ChannelsSender` · Source: `Api/MessagingV2Channels
 ### FetchChannelsSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchChannelsSender(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV2ChannelsSenderResponse`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.MessagingV2ChannelsSender` · Source: `Api/MessagingV2Channels
 ### ListChannelsSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListChannelsSender(string channel, int? page, string? pageToken, long? pageSize = 50L, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `page` — nullable, no default → **must pass explicitly**
   - `pageToken` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.MessagingV2ChannelsSender` · Source: `Api/MessagingV2Channels
 ### UpdateChannelsSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateChannelsSender(string sid, MessagingV2ChannelsSenderRequestsUpdate? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `MessagingV2ChannelsSenderResponse`

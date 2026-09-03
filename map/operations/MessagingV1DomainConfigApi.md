@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1DomainConfigApi` · Source: `Api/MessagingV1DomainC
 ### FetchDomainConfig
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDomainConfig(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1DomainConfig`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.MessagingV1DomainConfigApi` · Source: `Api/MessagingV1DomainC
 ### UpdateDomainConfig
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateDomainConfig(string domainSid, string? fallbackUrl, string? callbackUrl, bool? continueOnFailure, bool? disableHttps, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`fallbackUrl` … `disableHttps`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `MessagingV1DomainConfig`

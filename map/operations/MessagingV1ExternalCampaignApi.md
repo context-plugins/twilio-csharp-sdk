@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1ExternalCampaignApi` · Source: `Api/MessagingV1Ext
 ### CreateExternalCampaign
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateExternalCampaign(string campaignId, string messagingServiceSid, bool? cnpMigration, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `cnpMigration` — nullable, no default → **must pass explicitly**
 - **Returns**: `MessagingV1ExternalCampaign`

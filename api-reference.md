@@ -1,6 +1,6 @@
 # Reference
 
-> Source: [TwilioClient](TwilioClient.cs)
+> Source: [TwilioSdkClient](TwilioSdkClient.cs)
 
 <details>
 <summary><code>Task&lt;LookupResponse1&gt; CreateBulkLookup(LookupRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default);</code></summary>

@@ -9,6 +9,7 @@ Accessor: `client.FlexV1PluginConfigurationApi` · Source: `Api/FlexV1PluginConf
 ### CreatePluginConfiguration
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePluginConfiguration(string? flexMetadata, string name, IReadOnlyList<object>? plugins, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
   - `plugins` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.FlexV1PluginConfigurationApi` · Source: `Api/FlexV1PluginConf
 ### FetchPluginConfiguration
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPluginConfiguration(string sid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1PluginConfiguration`
@@ -35,6 +37,7 @@ Accessor: `client.FlexV1PluginConfigurationApi` · Source: `Api/FlexV1PluginConf
 ### ListPluginConfiguration
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPluginConfiguration(long? pageSize, int? page, string? pageToken, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`pageSize` … `flexMetadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

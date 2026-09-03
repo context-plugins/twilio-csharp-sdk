@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Credential` · Source: `Api/Api20100401Credential.c
 
 ### CreateSipCredential
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipCredential(string accountSid, string credentialListSid, string username, string password, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipCredentialListSipCredential`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401Credential` · Source: `Api/Api20100401Credential.c
 
 ### DeleteSipCredential
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipCredential(string accountSid, string credentialListSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipCredential
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipCredential(string accountSid, string credentialListSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipCredentialListSipCredential`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401Credential` · Source: `Api/Api20100401Credential.c
 
 ### ListSipCredential
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipCredential(string accountSid, string credentialListSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -48,6 +52,7 @@ Accessor: `client.Api20100401Credential` · Source: `Api/Api20100401Credential.c
 
 ### UpdateSipCredential
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSipCredential(string accountSid, string credentialListSid, string sid, string? password, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `password` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountSipSipCredentialListSipCredential`

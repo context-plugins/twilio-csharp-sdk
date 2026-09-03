@@ -9,6 +9,7 @@ Accessor: `client.StudioV1Engagement` · Source: `Api/StudioV1Engagement.cs` · 
 ### CreateEngagement
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateEngagement(string flowSid, string to, string from, object? parameters, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `parameters` — nullable, no default → **must pass explicitly**
 - **Returns**: `StudioV1FlowEngagement`
@@ -21,6 +22,7 @@ Accessor: `client.StudioV1Engagement` · Source: `Api/StudioV1Engagement.cs` · 
 ### DeleteEngagement
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteEngagement(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.StudioV1Engagement` · Source: `Api/StudioV1Engagement.cs` · 
 ### FetchEngagement
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEngagement(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowEngagement`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.StudioV1Engagement` · Source: `Api/StudioV1Engagement.cs` · 
 ### ListEngagement
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListEngagement(string flowSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

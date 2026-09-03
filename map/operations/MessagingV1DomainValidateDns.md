@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1DomainValidateDns` · Source: `Api/MessagingV1Domai
 ### FetchDomainDnsValidation
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDomainDnsValidation(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1DomainDnsValidation`
 - **Error**: `SdkException<RawError>` — **Case B**

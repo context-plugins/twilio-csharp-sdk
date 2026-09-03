@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1PortingWebhookConfigurationApi` · Source: `Api/Numbe
 ### CreatePortingWebhookConfiguration
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePortingWebhookConfiguration(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV1PortingWebhookConfiguration`

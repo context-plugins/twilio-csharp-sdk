@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2VerificationAttemptsSummaryApi` · Source: `Api/Verify
 ### FetchVerificationAttemptsSummary
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchVerificationAttemptsSummary(string? verifyServiceSid, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? country, VerificationAttemptsSummaryEnumChannels? channel, string? destinationPrefix, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`verifyServiceSid` … `destinationPrefix`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `VerifyServiceSid` ← `verifyServiceSid`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `Country` ← `country`, `Channel` ← `channel`, `DestinationPrefix` ← `destinationPrefix`

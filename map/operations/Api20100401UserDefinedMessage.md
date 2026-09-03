@@ -8,6 +8,7 @@ Accessor: `client.Api20100401UserDefinedMessage` · Source: `Api/Api20100401User
 
 ### CreateUserDefinedMessage
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateUserDefinedMessage(string accountSid, string callSid, string content, string? idempotencyKey, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `idempotencyKey` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountCallUserDefinedMessage`

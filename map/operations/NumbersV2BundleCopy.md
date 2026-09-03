@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2BundleCopy` · Source: `Api/NumbersV2BundleCopy.cs` �
 ### CreateBundleCopy
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBundleCopy(string bundleSid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV2RegulatoryComplianceBundleBundleCopy`
@@ -21,6 +22,7 @@ Accessor: `client.NumbersV2BundleCopy` · Source: `Api/NumbersV2BundleCopy.cs` �
 ### ListBundleCopy
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListBundleCopy(string bundleSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

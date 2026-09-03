@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1ChannelSender` · Source: `Api/MessagingV1ChannelSe
 ### CreateChannelSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateChannelSender(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1ServiceChannelSender`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.MessagingV1ChannelSender` · Source: `Api/MessagingV1ChannelSe
 ### DeleteChannelSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteChannelSender(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.MessagingV1ChannelSender` · Source: `Api/MessagingV1ChannelSe
 ### FetchChannelSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchChannelSender(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1ServiceChannelSender`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.MessagingV1ChannelSender` · Source: `Api/MessagingV1ChannelSe
 ### ListChannelSender
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListChannelSender(string messagingServiceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

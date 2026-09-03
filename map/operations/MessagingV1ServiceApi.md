@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.c
 ### CreateService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateService(string friendlyName, string? inboundRequestUrl, AmdStatusCallbackMethod? inboundMethod, string? fallbackUrl, AmdStatusCallbackMethod? fallbackMethod, string? statusCallback, bool? stickySender, bool? mmsConverter, bool? smartEncoding, ServiceEnumScanMessageContent? scanMessageContent, bool? fallbackToLongCode, bool? areaCodeGeomatch, int? validityPeriod, bool? synchronousValidation, string? usecase, bool? useInboundWebhookOnNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 15 params (`inboundRequestUrl` … `useInboundWebhookOnNumber`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `MessagingV1Service`
@@ -23,6 +24,7 @@ Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.c
 ### DeleteService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.c
 ### FetchService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1Service`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.c
 ### ListService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListService(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -56,6 +60,7 @@ Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.c
 ### UpdateService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateService(string sid, string? friendlyName, string? inboundRequestUrl, AmdStatusCallbackMethod? inboundMethod, string? fallbackUrl, AmdStatusCallbackMethod? fallbackMethod, string? statusCallback, bool? stickySender, bool? mmsConverter, bool? smartEncoding, ServiceEnumScanMessageContent? scanMessageContent, bool? fallbackToLongCode, bool? areaCodeGeomatch, int? validityPeriod, bool? synchronousValidation, string? usecase, bool? useInboundWebhookOnNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 16 params (`friendlyName` … `useInboundWebhookOnNumber`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `MessagingV1Service`

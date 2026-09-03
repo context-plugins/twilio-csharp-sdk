@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1Annotation` · Source: `Api/InsightsV1Annotation.cs`
 ### FetchAnnotation
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAnnotation(string callSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsV1CallAnnotation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.InsightsV1Annotation` · Source: `Api/InsightsV1Annotation.cs`
 ### UpdateAnnotation
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateAnnotation(string callSid, AnnotationEnumAnsweredBy? answeredBy, AnnotationEnumConnectivityIssue? connectivityIssue, string? qualityIssues, bool? spam, int? callScore, string? comment, string? incident, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`answeredBy` … `incident`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `InsightsV1CallAnnotation`

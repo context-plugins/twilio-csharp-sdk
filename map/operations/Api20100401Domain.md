@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Domain` · Source: `Api/Api20100401Domain.cs` · 5 
 
 ### CreateSipDomain
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipDomain(string accountSid, string domainName, string? friendlyName, string? voiceUrl, VoiceMethod7? voiceMethod, string? voiceFallbackUrl, VoiceFallbackMethod7? voiceFallbackMethod, string? voiceStatusCallbackUrl, VoiceStatusCallbackMethod1? voiceStatusCallbackMethod, bool? sipRegistration, bool? emergencyCallingEnabled, bool? secure, string? byocTrunkSid, string? emergencyCallerSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 12 params (`friendlyName` … `emergencyCallerSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountSipSipDomain`
@@ -22,12 +23,14 @@ Accessor: `client.Api20100401Domain` · Source: `Api/Api20100401Domain.cs` · 5 
 
 ### DeleteSipDomain
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipDomain(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipDomain
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipDomain(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipDomain`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.Api20100401Domain` · Source: `Api/Api20100401Domain.cs` · 5 
 
 ### ListSipDomain
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipDomain(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -52,6 +56,7 @@ Accessor: `client.Api20100401Domain` · Source: `Api/Api20100401Domain.cs` · 5 
 
 ### UpdateSipDomain
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSipDomain(string accountSid, string sid, string? friendlyName, VoiceFallbackMethod7? voiceFallbackMethod, string? voiceFallbackUrl, VoiceMethod15? voiceMethod, VoiceStatusCallbackMethod1? voiceStatusCallbackMethod, string? voiceStatusCallbackUrl, string? voiceUrl, bool? sipRegistration, string? domainName, bool? emergencyCallingEnabled, bool? secure, string? byocTrunkSid, string? emergencyCallerSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 13 params (`friendlyName` … `emergencyCallerSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountSipSipDomain`

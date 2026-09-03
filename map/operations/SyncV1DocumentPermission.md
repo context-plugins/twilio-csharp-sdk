@@ -9,6 +9,7 @@ Accessor: `client.SyncV1DocumentPermission` · Source: `Api/SyncV1DocumentPermis
 ### DeleteDocumentPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteDocumentPermission(string serviceSid, string documentSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.SyncV1DocumentPermission` · Source: `Api/SyncV1DocumentPermis
 ### FetchDocumentPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDocumentPermission(string serviceSid, string documentSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceDocumentDocumentPermission`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.SyncV1DocumentPermission` · Source: `Api/SyncV1DocumentPermis
 ### ListDocumentPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListDocumentPermission(string serviceSid, string documentSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -42,6 +45,7 @@ Accessor: `client.SyncV1DocumentPermission` · Source: `Api/SyncV1DocumentPermis
 ### UpdateDocumentPermission
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateDocumentPermission(string serviceSid, string documentSid, string identity, bool read, bool write, bool manage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceDocumentDocumentPermission`
 - **Error**: `SdkException<RawError>` — **Case B**

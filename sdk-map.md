@@ -1,20 +1,20 @@
 <!-- Generated file — do not edit; regenerated with the SDK. -->
 
-# SDK map — Twilio (.NET)
+# SDK map — Twilio SDK (.NET)
 
 > A generated table of contents for this SDK. Consult this map and its sub-pages to learn signatures, error types, and server/auth wiring **by lookup**. Model shapes and enum values are *not* duplicated here — the map names the file declaring each type; read the shape there. The compiler is the backstop: a wrong name fails to build.
 
 |  |  |
 | --- | --- |
-| SDK display name | Twilio |
-| Root namespace | `Twilio` |
+| SDK display name | Twilio SDK |
+| Root namespace | `TwilioSdk` |
 | Target framework | `netstandard2.0` (C# `LangVersion 14`, `Nullable enable`) |
 | API spec version | `1.0.0` |
 | Generator | APIMatic |
 
 Staleness check: the API spec version above changes when the SDK is regenerated from a new spec. If a lookup here fails to compile, trust the compiler and re-read the source file named in the row.
 
-All `Source` paths on this map and its sub-pages are relative to the **SDK root** — the directory holding this file and `Twilio.csproj` — never to the page that carries them. Open them as-is from the SDK root, from any page; if the SDK sits under a subdirectory of a larger repo, prefix that subdirectory.
+All `Source` paths on this map and its sub-pages are relative to the **SDK root** — the directory holding this file and `TwilioSdk.csproj` — never to the page that carries them. Open them as-is from the SDK root, from any page; if the SDK sits under a subdirectory of a larger repo, prefix that subdirectory.
 
 ---
 
@@ -24,7 +24,7 @@ All `Source` paths on this map and its sub-pages are relative to the **SDK root*
 var httpClient = new HttpClient();
 // TODO: configure more client options here
 var options =
-    new TwilioClientOptions
+    new TwilioSdkClientOptions
     {
         AccountSidAuthToken = new BasicAuthCredentials
         {
@@ -33,13 +33,13 @@ var options =
         },
         Environment = ServerEnvironment.Production,
     };
-var client = new TwilioClient(httpClient, options);
+var client = new TwilioSdkClient(httpClient, options);
 ```
 
-DI alternative (`services.AddTwilioClient`):
+DI alternative (`services.AddTwilioSdkClient`):
 
 ```csharp
-services.AddTwilioClient(options =>
+services.AddTwilioSdkClient(options =>
     {
         options.AccountSidAuthToken =
             new BasicAuthCredentials
@@ -52,9 +52,9 @@ services.AddTwilioClient(options =>
     });
 ```
 
-Every API group is a property on the client (e.g. `client.Api20100401Account`). Source: `TwilioClient.cs`. The only constructor is `TwilioClient(HttpClient httpClient, TwilioClientOptions options)`.
+Every API group is a property on the client (e.g. `client.Api20100401Account`). Source: `TwilioSdkClient.cs`. The only constructor is `TwilioSdkClient(HttpClient httpClient, TwilioSdkClientOptions options)`.
 
-All `TwilioClientOptions` properties (source: `TwilioClientOptions.cs`):
+All `TwilioSdkClientOptions` properties (source: `TwilioSdkClientOptions.cs`):
 
 | Property | Type |
 | --- | --- |
@@ -65,7 +65,7 @@ All `TwilioClientOptions` properties (source: `TwilioClientOptions.cs`):
 | `Hooks` | `IReadOnlyList<SdkHook>` |
 | `AccountSidAuthToken` | `BasicAuthCredentials?` |
 
-`RetryOptions` members (namespace `Twilio.Core.Configuration` — add `using Twilio.Core.Configuration;`; source: `Core/Configuration/RetryOptions.cs`; all members are `required`, so build a full instance or start from `RetryOptions.Default()`):
+`RetryOptions` members (namespace `TwilioSdk.Core.Configuration` — add `using TwilioSdk.Core.Configuration;`; source: `Core/Configuration/RetryOptions.cs`; all members are `required`, so build a full instance or start from `RetryOptions.Default()`):
 
 | Member | Type |
 | --- | --- |
@@ -145,7 +145,7 @@ Each links to a sub-page with one row per operation: signature with must-pass-ex
 
 | Controller (`client.X`) | Ops | Page |
 | --- | --- | --- |
-| `client` (root) | 11 | [map/operations/TwilioClient.md](map/operations/TwilioClient.md) |
+| `client` (root) | 11 | [map/operations/TwilioSdkClient.md](map/operations/TwilioSdkClient.md) |
 | `Api20100401Account` | 4 | [map/operations/Api20100401Account.md](map/operations/Api20100401Account.md) |
 | `Api20100401AddOnResult` | 3 | [map/operations/Api20100401AddOnResult.md](map/operations/Api20100401AddOnResult.md) |
 | `Api20100401Address` | 5 | [map/operations/Api20100401Address.md](map/operations/Api20100401Address.md) |
@@ -476,7 +476,7 @@ Each links to a sub-page with one row per operation: signature with must-pass-ex
 | Records (plain `record` data models) | 838 | `Models/` |
 | Unions (`OneOf`) — variant factories + `TryGet…` | 1 | `Models/OneOf/` |
 | Unions (`AnyOf`) — variant factories + `TryGet…` | 3 | `Models/AnyOf/` |
-| Enums (`StringEnum<T>` / `IntEnum<T>`) — C# member names + wire values | 405 | `Models/Enums/` |
+| Enums (`StringEnum<T>` / `IntEnum<T>`) — C# member names + wire values | 399 | `Models/Enums/` |
 | Typed error classes (`: ApiError`, one per Case A operation) | 37 | `Errors/` |
 
 Conventions: records are immutable, `init`-only; `required` properties must be set in the object initializer; `T?` is optional. A field's wire name is its `[JsonPropertyName]` and often differs from the C# name (`AmountInCents` ↔ `amount_in_cents`) — read it off the property, don't derive it. `OneOf`/`AnyOf` unions wrap `Optional<T>` variants — build via static factory or implicit conversion, read via `TryGet…(out …)`; `AllOf` compositions are not unions — every constituent is a `required` property, so set them all, and those constituent properties carry no `[JsonPropertyName]` and have no wire name of their own, because the generated converter flattens each constituent's own fields directly into the one parent JSON object. Enums are **not** C# enums — build with `Type.FromValue("wire")` or the static members, whose names are PascalCase even when the wire value isn't (`CollectionMethod.Invoice`, not `.invoice`).
@@ -485,19 +485,26 @@ Namespaces by content type (add `using` accordingly):
 
 | Contents | Namespace |
 | --- | --- |
-| Client & options (root) | `Twilio` |
-| Operation controllers (`Api/`) | `Twilio.Api` |
-| Records (`Models/`) | `Twilio.Models` |
-| Enums (`Models/Enums/`) | `Twilio.Models.Enums` |
-| OneOf unions (`Models/OneOf/`) | `Twilio.Models.OneOf` |
-| AnyOf unions (`Models/AnyOf/`) | `Twilio.Models.AnyOf` |
-| Error classes (`Errors/`) | `Twilio.Errors` |
+| Client & options (root) | `TwilioSdk` |
+| Operation controllers (`Api/`) | `TwilioSdk.Api` |
+| Records (`Models/`) | `TwilioSdk.Models` |
+| Enums (`Models/Enums/`) | `TwilioSdk.Models.Enums` |
+| OneOf unions (`Models/OneOf/`) | `TwilioSdk.Models.OneOf` |
+| AnyOf unions (`Models/AnyOf/`) | `TwilioSdk.Models.AnyOf` |
+| Error classes (`Errors/`) | `TwilioSdk.Errors` |
 
 ---
 
 ## Servers & auth
 
 **Basic auth.** Set `options.AccountSidAuthToken = new BasicAuthCredentials { Username = …, Password = … }`. This API uses [basic authentication](https://www.twilio.com/docs/glossary/what-is-basic-authentication). Use an [API key](https://www.twilio.com/docs/iam/api-keys) as the username and the API key secret as the password. You can also use your account SID and auth token, but limit their use to local testing.
+
+Operation blocks name their credential in an **Auth** bullet; an operation whose spec declares no scheme carries no such bullet.
+
+- `AND` — every credential listed must be set for the call to be fully authenticated.
+- `OR` — the first credential you set that applies successfully is the one sent, in the order listed.
+
+A credential you never set is skipped rather than throwing, and the request is sent anyway — so an authentication failure can mean no credential was sent rather than a bad one. Under `OR`, if every credential you did set fails to apply, `AuthSchemeException` is thrown.
 
 **Environments.** `options.Environment` selects the target environment (`Servers/ServerEnvironment.cs`):
 

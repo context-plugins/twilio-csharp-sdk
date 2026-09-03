@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2ItemAssignment` · Source: `Api/NumbersV2ItemAssignme
 ### CreateItemAssignment
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateItemAssignment(string bundleSid, string objectSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleItemAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.NumbersV2ItemAssignment` · Source: `Api/NumbersV2ItemAssignme
 ### DeleteItemAssignment
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteItemAssignment(string bundleSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.NumbersV2ItemAssignment` · Source: `Api/NumbersV2ItemAssignme
 ### FetchItemAssignment
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchItemAssignment(string bundleSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleItemAssignment`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -38,6 +41,7 @@ Accessor: `client.NumbersV2ItemAssignment` · Source: `Api/NumbersV2ItemAssignme
 ### ListItemAssignment
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListItemAssignment(string bundleSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1Customer
 ### CreateCustomerProfile
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCustomerProfile(string friendlyName, string email, string policySid, string? statusCallback, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `statusCallback` — nullable, no default → **must pass explicitly**
 - **Returns**: `TrusthubV1CustomerProfile`
@@ -21,6 +22,7 @@ Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1Customer
 ### DeleteCustomerProfile
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteCustomerProfile(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1Customer
 ### FetchCustomerProfile
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCustomerProfile(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfile`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1Customer
 ### ListCustomerProfile
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCustomerProfile(CustomerProfileEnumStatus? status, string? friendlyName, string? policySid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Status` ← `status`, `FriendlyName` ← `friendlyName`, `PolicySid` ← `policySid`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -53,6 +57,7 @@ Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1Customer
 ### UpdateCustomerProfile
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateCustomerProfile(string sid, CustomerProfileEnumStatus? status, string? statusCallback, string? friendlyName, string? email, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`status` … `email`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TrusthubV1CustomerProfile`

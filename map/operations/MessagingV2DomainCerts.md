@@ -9,6 +9,7 @@ Accessor: `client.MessagingV2DomainCerts` · Source: `Api/MessagingV2DomainCerts
 ### FetchDomainCertV42
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDomainCertV42(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV2DomainCertV4`
 - **Error**: `SdkException<RawError>` — **Case B**

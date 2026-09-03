@@ -9,6 +9,7 @@ Accessor: `client.Contentv1ApprovalCreate` · Source: `Api/Contentv1ApprovalCrea
 ### CreateApprovalCreate
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateApprovalCreate(string contentSid, ContentApprovalRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ContentV1ContentApprovalCreate`
 - **Error**: `SdkException<RawError>` — **Case B**

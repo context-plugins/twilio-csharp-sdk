@@ -9,6 +9,7 @@ Accessor: `client.Contentv1ApprovalFetch` · Source: `Api/Contentv1ApprovalFetch
 ### FetchApprovalFetch
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchApprovalFetch(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ContentV1ContentApprovalFetch`
 - **Error**: `SdkException<RawError>` — **Case B**

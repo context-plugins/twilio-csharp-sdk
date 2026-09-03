@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Account` · Source: `Api/Api20100401Account.cs` · 
 
 ### CreateAccount
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateAccount(string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010Account`
@@ -19,6 +20,7 @@ Accessor: `client.Api20100401Account` · Source: `Api/Api20100401Account.cs` · 
 
 ### FetchAccount
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAccount(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010Account`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.Api20100401Account` · Source: `Api/Api20100401Account.cs` · 
 
 ### ListAccount
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListAccount(string? friendlyName, AccountEnumStatus? status, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `Status` ← `status`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -42,6 +45,7 @@ Accessor: `client.Api20100401Account` · Source: `Api/Api20100401Account.cs` · 
 
 ### UpdateAccount
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateAccount(string sid, string? friendlyName, AccountEnumStatus? status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
   - `status` — nullable, no default → **must pass explicitly**

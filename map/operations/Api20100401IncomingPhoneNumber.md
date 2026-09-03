@@ -8,6 +8,7 @@ Accessor: `client.Api20100401IncomingPhoneNumber` · Source: `Api/Api20100401Inc
 
 ### CreateIncomingPhoneNumber
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateIncomingPhoneNumber(string accountSid, string? apiVersion, string? friendlyName, string? smsApplicationSid, SmsFallbackMethod9? smsFallbackMethod, string? smsFallbackUrl, SmsMethod9? smsMethod, string? smsUrl, string? statusCallback, StatusCallbackMethod10? statusCallbackMethod, string? voiceApplicationSid, bool? voiceCallerIdLookup, VoiceFallbackMethod9? voiceFallbackMethod, string? voiceFallbackUrl, VoiceMethod9? voiceMethod, string? voiceUrl, IncomingPhoneNumberEnumEmergencyStatus? emergencyStatus, string? emergencyAddressSid, string? trunkSid, string? identitySid, string? addressSid, IncomingPhoneNumberEnumVoiceReceiveMode? voiceReceiveMode, string? bundleSid, string? phoneNumber, string? areaCode, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 24 params (`apiVersion` … `areaCode`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountIncomingPhoneNumber`
@@ -26,12 +27,14 @@ Accessor: `client.Api20100401IncomingPhoneNumber` · Source: `Api/Api20100401Inc
 
 ### DeleteIncomingPhoneNumber
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteIncomingPhoneNumber(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchIncomingPhoneNumber
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchIncomingPhoneNumber(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumber`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -42,6 +45,7 @@ Accessor: `client.Api20100401IncomingPhoneNumber` · Source: `Api/Api20100401Inc
 
 ### ListIncomingPhoneNumber
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListIncomingPhoneNumber(string accountSid, bool? beta, string? friendlyName, string? phoneNumber, string? origin, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`beta` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Beta` ← `beta`, `FriendlyName` ← `friendlyName`, `PhoneNumber` ← `phoneNumber`, `Origin` ← `origin`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -54,6 +58,7 @@ Accessor: `client.Api20100401IncomingPhoneNumber` · Source: `Api/Api20100401Inc
 
 ### UpdateIncomingPhoneNumber
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateIncomingPhoneNumber(string accountSidTemplate, string sid, string? accountSid, string? apiVersion, string? friendlyName, string? smsApplicationSid, SmsFallbackMethod9? smsFallbackMethod, string? smsFallbackUrl, SmsMethod9? smsMethod, string? smsUrl, string? statusCallback, StatusCallbackMethod10? statusCallbackMethod, string? voiceApplicationSid, bool? voiceCallerIdLookup, VoiceFallbackMethod9? voiceFallbackMethod, string? voiceFallbackUrl, VoiceMethod9? voiceMethod, string? voiceUrl, IncomingPhoneNumberEnumEmergencyStatus? emergencyStatus, string? emergencyAddressSid, string? trunkSid, IncomingPhoneNumberEnumVoiceReceiveMode? voiceReceiveMode, string? identitySid, string? addressSid, string? bundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 23 params (`accountSid` … `bundleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountIncomingPhoneNumber`

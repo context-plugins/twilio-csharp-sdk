@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1BrandRegistration` · Source: `Api/MessagingV1Brand
 ### CreateBrandRegistrations
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBrandRegistrations(string customerProfileBundleSid, string a2PProfileBundleSid, string? brandType, bool? mock, bool? skipAutomaticSecVet, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `brandType` — nullable, no default → **must pass explicitly**
   - `mock` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.MessagingV1BrandRegistration` · Source: `Api/MessagingV1Brand
 ### FetchBrandRegistrations
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBrandRegistrations(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1BrandRegistrations`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +36,7 @@ Accessor: `client.MessagingV1BrandRegistration` · Source: `Api/MessagingV1Brand
 ### ListBrandRegistrations
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListBrandRegistrations(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -49,6 +52,7 @@ Accessor: `client.MessagingV1BrandRegistration` · Source: `Api/MessagingV1Brand
 ### UpdateBrandRegistrations
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateBrandRegistrations(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1BrandRegistrations`
 - **Error**: `SdkException<RawError>` — **Case B**

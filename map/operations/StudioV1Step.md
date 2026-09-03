@@ -9,6 +9,7 @@ Accessor: `client.StudioV1Step` · Source: `Api/StudioV1Step.cs` · 2 operations
 ### FetchStep
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchStep(string flowSid, string engagementSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowEngagementStep`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.StudioV1Step` · Source: `Api/StudioV1Step.cs` · 2 operations
 ### ListStep
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListStep(string flowSid, string engagementSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

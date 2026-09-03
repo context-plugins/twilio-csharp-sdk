@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2VerificationAttemptApi` · Source: `Api/VerifyV2Verifi
 ### FetchVerificationAttempt
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchVerificationAttempt(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2VerificationAttempt`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VerifyV2VerificationAttemptApi` · Source: `Api/VerifyV2Verifi
 ### ListVerificationAttempt
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListVerificationAttempt(DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? channelDataTo, string? country, VerificationAttemptEnumChannels? channel, string? verifyServiceSid, string? verificationSid, VerificationAttemptEnumConversionStatus? status, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 11 params (`dateCreatedAfter` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `ChannelData.To` ← `channelDataTo`, `Country` ← `country`, `Channel` ← `channel`, `VerifyServiceSid` ← `verifyServiceSid`, `VerificationSid` ← `verificationSid`, `Status` ← `status`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

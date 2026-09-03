@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1SenderIdRegistrationEmbeddedSession` · Source: `Api/
 ### CreateSenderIdRegistrationEmbeddedSession
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSenderIdRegistrationEmbeddedSession(string bundleSid, NumbersV1CreateEmbeddedSessionRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1CreateEmbeddedSessionResponse`
 - **Error**: `SdkException<CreateSenderIdRegistrationEmbeddedSessionError>` — **Case A (typed)**

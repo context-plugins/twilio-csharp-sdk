@@ -1,7 +1,7 @@
 using System.Net.Http;
-using Twilio.Core.Extensions;
+using TwilioSdk.Core.Extensions;
 
-namespace Twilio.Core.Request;
+namespace TwilioSdk.Core.Request;
 
 internal sealed class EmptyBody : IRequest
 {

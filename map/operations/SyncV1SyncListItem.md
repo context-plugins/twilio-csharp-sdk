@@ -9,6 +9,7 @@ Accessor: `client.SyncV1SyncListItem` · Source: `Api/SyncV1SyncListItem.cs` · 
 ### CreateSyncListItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSyncListItem(string serviceSid, string listSid, object data, int? ttl, int? itemTtl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ttl` — nullable, no default → **must pass explicitly**
   - `itemTtl` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.SyncV1SyncListItem` · Source: `Api/SyncV1SyncListItem.cs` · 
 ### DeleteSyncListItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSyncListItem(string serviceSid, string listSid, int index, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ifMatch` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -31,6 +33,7 @@ Accessor: `client.SyncV1SyncListItem` · Source: `Api/SyncV1SyncListItem.cs` · 
 ### FetchSyncListItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSyncListItem(string serviceSid, string listSid, int index, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncListSyncListItem`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -42,6 +45,7 @@ Accessor: `client.SyncV1SyncListItem` · Source: `Api/SyncV1SyncListItem.cs` · 
 ### ListSyncListItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSyncListItem(string serviceSid, string listSid, ChallengeEnumListOrders? order, string? from, SyncListItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`order` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Order` ← `order`, `From` ← `from`, `Bounds` ← `bounds`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -57,6 +61,7 @@ Accessor: `client.SyncV1SyncListItem` · Source: `Api/SyncV1SyncListItem.cs` · 
 ### UpdateSyncListItem
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSyncListItem(string serviceSid, string listSid, int index, string? ifMatch, object? data, int? ttl, int? itemTtl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`ifMatch` … `collectionTtl`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `SyncV1ServiceSyncListSyncListItem`

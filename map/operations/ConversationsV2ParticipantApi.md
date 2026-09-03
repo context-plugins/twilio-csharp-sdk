@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV2ParticipantApi` · Source: `Api/ConversationsV2
 ### CreateParticipantInConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateParticipantInConversation(string conversationSid, V2ConversationsParticipantsRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2Participant`
@@ -25,6 +26,7 @@ Accessor: `client.ConversationsV2ParticipantApi` · Source: `Api/ConversationsV2
 ### FetchParticipant2
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchParticipant2(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2Participant`
 - **Error**: `SdkException<FetchParticipant2Error>` — **Case A (typed)**
@@ -39,6 +41,7 @@ Accessor: `client.ConversationsV2ParticipantApi` · Source: `Api/ConversationsV2
 ### ListParticipantByConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListParticipantByConversation(string conversationSid, string? pageToken, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageToken` — nullable, no default → **must pass explicitly**
   - defaults: `pageSize` = `50`
@@ -56,6 +59,7 @@ Accessor: `client.ConversationsV2ParticipantApi` · Source: `Api/ConversationsV2
 ### UpdateParticipantInConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateParticipantInConversation(string conversationSid, string sid, V2ConversationsParticipantsRequest1? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2Participant`

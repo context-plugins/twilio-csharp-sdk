@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2AuthorizationDocumentApi` · Source: `Api/NumbersV2Au
 ### CreateAuthorizationDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateAuthorizationDocument(string addressSid, string email, string contactPhoneNumber, IReadOnlyList<string> hostedNumberOrderSids, string? contactTitle, IReadOnlyList<string>? ccEmails, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `contactTitle` — nullable, no default → **must pass explicitly**
   - `ccEmails` — nullable, no default → **must pass explicitly**
@@ -22,6 +23,7 @@ Accessor: `client.NumbersV2AuthorizationDocumentApi` · Source: `Api/NumbersV2Au
 ### DeleteAuthorizationDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteAuthorizationDocument(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.NumbersV2AuthorizationDocumentApi` · Source: `Api/NumbersV2Au
 ### FetchAuthorizationDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAuthorizationDocument(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2AuthorizationDocument`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.NumbersV2AuthorizationDocumentApi` · Source: `Api/NumbersV2Au
 ### ListAuthorizationDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListAuthorizationDocument(string? email, AuthorizationDocumentEnumStatus? status, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`email` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Email` ← `email`, `Status` ← `status`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

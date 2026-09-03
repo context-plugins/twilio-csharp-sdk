@@ -9,6 +9,7 @@ Accessor: `client.FlexV1PluginVersions` · Source: `Api/FlexV1PluginVersions.cs`
 ### CreatePluginVersion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePluginVersion(string pluginSid, string? flexMetadata, string version, string pluginUrl, string? changelog, bool? @private, string? cliVersion, string? validateStatus, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`flexMetadata` … `validateStatus`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV1PluginPluginVersion`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1PluginVersions` · Source: `Api/FlexV1PluginVersions.cs`
 ### FetchPluginVersion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPluginVersion(string pluginSid, string sid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1PluginPluginVersion`
@@ -33,6 +35,7 @@ Accessor: `client.FlexV1PluginVersions` · Source: `Api/FlexV1PluginVersions.cs`
 ### ListPluginVersion
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPluginVersion(string pluginSid, long? pageSize, int? page, string? pageToken, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`pageSize` … `flexMetadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

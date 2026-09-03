@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2SafelistApi` · Source: `Api/VerifyV2SafelistApi.cs` �
 ### CreateSafelist
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSafelist(string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2Safelist`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VerifyV2SafelistApi` · Source: `Api/VerifyV2SafelistApi.cs` �
 ### DeleteSafelist
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSafelist(string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.VerifyV2SafelistApi` · Source: `Api/VerifyV2SafelistApi.cs` �
 ### FetchSafelist
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSafelist(string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2Safelist`
 - **Error**: `SdkException<RawError>` — **Case B**

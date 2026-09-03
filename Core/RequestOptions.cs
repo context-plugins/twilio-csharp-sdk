@@ -1,8 +1,8 @@
 using System.Collections.Generic;
 using Microsoft.Extensions.Logging;
-using Twilio.Core.Hooks;
+using TwilioSdk.Core.Hooks;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 public sealed record RequestOptions
 {

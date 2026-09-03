@@ -4,7 +4,7 @@ using System.Globalization;
 using System.Runtime.CompilerServices;
 using System.Text;
 
-namespace Twilio.Core.Webhooks.Signing;
+namespace TwilioSdk.Core.Webhooks.Signing;
 
 internal sealed class SignatureVerifier
 {

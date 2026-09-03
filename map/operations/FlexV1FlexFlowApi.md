@@ -9,6 +9,7 @@ Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 
 ### CreateFlexFlow
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateFlexFlow(string friendlyName, string chatServiceSid, FlexFlowEnumChannelType channelType, string? contactIdentity, bool? enabled, FlexFlowEnumIntegrationType? integrationType, string? integrationFlowSid, string? integrationUrl, string? integrationWorkspaceSid, string? integrationWorkflowSid, string? integrationChannel, int? integrationTimeout, int? integrationPriority, bool? integrationCreationOnMessage, bool? longLived, bool? janitorEnabled, int? integrationRetryCount, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 14 params (`contactIdentity` … `integrationRetryCount`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV1FlexFlow`
@@ -23,6 +24,7 @@ Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 
 ### DeleteFlexFlow
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteFlexFlow(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 
 ### FetchFlexFlow
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchFlexFlow(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1FlexFlow`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 
 ### ListFlexFlow
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListFlexFlow(string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -54,6 +58,7 @@ Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 
 ### UpdateFlexFlow
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateFlexFlow(string sid, string? friendlyName, string? chatServiceSid, FlexFlowEnumChannelType? channelType, string? contactIdentity, bool? enabled, FlexFlowEnumIntegrationType? integrationType, string? integrationFlowSid, string? integrationUrl, string? integrationWorkspaceSid, string? integrationWorkflowSid, string? integrationChannel, int? integrationTimeout, int? integrationPriority, bool? integrationCreationOnMessage, bool? longLived, bool? janitorEnabled, int? integrationRetryCount, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 17 params (`friendlyName` … `integrationRetryCount`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `FlexV1FlexFlow`

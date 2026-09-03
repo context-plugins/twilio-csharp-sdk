@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1Setting` · Source: `Api/InsightsV1Setting.cs` · 2 
 ### FetchAccountSettings
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAccountSettings(string? subaccountSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `subaccountSid` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `SubaccountSid` ← `subaccountSid`
@@ -22,6 +23,7 @@ Accessor: `client.InsightsV1Setting` · Source: `Api/InsightsV1Setting.cs` · 2 
 ### UpdateAccountSettings
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateAccountSettings(bool? advancedFeatures, bool? voiceTrace, string? subaccountSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `advancedFeatures` — nullable, no default → **must pass explicitly**
   - `voiceTrace` — nullable, no default → **must pass explicitly**

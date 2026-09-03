@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AuthorizedConnectApp` · Source: `Api/Api20100401Au
 
 ### FetchAuthorizedConnectApp
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAuthorizedConnectApp(string accountSid, string connectAppSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountAuthorizedConnectApp`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401AuthorizedConnectApp` · Source: `Api/Api20100401Au
 
 ### ListAuthorizedConnectApp
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListAuthorizedConnectApp(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

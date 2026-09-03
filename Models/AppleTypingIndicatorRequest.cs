@@ -1,8 +1,8 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Models.Enums;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Typing indicator request for Apple Messages for Business channel.
@@ -13,7 +13,7 @@ public record AppleTypingIndicatorRequest
     /// The messaging channel. Must be "APPLE".
     /// </summary>
     [JsonPropertyName("channel")]
-    public required Channel11 Channel { get; init; }
+    public string Channel { get; } = "APPLE";
 
     /// <summary>
     /// The Apple Messages for Business identifier of the sender (business).

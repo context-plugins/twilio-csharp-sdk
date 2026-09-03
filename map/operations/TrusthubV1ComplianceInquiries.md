@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1ComplianceInquiries` · Source: `Api/TrusthubV1Compl
 ### CreateComplianceInquiry
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateComplianceInquiry(string? notificationEmail, string? themeSetId, string? primaryProfileSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `notificationEmail` — nullable, no default → **must pass explicitly**
   - `themeSetId` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.TrusthubV1ComplianceInquiries` · Source: `Api/TrusthubV1Compl
 ### UpdateComplianceInquiry
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateComplianceInquiry(string customerId, string primaryProfileSid, string? themeSetId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `themeSetId` — nullable, no default → **must pass explicitly**
 - **Returns**: `TrusthubV1ComplianceInquiry`

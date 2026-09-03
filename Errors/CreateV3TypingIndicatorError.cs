@@ -1,11 +1,11 @@
 using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
-using Twilio.Core.ErrorResponse;
-using Twilio.Core.Models;
-using Twilio.Models;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Models;
 
-namespace Twilio.Errors;
+namespace TwilioSdk.Errors;
 
 public sealed class CreateV3TypingIndicatorError : ApiError
 {

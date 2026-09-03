@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsSegmentsApi` · Source: `Api/FlexV1InsightsSegme
 ### ListInsightsSegments
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsSegments(string? segmentId, IReadOnlyList<string>? reservationId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `ReservationId` ← `reservationId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

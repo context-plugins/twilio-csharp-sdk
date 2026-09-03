@@ -8,12 +8,14 @@ Accessor: `client.Api20100401AddOnResult` · Source: `Api/Api20100401AddOnResult
 
 ### DeleteRecordingAddOnResult
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteRecordingAddOnResult(string accountSid, string referenceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchRecordingAddOnResult
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRecordingAddOnResult(string accountSid, string referenceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountRecordingRecordingAddOnResult`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401AddOnResult` · Source: `Api/Api20100401AddOnResult
 
 ### ListRecordingAddOnResult
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRecordingAddOnResult(string accountSid, string referenceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

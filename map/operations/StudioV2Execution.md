@@ -9,6 +9,7 @@ Accessor: `client.StudioV2Execution` · Source: `Api/StudioV2Execution.cs` · 5 
 ### CreateExecution2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateExecution2(string flowSid, string to, string from, object? parameters, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `parameters` — nullable, no default → **must pass explicitly**
 - **Returns**: `StudioV2FlowExecution`
@@ -21,6 +22,7 @@ Accessor: `client.StudioV2Execution` · Source: `Api/StudioV2Execution.cs` · 5 
 ### DeleteExecution2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteExecution2(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.StudioV2Execution` · Source: `Api/StudioV2Execution.cs` · 5 
 ### FetchExecution2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchExecution2(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV2FlowExecution`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.StudioV2Execution` · Source: `Api/StudioV2Execution.cs` · 5 
 ### ListExecution2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListExecution2(string flowSid, EngagementEnumStatus? status, DateTimeOffset? dateCreatedFrom, DateTimeOffset? dateCreatedTo, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `status` ← `status`, `DateCreatedFrom` ← `dateCreatedFrom`, `DateCreatedTo` ← `dateCreatedTo`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -53,6 +57,7 @@ Accessor: `client.StudioV2Execution` · Source: `Api/StudioV2Execution.cs` · 5 
 ### UpdateExecution2
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateExecution2(string flowSid, string sid, EngagementEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV2FlowExecution`
 - **Error**: `SdkException<RawError>` — **Case B**

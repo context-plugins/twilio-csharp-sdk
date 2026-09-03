@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InteractionTransfer` · Source: `Api/FlexV1InteractionTr
 ### CreateInteractionTransfer
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInteractionTransfer(string interactionSid, string channelSid, object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionTransfer`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1InteractionTransfer` · Source: `Api/FlexV1InteractionTr
 ### FetchInteractionTransfer
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInteractionTransfer(string interactionSid, string channelSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionTransfer`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -32,6 +34,7 @@ Accessor: `client.FlexV1InteractionTransfer` · Source: `Api/FlexV1InteractionTr
 ### UpdateInteractionTransfer
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateInteractionTransfer(string interactionSid, string channelSid, string sid, object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionTransfer`

@@ -9,6 +9,7 @@ Accessor: `client.VideoV1RecordingRules` · Source: `Api/VideoV1RecordingRules.c
 ### FetchRoomRecordingRule
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRoomRecordingRule(string roomSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RoomRoomRecordingRule`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VideoV1RecordingRules` · Source: `Api/VideoV1RecordingRules.c
 ### UpdateRoomRecordingRule
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRoomRecordingRule(string roomSid, object? rules, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `rules` — nullable, no default → **must pass explicitly**
 - **Returns**: `VideoV1RoomRoomRecordingRule`

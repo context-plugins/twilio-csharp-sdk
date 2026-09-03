@@ -1,14 +1,15 @@
 <!-- Generated file — do not edit; regenerated with the SDK. -->
 
-# TwilioClient — operations
+# TwilioSdkClient — operations
 
-Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
+Accessor: `client` · Source: `TwilioSdkClient.cs` · 11 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateBulkLookup
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBulkLookup(LookupRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `LookupResponse1`
@@ -22,6 +23,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### CreateLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateLookupPhoneNumberOverrides(string field, string phoneNumber, OverridesRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `OverridesResponse`
@@ -38,6 +40,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### DeleteLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteLookupPhoneNumberOverrides(string field, string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<DeleteLookupPhoneNumberOverridesError>` — **Case A (typed)**
@@ -51,6 +54,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### DeleteLookupRateLimit
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteLookupRateLimit(string field, string bucket, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<DeleteLookupRateLimitError>` — **Case A (typed)**
@@ -64,6 +68,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### FetchLookupAccountRateLimits
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchLookupAccountRateLimits(IReadOnlyList<string>? fields, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `fields` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `Fields` ← `fields`
@@ -80,6 +85,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### FetchLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchLookupPhoneNumberOverrides(string field, string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `OverridesResponse`
 - **Error**: `SdkException<FetchLookupPhoneNumberOverridesError>` — **Case A (typed)**
@@ -94,6 +100,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### FetchLookupRateLimit
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchLookupRateLimit(string field, string bucket, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `RateLimitResponse`
 - **Error**: `SdkException<FetchLookupRateLimitError>` — **Case A (typed)**
@@ -108,6 +115,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### UpdateChallengePasskeys
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateChallengePasskeys(string serviceSid, ApprovePasskeysChallengeRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `V2ServicesPasskeysApproveChallengeResponse`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -120,6 +128,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### UpdateLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateLookupPhoneNumberOverrides(string field, string phoneNumber, OverridesRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `OverridesResponse`
@@ -136,6 +145,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### UpdateLookupRateLimit
 
 - **Server group**: `Default4`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateLookupRateLimit(string field, string bucket, RateLimitRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `RateLimitResponse`
@@ -152,6 +162,7 @@ Accessor: `client` · Source: `TwilioClient.cs` · 11 operations
 ### UpdatePasskeysFactor
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdatePasskeysFactor(string serviceSid, VerifyPasskeysFactorRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `V2ServicesPasskeysVerifyFactorResponse`
 - **Error**: `SdkException<RawError>` — **Case B**

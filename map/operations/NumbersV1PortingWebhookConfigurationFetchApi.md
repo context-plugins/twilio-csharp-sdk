@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1PortingWebhookConfigurationFetchApi` · Source: `Api/
 ### FetchPortingWebhookConfigurationFetch
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPortingWebhookConfigurationFetch(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1PortingWebhookConfigurationFetch`
 - **Error**: `SdkException<RawError>` — **Case B**

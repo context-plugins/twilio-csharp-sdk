@@ -8,12 +8,14 @@ Accessor: `client.Api20100401Payload` · Source: `Api/Api20100401Payload.cs` · 
 
 ### DeleteRecordingAddOnResultPayload
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteRecordingAddOnResultPayload(string accountSid, string referenceSid, string addOnResultSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchRecordingAddOnResultPayload
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRecordingAddOnResultPayload(string accountSid, string referenceSid, string addOnResultSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayload`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401Payload` · Source: `Api/Api20100401Payload.cs` · 
 
 ### ListRecordingAddOnResultPayload
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRecordingAddOnResultPayload(string accountSid, string referenceSid, string addOnResultSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

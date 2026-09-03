@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2Supporti
 ### CreateSupportingDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSupportingDocument(string friendlyName, string type, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `attributes` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV2RegulatoryComplianceSupportingDocument`
@@ -21,6 +22,7 @@ Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2Supporti
 ### DeleteSupportingDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSupportingDocument(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2Supporti
 ### FetchSupportingDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSupportingDocument(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceSupportingDocument`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2Supporti
 ### ListSupportingDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSupportingDocument(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2Supporti
 ### UpdateSupportingDocument
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSupportingDocument(string sid, string? friendlyName, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
   - `attributes` — nullable, no default → **must pass explicitly**

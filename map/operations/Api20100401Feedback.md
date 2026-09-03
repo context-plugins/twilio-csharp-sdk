@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Feedback` · Source: `Api/Api20100401Feedback.cs` �
 
 ### CreateMessageFeedback
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateMessageFeedback(string accountSid, string messageSid, MessageFeedbackEnumOutcome? outcome, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `outcome` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountMessageMessageFeedback`

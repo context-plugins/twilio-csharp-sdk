@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV2Operation` · Source: `Api/ConversationsV2Opera
 ### FetchOperationStatus
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchOperationStatus(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2OperationStatus`
 - **Error**: `SdkException<FetchOperationStatusError>` — **Case A (typed)**

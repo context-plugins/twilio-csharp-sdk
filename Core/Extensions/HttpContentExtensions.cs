@@ -1,6 +1,6 @@
 using System.Net.Http;
 
-namespace Twilio.Core.Extensions;
+namespace TwilioSdk.Core.Extensions;
 
 internal static class HttpContentExtension
 {

@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV2CommunicationApi` · Source: `Api/Conversations
 ### CreateCommunicationInConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCommunicationInConversation(string conversationSid, V2ConversationsCommunicationsRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2Communication`
@@ -25,6 +26,7 @@ Accessor: `client.ConversationsV2CommunicationApi` · Source: `Api/Conversations
 ### FetchCommunication
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCommunication(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2Communication`
 - **Error**: `SdkException<FetchCommunicationError>` — **Case A (typed)**
@@ -39,6 +41,7 @@ Accessor: `client.ConversationsV2CommunicationApi` · Source: `Api/Conversations
 ### ListCommunicationByConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCommunicationByConversation(string conversationSid, string? channelId, string? pageToken, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `channelId` — nullable, no default → **must pass explicitly**
   - `pageToken` — nullable, no default → **must pass explicitly**

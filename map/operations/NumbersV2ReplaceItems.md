@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2ReplaceItems` · Source: `Api/NumbersV2ReplaceItems.c
 ### CreateReplaceItems
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateReplaceItems(string bundleSid, string fromBundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleReplaceItems`
 - **Error**: `SdkException<RawError>` — **Case B**

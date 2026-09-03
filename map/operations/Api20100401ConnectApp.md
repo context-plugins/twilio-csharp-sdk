@@ -8,12 +8,14 @@ Accessor: `client.Api20100401ConnectApp` · Source: `Api/Api20100401ConnectApp.c
 
 ### DeleteConnectApp
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteConnectApp(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchConnectApp
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConnectApp(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountConnectApp`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401ConnectApp` · Source: `Api/Api20100401ConnectApp.c
 
 ### ListConnectApp
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConnectApp(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -38,6 +41,7 @@ Accessor: `client.Api20100401ConnectApp` · Source: `Api/Api20100401ConnectApp.c
 
 ### UpdateConnectApp
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConnectApp(string accountSid, string sid, string? authorizeRedirectUrl, string? companyName, DeauthorizeCallbackMethod1? deauthorizeCallbackMethod, string? deauthorizeCallbackUrl, string? description, string? friendlyName, string? homepageUrl, IReadOnlyList<ConnectAppEnumPermission>? permissions, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 8 params (`authorizeRedirectUrl` … `permissions`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountConnectApp`

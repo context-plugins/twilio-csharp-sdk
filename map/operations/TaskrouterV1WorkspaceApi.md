@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1WorkspaceApi` · Source: `Api/TaskrouterV1Workspac
 ### CreateWorkspace
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateWorkspace(string friendlyName, string? eventCallbackUrl, string? eventsFilter, bool? multiTaskEnabled, string? template, WorkspaceEnumQueueOrder? prioritizeQueueOrder, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`eventCallbackUrl` … `prioritizeQueueOrder`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TaskrouterV1Workspace`
@@ -22,6 +23,7 @@ Accessor: `client.TaskrouterV1WorkspaceApi` · Source: `Api/TaskrouterV1Workspac
 ### DeleteWorkspace
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteWorkspace(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.TaskrouterV1WorkspaceApi` · Source: `Api/TaskrouterV1Workspac
 ### FetchWorkspace
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWorkspace(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TaskrouterV1Workspace`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.TaskrouterV1WorkspaceApi` · Source: `Api/TaskrouterV1Workspac
 ### ListWorkspace
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListWorkspace(string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -53,6 +57,7 @@ Accessor: `client.TaskrouterV1WorkspaceApi` · Source: `Api/TaskrouterV1Workspac
 ### UpdateWorkspace
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateWorkspace(string sid, string? defaultActivitySid, string? eventCallbackUrl, string? eventsFilter, string? friendlyName, bool? multiTaskEnabled, string? timeoutActivitySid, WorkspaceEnumQueueOrder? prioritizeQueueOrder, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`defaultActivitySid` … `prioritizeQueueOrder`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TaskrouterV1Workspace`

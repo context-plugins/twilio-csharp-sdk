@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### DeleteServiceUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteServiceUserConversation(string chatServiceSid, string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### DeleteUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteUserConversation(string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -23,6 +25,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### FetchServiceUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceUserConversation(string chatServiceSid, string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceUserServiceUserConversation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### FetchUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchUserConversation(string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1UserUserConversation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -45,6 +49,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### ListServiceUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceUserConversation(string chatServiceSid, string userSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -60,6 +65,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### ListUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListUserConversation(string userSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -75,6 +81,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### UpdateServiceUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceUserConversation(string chatServiceSid, string userSid, string conversationSid, ServiceUserConversationEnumNotificationLevel? notificationLevel, DateTimeOffset? lastReadTimestamp, int? lastReadMessageIndex, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `notificationLevel` — nullable, no default → **must pass explicitly**
   - `lastReadTimestamp` — nullable, no default → **must pass explicitly**
@@ -90,6 +97,7 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 ### UpdateUserConversation
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateUserConversation(string userSid, string conversationSid, UserConversationEnumNotificationLevel? notificationLevel, DateTimeOffset? lastReadTimestamp, int? lastReadMessageIndex, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `notificationLevel` — nullable, no default → **must pass explicitly**
   - `lastReadTimestamp` — nullable, no default → **must pass explicitly**

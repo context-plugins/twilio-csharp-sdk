@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2BundleCloneApi` · Source: `Api/NumbersV2BundleCloneA
 ### CreateBundleClone
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBundleClone(string bundleSid, string targetAccountSid, bool? moveToDraft, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `moveToDraft` — nullable, no default → **must pass explicitly**
   - `friendlyName` — nullable, no default → **must pass explicitly**

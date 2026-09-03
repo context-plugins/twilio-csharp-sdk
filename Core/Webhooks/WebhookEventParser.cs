@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace Twilio.Core.Webhooks;
+namespace TwilioSdk.Core.Webhooks;
 
 public abstract class WebhookEventParser<TEvent>
     where TEvent : class

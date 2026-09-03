@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs`
 ### CreateWorkflow
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateWorkflow(string workspaceSid, string friendlyName, string configuration, string? assignmentCallbackUrl, string? fallbackAssignmentCallbackUrl, int? taskReservationTimeout, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `assignmentCallbackUrl` — nullable, no default → **must pass explicitly**
   - `fallbackAssignmentCallbackUrl` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs`
 ### DeleteWorkflow
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteWorkflow(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs`
 ### FetchWorkflow
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWorkflow(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TaskrouterV1WorkspaceWorkflow`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs`
 ### ListWorkflow
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListWorkflow(string workspaceSid, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -54,6 +58,7 @@ Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs`
 ### UpdateWorkflow
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateWorkflow(string workspaceSid, string sid, string? friendlyName, string? assignmentCallbackUrl, string? fallbackAssignmentCallbackUrl, string? configuration, int? taskReservationTimeout, string? reEvaluateTasks, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`friendlyName` … `reEvaluateTasks`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `TaskrouterV1WorkspaceWorkflow`

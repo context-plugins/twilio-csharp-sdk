@@ -8,6 +8,7 @@ Accessor: `client.Api20100401IncomingPhoneNumberLocal` · Source: `Api/Api201004
 
 ### CreateIncomingPhoneNumberLocal
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateIncomingPhoneNumberLocal(string accountSid, string phoneNumber, string? apiVersion, string? friendlyName, string? smsApplicationSid, SmsFallbackMethod9? smsFallbackMethod, string? smsFallbackUrl, SmsMethod9? smsMethod, string? smsUrl, string? statusCallback, StatusCallbackMethod10? statusCallbackMethod, string? voiceApplicationSid, bool? voiceCallerIdLookup, VoiceFallbackMethod9? voiceFallbackMethod, string? voiceFallbackUrl, VoiceMethod9? voiceMethod, string? voiceUrl, string? identitySid, string? addressSid, IncomingPhoneNumberLocalEnumEmergencyStatus? emergencyStatus, string? emergencyAddressSid, string? trunkSid, IncomingPhoneNumberLocalEnumVoiceReceiveMode? voiceReceiveMode, string? bundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 22 params (`apiVersion` … `bundleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberLocal`
@@ -26,6 +27,7 @@ Accessor: `client.Api20100401IncomingPhoneNumberLocal` · Source: `Api/Api201004
 
 ### ListIncomingPhoneNumberLocal
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListIncomingPhoneNumberLocal(string accountSid, bool? beta, string? friendlyName, string? phoneNumber, string? origin, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`beta` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Beta` ← `beta`, `FriendlyName` ← `friendlyName`, `PhoneNumber` ← `phoneNumber`, `Origin` ← `origin`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

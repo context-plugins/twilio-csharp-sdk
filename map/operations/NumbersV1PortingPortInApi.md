@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1PortingPortInApi` · Source: `Api/NumbersV1PortingPor
 ### CreatePortingPortIn
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreatePortingPortIn(PortInRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1PortingPortIn`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -21,6 +22,7 @@ Accessor: `client.NumbersV1PortingPortInApi` · Source: `Api/NumbersV1PortingPor
 ### DeletePortingPortIn
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeletePortingPortIn(string portInRequestSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.NumbersV1PortingPortInApi` · Source: `Api/NumbersV1PortingPor
 ### FetchPortingPortIn
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPortingPortIn(string portInRequestSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1PortingPortIn`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.NumbersV1PortingPortInApi` · Source: `Api/NumbersV1PortingPor
 ### ListPortInRequests
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListPortInRequests(string? token, string? portInRequestSid, string? portInRequestStatus, string? createdBefore, string? createdAfter, int? size = 20, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`token` … `createdAfter`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
   - defaults: `size` = `20`

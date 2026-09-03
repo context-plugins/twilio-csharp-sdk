@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Conference` · Source: `Api/Api20100401Conference.c
 
 ### FetchConference
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConference(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountConference`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401Conference` · Source: `Api/Api20100401Conference.c
 
 ### ListConference
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConference(string accountSid, DateTimeOffset? dateCreated, DateTimeOffset? dateCreatedQuery, DateTimeOffset? dateCreatedQueryQuery, DateTimeOffset? dateUpdated, DateTimeOffset? dateUpdatedQuery, DateTimeOffset? dateUpdatedQueryQuery, string? friendlyName, ConferenceEnumStatus? status, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 11 params (`dateCreated` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `DateCreated` ← `dateCreated`, `DateCreated<` ← `dateCreatedQuery`, `DateCreated>` ← `dateCreatedQueryQuery`, `DateUpdated` ← `dateUpdated`, `DateUpdated<` ← `dateUpdatedQuery`, `DateUpdated>` ← `dateUpdatedQueryQuery`, `FriendlyName` ← `friendlyName`, `Status` ← `status`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -31,6 +33,7 @@ Accessor: `client.Api20100401Conference` · Source: `Api/Api20100401Conference.c
 
 ### UpdateConference
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConference(string accountSid, string sid, ConferenceEnumUpdateStatus? status, string? announceUrl, AnnounceMethod? announceMethod, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `status` — nullable, no default → **must pass explicitly**
   - `announceUrl` — nullable, no default → **must pass explicitly**

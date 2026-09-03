@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1ConfigurationApi` · Source: `Api/Conversations
 ### FetchConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConfiguration(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1Configuration`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.ConversationsV1ConfigurationApi` · Source: `Api/Conversations
 ### FetchServiceConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceConfiguration(string chatServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceConfiguration`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -31,6 +33,7 @@ Accessor: `client.ConversationsV1ConfigurationApi` · Source: `Api/Conversations
 ### UpdateConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConfiguration(string? defaultChatServiceSid, string? defaultMessagingServiceSid, string? defaultInactiveTimer, string? defaultClosedTimer, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`defaultChatServiceSid` … `defaultClosedTimer`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1Configuration`
@@ -43,6 +46,7 @@ Accessor: `client.ConversationsV1ConfigurationApi` · Source: `Api/Conversations
 ### UpdateServiceConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceConfiguration(string chatServiceSid, string? defaultConversationCreatorRoleSid, string? defaultConversationRoleSid, string? defaultChatServiceRoleSid, bool? reachabilityEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`defaultConversationCreatorRoleSid` … `reachabilityEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConfiguration`

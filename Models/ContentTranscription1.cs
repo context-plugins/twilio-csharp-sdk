@@ -1,13 +1,12 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
-using Twilio.Models.Enums;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 public record ContentTranscription1
 {
     [JsonPropertyName("type")]
-    public required Type111 Type { get; init; }
+    public string Type { get; } = "TRANSCRIPTION";
 
     [JsonPropertyName("text")]
     public required string Text { get; init; }

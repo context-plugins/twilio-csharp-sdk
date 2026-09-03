@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1TrustProductsEvaluations` · Source: `Api/TrusthubV1
 ### CreateTrustProductEvaluation
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateTrustProductEvaluation(string trustProductSid, string policySid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1TrustProductTrustProductEvaluation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1TrustProductsEvaluations` · Source: `Api/TrusthubV1
 ### FetchTrustProductEvaluation
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchTrustProductEvaluation(string trustProductSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1TrustProductTrustProductEvaluation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -31,6 +33,7 @@ Accessor: `client.TrusthubV1TrustProductsEvaluations` · Source: `Api/TrusthubV1
 ### ListTrustProductEvaluation
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListTrustProductEvaluation(string trustProductSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

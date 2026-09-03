@@ -1,7 +1,7 @@
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Network-quality indicators for SDK and Twilio Gateway traffic during the report period.

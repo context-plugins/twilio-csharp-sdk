@@ -1,8 +1,8 @@
 using System;
 using Microsoft.Extensions.Logging;
-using Twilio.Core.Configuration;
+using TwilioSdk.Core.Configuration;
 
-namespace Twilio.Core.Logging;
+namespace TwilioSdk.Core.Logging;
 
 internal static class LoggingEnvironment
 {

@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/Conversations
 ### CreateConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateConfiguration(string? idempotencyKey, V2ControlPlaneConfigurationsRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `idempotencyKey` — nullable, no default → **must pass explicitly**
   - `body` — nullable, no default → **must pass explicitly**
@@ -26,6 +27,7 @@ Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/Conversations
 ### DeleteConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteConfiguration(string sid, string? idempotencyKey, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `idempotencyKey` — nullable, no default → **must pass explicitly**
 - **Returns**: `ConversationsV2OperationAccepted`
@@ -41,6 +43,7 @@ Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/Conversations
 ### FetchConfiguration2
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConfiguration2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV2Configuration`
 - **Error**: `SdkException<FetchConfiguration2Error>` — **Case A (typed)**
@@ -55,6 +58,7 @@ Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/Conversations
 ### ListConfiguration
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConfiguration(string? pageToken, string? memoryStoreId, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageToken` — nullable, no default → **must pass explicitly**
   - `memoryStoreId` — nullable, no default → **must pass explicitly**
@@ -73,6 +77,7 @@ Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/Conversations
 ### UpdateConfiguration2
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConfiguration2(string sid, string? idempotencyKey, V2ControlPlaneConfigurationsRequest1? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `idempotencyKey` — nullable, no default → **must pass explicitly**
   - `body` — nullable, no default → **must pass explicitly**

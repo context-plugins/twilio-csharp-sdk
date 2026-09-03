@@ -7,11 +7,11 @@ using System.Threading.Tasks;
 using Polly;
 using Polly.Retry;
 using Polly.Timeout;
-using Twilio.Core.Configuration;
-using Twilio.Core.Logging;
-using Twilio.Core.Request;
+using TwilioSdk.Core.Configuration;
+using TwilioSdk.Core.Logging;
+using TwilioSdk.Core.Request;
 
-namespace Twilio.Core;
+namespace TwilioSdk.Core;
 
 internal sealed class ResiliencePipelineFactory
 {

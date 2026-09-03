@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1TaskQueueBulkRealTimeStatistics` · Source: `Api/T
 ### CreateTaskQueueBulkRealTimeStatistics
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateTaskQueueBulkRealTimeStatistics(string workspaceSid, object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `TaskrouterV1WorkspaceTaskQueueTaskQueueBulkRealTimeStatistics`

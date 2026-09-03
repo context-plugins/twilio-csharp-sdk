@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1CallApi` · Source: `Api/InsightsV1CallApi.cs` · 1 
 ### FetchCall2
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCall2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsV1Call`
 - **Error**: `SdkException<RawError>` — **Case B**

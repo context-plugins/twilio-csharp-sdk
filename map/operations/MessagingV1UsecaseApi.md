@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1UsecaseApi` · Source: `Api/MessagingV1UsecaseApi.c
 ### FetchUsecase
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchUsecase(RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1Usecase`
 - **Error**: `SdkException<RawError>` — **Case B**

@@ -8,6 +8,7 @@ Accessor: `client.Api20100401CredentialList` · Source: `Api/Api20100401Credenti
 
 ### CreateSipCredentialList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSipCredentialList(string accountSid, string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipCredentialList`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,12 +19,14 @@ Accessor: `client.Api20100401CredentialList` · Source: `Api/Api20100401Credenti
 
 ### DeleteSipCredentialList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSipCredentialList(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchSipCredentialList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSipCredentialList(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipCredentialList`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -34,6 +37,7 @@ Accessor: `client.Api20100401CredentialList` · Source: `Api/Api20100401Credenti
 
 ### ListSipCredentialList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSipCredentialList(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -48,6 +52,7 @@ Accessor: `client.Api20100401CredentialList` · Source: `Api/Api20100401Credenti
 
 ### UpdateSipCredentialList
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSipCredentialList(string accountSid, string sid, string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountSipSipCredentialList`
 - **Error**: `SdkException<RawError>` — **Case B**

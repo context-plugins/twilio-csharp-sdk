@@ -8,6 +8,7 @@ Accessor: `client.Api20100401DependentPhoneNumber` · Source: `Api/Api20100401De
 
 ### ListDependentPhoneNumber
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListDependentPhoneNumber(string accountSid, string addressSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

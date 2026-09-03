@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1RequestManagedCertApi` · Source: `Api/MessagingV1R
 ### UpdateRequestManagedCert
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRequestManagedCert(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1RequestManagedCert`
 - **Error**: `SdkException<RawError>` — **Case B**

@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2ServiceApi` · Source: `Api/VerifyV2ServiceApi.cs` · 
 ### CreateService2
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateService2(string friendlyName, int? codeLength, bool? lookupEnabled, bool? skipSmsToLandlines, bool? dtmfInputRequired, string? ttsName, bool? psd2Enabled, bool? doNotShareWarningEnabled, bool? customCodeEnabled, bool? pushIncludeDate, string? pushApnCredentialSid, string? pushFcmCredentialSid, string? totpIssuer, int? totpTimeStep, int? totpCodeLength, int? totpSkew, string? defaultTemplateSid, string? whatsappMsgServiceSid, string? whatsappFrom, string? passkeysRelyingPartyId, string? passkeysRelyingPartyName, string? passkeysRelyingPartyOrigins, string? passkeysAuthenticatorAttachment, string? passkeysDiscoverableCredentials, string? passkeysUserVerification, bool? verifyEventSubscriptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 25 params (`codeLength` … `verifyEventSubscriptionEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2Service`
@@ -21,6 +22,7 @@ Accessor: `client.VerifyV2ServiceApi` · Source: `Api/VerifyV2ServiceApi.cs` · 
 ### DeleteService2
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.VerifyV2ServiceApi` · Source: `Api/VerifyV2ServiceApi.cs` · 
 ### FetchService2
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchService2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VerifyV2Service`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.VerifyV2ServiceApi` · Source: `Api/VerifyV2ServiceApi.cs` · 
 ### ListService2
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListService2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.VerifyV2ServiceApi` · Source: `Api/VerifyV2ServiceApi.cs` · 
 ### UpdateService2
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateService2(string sid, string? friendlyName, int? codeLength, bool? lookupEnabled, bool? skipSmsToLandlines, bool? dtmfInputRequired, string? ttsName, bool? psd2Enabled, bool? doNotShareWarningEnabled, bool? customCodeEnabled, bool? pushIncludeDate, string? pushApnCredentialSid, string? pushFcmCredentialSid, string? totpIssuer, int? totpTimeStep, int? totpCodeLength, int? totpSkew, string? defaultTemplateSid, string? whatsappMsgServiceSid, string? whatsappFrom, string? passkeysRelyingPartyId, string? passkeysRelyingPartyName, string? passkeysRelyingPartyOrigins, string? passkeysAuthenticatorAttachment, string? passkeysDiscoverableCredentials, string? passkeysUserVerification, bool? verifyEventSubscriptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 26 params (`friendlyName` … `verifyEventSubscriptionEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2Service`

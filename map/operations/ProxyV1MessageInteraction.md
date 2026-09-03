@@ -9,6 +9,7 @@ Accessor: `client.ProxyV1MessageInteraction` · Source: `Api/ProxyV1MessageInter
 ### CreateMessageInteraction
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateMessageInteraction(string serviceSid, string sessionSid, string participantSid, string? body, IReadOnlyList<string>? mediaUrl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
   - `mediaUrl` — nullable, no default → **must pass explicitly**
@@ -22,6 +23,7 @@ Accessor: `client.ProxyV1MessageInteraction` · Source: `Api/ProxyV1MessageInter
 ### FetchMessageInteraction
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchMessageInteraction(string serviceSid, string sessionSid, string participantSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ProxyV1ServiceSessionParticipantMessageInteraction`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -33,6 +35,7 @@ Accessor: `client.ProxyV1MessageInteraction` · Source: `Api/ProxyV1MessageInter
 ### ListMessageInteraction
 
 - **Server group**: `Default10`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListMessageInteraction(string serviceSid, string sessionSid, string participantSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

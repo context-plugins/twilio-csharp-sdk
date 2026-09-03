@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1DomainConfigMessagingServiceApi` · Source: `Api/Me
 ### FetchDomainConfigMessagingService
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchDomainConfigMessagingService(string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1DomainConfigMessagingService`
 - **Error**: `SdkException<RawError>` — **Case B**

@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### CreateServiceUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateServiceUser(string chatServiceSid, Confirmation? xTwilioWebhookEnabled, string identity, string? friendlyName, string? attributes, string? roleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`xTwilioWebhookEnabled` … `roleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceUser`
@@ -22,6 +23,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### CreateUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateUser(Confirmation? xTwilioWebhookEnabled, string identity, string? friendlyName, string? attributes, string? roleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`xTwilioWebhookEnabled` … `roleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1User`
@@ -35,6 +37,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### DeleteServiceUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteServiceUser(string chatServiceSid, string sid, Confirmation? xTwilioWebhookEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `xTwilioWebhookEnabled` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -47,6 +50,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### DeleteUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteUser(string sid, Confirmation? xTwilioWebhookEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `xTwilioWebhookEnabled` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -59,6 +63,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### FetchServiceUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceUser(string chatServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceUser`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -70,6 +75,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### FetchUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchUser(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1User`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -81,6 +87,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### ListServiceUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceUser(string chatServiceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -96,6 +103,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### ListUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListUser(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -111,6 +119,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### UpdateServiceUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceUser(string chatServiceSid, string sid, Confirmation? xTwilioWebhookEnabled, string? friendlyName, string? attributes, string? roleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`xTwilioWebhookEnabled` … `roleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceUser`
@@ -124,6 +133,7 @@ Accessor: `client.ConversationsV1UserApi` · Source: `Api/ConversationsV1UserApi
 ### UpdateUser
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateUser(string sid, Confirmation? xTwilioWebhookEnabled, string? friendlyName, string? attributes, string? roleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`xTwilioWebhookEnabled` … `roleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1User`

@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1Participant` · Source: `Api/InsightsV1Participant.c
 ### FetchVideoParticipantSummary
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchVideoParticipantSummary(string roomSid, string participantSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsV1VideoRoomSummaryVideoParticipantSummary`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.InsightsV1Participant` · Source: `Api/InsightsV1Participant.c
 ### ListVideoParticipantSummary
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListVideoParticipantSummary(string roomSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

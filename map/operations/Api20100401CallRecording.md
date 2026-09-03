@@ -8,6 +8,7 @@ Accessor: `client.Api20100401CallRecording` · Source: `Api/Api20100401CallRecor
 
 ### CreateCallRecording
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCallRecording(string accountSid, string callSid, IReadOnlyList<string>? recordingStatusCallbackEvent, string? recordingStatusCallback, RecordingStatusCallbackMethod1? recordingStatusCallbackMethod, string? trim, string? recordingChannels, string? recordingTrack, string? recordingConfigurationId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`recordingStatusCallbackEvent` … `recordingConfigurationId`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountCallCallRecording`
@@ -20,12 +21,14 @@ Accessor: `client.Api20100401CallRecording` · Source: `Api/Api20100401CallRecor
 
 ### DeleteCallRecording
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteCallRecording(string accountSid, string callSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchCallRecording
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCallRecording(string accountSid, string callSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountCallCallRecording`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -36,6 +39,7 @@ Accessor: `client.Api20100401CallRecording` · Source: `Api/Api20100401CallRecor
 
 ### ListCallRecording
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCallRecording(string accountSid, string callSid, DateTimeOffset? dateCreated, DateTimeOffset? dateCreatedQuery, DateTimeOffset? dateCreatedQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`dateCreated` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `DateCreated` ← `dateCreated`, `DateCreated<` ← `dateCreatedQuery`, `DateCreated>` ← `dateCreatedQueryQuery`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -48,6 +52,7 @@ Accessor: `client.Api20100401CallRecording` · Source: `Api/Api20100401CallRecor
 
 ### UpdateCallRecording
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateCallRecording(string accountSid, string callSid, string sid, CallRecordingEnumStatus status, string? pauseBehavior, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pauseBehavior` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountCallCallRecording`

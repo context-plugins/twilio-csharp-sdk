@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Twilio.Core.Extensions;
+namespace TwilioSdk.Core.Extensions;
 
 internal static class CollectionExtensions
 {

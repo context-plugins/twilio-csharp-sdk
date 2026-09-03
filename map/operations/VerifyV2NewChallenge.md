@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2NewChallenge` · Source: `Api/VerifyV2NewChallenge.cs`
 ### CreateChallengePasskeys
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateChallengePasskeys(string serviceSid, CreatePasskeysChallengeRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `V2ServicesPasskeysChallengesResponse`
 - **Error**: `SdkException<RawError>` — **Case B**

@@ -9,6 +9,7 @@ Accessor: `client.SyncV1SyncStream` · Source: `Api/SyncV1SyncStream.cs` · 5 op
 ### CreateSyncStream
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSyncStream(string serviceSid, string? uniqueName, int? ttl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `uniqueName` — nullable, no default → **must pass explicitly**
   - `ttl` — nullable, no default → **must pass explicitly**
@@ -22,6 +23,7 @@ Accessor: `client.SyncV1SyncStream` · Source: `Api/SyncV1SyncStream.cs` · 5 op
 ### DeleteSyncStream
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSyncStream(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.SyncV1SyncStream` · Source: `Api/SyncV1SyncStream.cs` · 5 op
 ### FetchSyncStream
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSyncStream(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncStream`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.SyncV1SyncStream` · Source: `Api/SyncV1SyncStream.cs` · 5 op
 ### ListSyncStream
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSyncStream(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -55,6 +59,7 @@ Accessor: `client.SyncV1SyncStream` · Source: `Api/SyncV1SyncStream.cs` · 5 op
 ### UpdateSyncStream
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSyncStream(string serviceSid, string sid, int? ttl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ttl` — nullable, no default → **must pass explicitly**
 - **Returns**: `SyncV1ServiceSyncStream`

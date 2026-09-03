@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsAssessmentsCommentApi` · Source: `Api/FlexV1Ins
 ### CreateInsightsAssessmentsComment
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateInsightsAssessmentsComment(string? authorization, string categoryId, string categoryName, string comment, string segmentId, string agentId, double offset, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsAssessmentsComment`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1InsightsAssessmentsCommentApi` · Source: `Api/FlexV1Ins
 ### ListInsightsAssessmentsComment
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInsightsAssessmentsComment(string? segmentId, string? agentId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `AgentId` ← `agentId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

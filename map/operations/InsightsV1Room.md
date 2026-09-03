@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1Room` · Source: `Api/InsightsV1Room.cs` · 2 operat
 ### FetchVideoRoomSummary
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchVideoRoomSummary(string roomSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsV1VideoRoomSummary`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.InsightsV1Room` · Source: `Api/InsightsV1Room.cs` · 2 operat
 ### ListVideoRoomSummary
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListVideoRoomSummary(IReadOnlyList<VideoRoomSummaryEnumRoomType>? roomType, IReadOnlyList<VideoRoomSummaryEnumCodec>? codec, string? roomName, DateTimeOffset? createdAfter, DateTimeOffset? createdBefore, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 8 params (`roomType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `RoomType` ← `roomType`, `Codec` ← `codec`, `RoomName` ← `roomName`, `CreatedAfter` ← `createdAfter`, `CreatedBefore` ← `createdBefore`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

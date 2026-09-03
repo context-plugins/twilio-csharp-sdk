@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Participant` · Source: `Api/Api20100401Participant
 
 ### CreateParticipant
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateParticipant(string accountSid, string conferenceSid, string from, string to, string? statusCallback, StatusCallbackMethod16? statusCallbackMethod, IReadOnlyList<string>? statusCallbackEvent, string? label, int? timeout, bool? record, bool? muted, string? beep, bool? startConferenceOnEnter, bool? endConferenceOnExit, string? waitUrl, WaitMethod? waitMethod, bool? earlyMedia, int? maxParticipants, string? conferenceRecord, string? conferenceTrim, string? conferenceStatusCallback, ConferenceStatusCallbackMethod? conferenceStatusCallbackMethod, IReadOnlyList<string>? conferenceStatusCallbackEvent, string? recordingChannels, string? recordingStatusCallback, RecordingStatusCallbackMethod2? recordingStatusCallbackMethod, string? sipAuthUsername, string? sipAuthPassword, string? region, string? conferenceRecordingStatusCallback, ConferenceRecordingStatusCallbackMethod? conferenceRecordingStatusCallbackMethod, IReadOnlyList<string>? recordingStatusCallbackEvent, IReadOnlyList<string>? conferenceRecordingStatusCallbackEvent, bool? coaching, string? callSidToCoach, string? jitterBufferSize, string? byoc, string? callerId, string? callReason, string? recordingTrack, string? recordingConfigurationId, int? timeLimit, string? machineDetection, int? machineDetectionTimeout, int? machineDetectionSpeechThreshold, int? machineDetectionSpeechEndThreshold, int? machineDetectionSilenceTimeout, string? amdStatusCallback, AmdStatusCallbackMethod? amdStatusCallbackMethod, string? trim, string? callToken, string? clientNotificationUrl, string? callerDisplayName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 49 params (`statusCallback` … `callerDisplayName`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountConferenceParticipant`
@@ -25,12 +26,14 @@ Accessor: `client.Api20100401Participant` · Source: `Api/Api20100401Participant
 
 ### DeleteParticipant
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteParticipant(string accountSid, string conferenceSid, string callSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchParticipant
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchParticipant(string accountSid, string conferenceSid, string callSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountConferenceParticipant`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.Api20100401Participant` · Source: `Api/Api20100401Participant
 
 ### ListParticipant
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListParticipant(string accountSid, string conferenceSid, bool? muted, bool? hold, bool? coaching, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`muted` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Muted` ← `muted`, `Hold` ← `hold`, `Coaching` ← `coaching`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -53,6 +57,7 @@ Accessor: `client.Api20100401Participant` · Source: `Api/Api20100401Participant
 
 ### UpdateParticipant
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateParticipant(string accountSid, string conferenceSid, string callSid, bool? muted, bool? hold, string? holdUrl, HoldMethod? holdMethod, string? announceUrl, AnnounceMethod1? announceMethod, string? waitUrl, WaitMethod? waitMethod, bool? beepOnExit, bool? endConferenceOnExit, bool? coaching, string? callSidToCoach, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 12 params (`muted` … `callSidToCoach`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountConferenceParticipant`

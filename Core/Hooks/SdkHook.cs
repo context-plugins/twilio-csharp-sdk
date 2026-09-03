@@ -4,7 +4,7 @@ using System.Net.Http;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace Twilio.Core.Hooks;
+namespace TwilioSdk.Core.Hooks;
 
 public abstract class SdkHook
 {

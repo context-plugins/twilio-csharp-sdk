@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 
-namespace Twilio.Core.Webhooks.Signing;
+namespace TwilioSdk.Core.Webhooks.Signing;
 
 internal abstract record MessageSegment
 {

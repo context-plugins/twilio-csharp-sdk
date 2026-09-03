@@ -9,6 +9,7 @@ Accessor: `client.StudioV2FlowValidateApi` · Source: `Api/StudioV2FlowValidateA
 ### UpdateFlowValidate
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateFlowValidate(string friendlyName, FlowEnumStatus status, object definition, string? commitMessage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `commitMessage` — nullable, no default → **must pass explicitly**
 - **Returns**: `StudioV2FlowValidate`

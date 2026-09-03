@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1SigningRequestConfigurationApi` · Source: `Api/Numbe
 ### CreateSigningRequestConfiguration
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSigningRequestConfiguration(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `NumbersV1SigningRequestConfiguration`
@@ -21,6 +22,7 @@ Accessor: `client.NumbersV1SigningRequestConfigurationApi` · Source: `Api/Numbe
 ### ListSigningRequestConfiguration
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSigningRequestConfiguration(string? country, string? product, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`country` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Country` ← `country`, `Product` ← `product`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

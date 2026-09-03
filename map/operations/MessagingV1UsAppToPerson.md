@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPe
 ### CreateUsAppToPerson
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateUsAppToPerson(string messagingServiceSid, string? xTwilioApiVersion, string brandRegistrationSid, string description, string messageFlow, IReadOnlyList<string> messageSamples, string usAppToPersonUsecase, bool hasEmbeddedLinks, bool hasEmbeddedPhone, string? optInMessage, string? optOutMessage, string? helpMessage, IReadOnlyList<string>? optInKeywords, IReadOnlyList<string>? optOutKeywords, IReadOnlyList<string>? helpKeywords, bool? subscriberOptIn, bool? ageGated, bool? directLending, string? privacyPolicyUrl, string? termsAndConditionsUrl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 12 params (`xTwilioApiVersion` … `termsAndConditionsUrl`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `MessagingV1ServiceUsAppToPersonResponse`
@@ -21,6 +22,7 @@ Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPe
 ### DeleteUsAppToPerson
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteUsAppToPerson(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPe
 ### FetchUsAppToPerson
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchUsAppToPerson(string messagingServiceSid, string sid, string? xTwilioApiVersion, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `xTwilioApiVersion` — nullable, no default → **must pass explicitly**
 - **Returns**: `MessagingV1ServiceUsAppToPersonResponse`
@@ -40,6 +43,7 @@ Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPe
 ### ListUsAppToPerson
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListUsAppToPerson(string messagingServiceSid, long? pageSize, int? page, string? pageToken, string? xTwilioApiVersion, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`pageSize` … `xTwilioApiVersion`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -53,6 +57,7 @@ Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPe
 ### UpdateUsAppToPerson
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateUsAppToPerson(string messagingServiceSid, string sid, string? xTwilioApiVersion, bool hasEmbeddedLinks, bool hasEmbeddedPhone, IReadOnlyList<string> messageSamples, string messageFlow, string description, bool ageGated, bool directLending, string? privacyPolicyUrl, string? termsAndConditionsUrl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `xTwilioApiVersion` — nullable, no default → **must pass explicitly**
   - `privacyPolicyUrl` — nullable, no default → **must pass explicitly**

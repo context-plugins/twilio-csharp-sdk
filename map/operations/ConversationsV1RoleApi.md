@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### CreateRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateRole(string friendlyName, RoleEnumRoleType type, IReadOnlyList<string> permission, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1Role`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -21,6 +22,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### CreateServiceRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateServiceRole(string chatServiceSid, string friendlyName, ServiceRoleEnumRoleType type, IReadOnlyList<string> permission, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceRole`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -33,6 +35,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### DeleteRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteRole(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### DeleteServiceRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteServiceRole(string chatServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -47,6 +51,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### FetchRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRole(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1Role`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -58,6 +63,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### FetchServiceRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceRole(string chatServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceRole`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -69,6 +75,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### ListRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRole(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -84,6 +91,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### ListServiceRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceRole(string chatServiceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -99,6 +107,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### UpdateRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateRole(string sid, IReadOnlyList<string> permission, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1Role`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -110,6 +119,7 @@ Accessor: `client.ConversationsV1RoleApi` · Source: `Api/ConversationsV1RoleApi
 ### UpdateServiceRole
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceRole(string chatServiceSid, string sid, IReadOnlyList<string> permission, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceRole`
 - **Error**: `SdkException<RawError>` — **Case B**

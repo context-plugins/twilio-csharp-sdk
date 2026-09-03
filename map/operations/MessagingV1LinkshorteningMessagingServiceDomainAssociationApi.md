@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1LinkshorteningMessagingServiceDomainAssociationApi`
 ### FetchLinkshorteningMessagingServiceDomainAssociation
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchLinkshorteningMessagingServiceDomainAssociation(string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1LinkshorteningMessagingServiceDomainAssociation`
 - **Error**: `SdkException<RawError>` — **Case B**

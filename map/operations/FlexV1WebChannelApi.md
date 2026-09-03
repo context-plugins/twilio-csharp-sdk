@@ -9,6 +9,7 @@ Accessor: `client.FlexV1WebChannelApi` · Source: `Api/FlexV1WebChannelApi.cs` �
 ### CreateWebChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateWebChannel(string flexFlowSid, string identity, string customerFriendlyName, string chatFriendlyName, string? chatUniqueName, string? preEngagementData, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `chatUniqueName` — nullable, no default → **must pass explicitly**
   - `preEngagementData` — nullable, no default → **must pass explicitly**
@@ -22,6 +23,7 @@ Accessor: `client.FlexV1WebChannelApi` · Source: `Api/FlexV1WebChannelApi.cs` �
 ### DeleteWebChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteWebChannel(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -29,6 +31,7 @@ Accessor: `client.FlexV1WebChannelApi` · Source: `Api/FlexV1WebChannelApi.cs` �
 ### FetchWebChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWebChannel(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `FlexV1WebChannel`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -40,6 +43,7 @@ Accessor: `client.FlexV1WebChannelApi` · Source: `Api/FlexV1WebChannelApi.cs` �
 ### ListWebChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListWebChannel(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -55,6 +59,7 @@ Accessor: `client.FlexV1WebChannelApi` · Source: `Api/FlexV1WebChannelApi.cs` �
 ### UpdateWebChannel
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateWebChannel(string sid, WebChannelEnumChatStatus? chatStatus, string? postEngagementData, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `chatStatus` — nullable, no default → **must pass explicitly**
   - `postEngagementData` — nullable, no default → **must pass explicitly**

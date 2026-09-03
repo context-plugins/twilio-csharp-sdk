@@ -9,6 +9,7 @@ Accessor: `client.FlexV1ConfigurationApi` · Source: `Api/FlexV1ConfigurationApi
 ### FetchConfiguration3
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConfiguration3(string? uiVersion, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `uiVersion` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `UiVersion` ← `uiVersion`
@@ -22,6 +23,7 @@ Accessor: `client.FlexV1ConfigurationApi` · Source: `Api/FlexV1ConfigurationApi
 ### UpdateConfiguration3
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConfiguration3(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1Configuration`

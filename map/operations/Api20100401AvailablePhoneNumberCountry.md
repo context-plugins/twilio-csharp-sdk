@@ -8,6 +8,7 @@ Accessor: `client.Api20100401AvailablePhoneNumberCountry` · Source: `Api/Api201
 
 ### FetchAvailablePhoneNumberCountry
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAvailablePhoneNumberCountry(string accountSid, string countryCode, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountAvailablePhoneNumberCountry`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401AvailablePhoneNumberCountry` · Source: `Api/Api201
 
 ### ListAvailablePhoneNumberCountry
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListAvailablePhoneNumberCountry(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

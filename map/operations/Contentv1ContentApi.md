@@ -9,6 +9,7 @@ Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` �
 ### CreateContent
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateContent(ContentCreateRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ContentV1Content`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -21,6 +22,7 @@ Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` �
 ### DeleteContent
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteContent(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` �
 ### FetchContent
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchContent(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ContentV1Content`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` �
 ### ListContent
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListContent(int? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -54,6 +58,7 @@ Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` �
 ### UpdateContent
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateContent(string sid, ContentUpdateRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ContentV1Content`
 - **Error**: `SdkException<RawError>` — **Case B**

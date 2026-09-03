@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1CreateOutboundPhoneNumbersReport` · Source: `Api/In
 ### CreateOutboundPhoneNumbersReport
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateOutboundPhoneNumbersReport(InsightsV2CreatePhoneNumbersReportRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `InsightsV2CreateReportResponse`

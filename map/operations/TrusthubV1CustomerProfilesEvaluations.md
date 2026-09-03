@@ -9,6 +9,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEvaluations` · Source: `Api/Trusthu
 ### CreateCustomerProfileEvaluation
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateCustomerProfileEvaluation(string customerProfileSid, string policySid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEvaluation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEvaluations` · Source: `Api/Trusthu
 ### FetchCustomerProfileEvaluation
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchCustomerProfileEvaluation(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEvaluation`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -31,6 +33,7 @@ Accessor: `client.TrusthubV1CustomerProfilesEvaluations` · Source: `Api/Trusthu
 ### ListCustomerProfileEvaluation
 
 - **Server group**: `Default9`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListCustomerProfileEvaluation(string customerProfileSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

@@ -8,12 +8,14 @@ Accessor: `client.Api20100401OutgoingCallerId` · Source: `Api/Api20100401Outgoi
 
 ### DeleteOutgoingCallerId
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteOutgoingCallerId(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchOutgoingCallerId
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchOutgoingCallerId(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountOutgoingCallerId`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -24,6 +26,7 @@ Accessor: `client.Api20100401OutgoingCallerId` · Source: `Api/Api20100401Outgoi
 
 ### ListOutgoingCallerId
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListOutgoingCallerId(string accountSid, string? phoneNumber, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`phoneNumber` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PhoneNumber` ← `phoneNumber`, `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -36,6 +39,7 @@ Accessor: `client.Api20100401OutgoingCallerId` · Source: `Api/Api20100401Outgoi
 
 ### UpdateOutgoingCallerId
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateOutgoingCallerId(string accountSid, string sid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `friendlyName` — nullable, no default → **must pass explicitly**
 - **Returns**: `ApiV2010AccountOutgoingCallerId`

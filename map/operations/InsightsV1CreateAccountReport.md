@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1CreateAccountReport` · Source: `Api/InsightsV1Creat
 ### CreateAccountReport
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateAccountReport(InsightsV2CreateAccountReportRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `body` — nullable, no default → **must pass explicitly**
 - **Returns**: `InsightsV2CreateReportResponse`

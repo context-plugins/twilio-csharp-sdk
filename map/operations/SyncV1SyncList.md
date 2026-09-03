@@ -9,6 +9,7 @@ Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operat
 ### CreateSyncList
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateSyncList(string serviceSid, string? uniqueName, int? ttl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `uniqueName` — nullable, no default → **must pass explicitly**
   - `ttl` — nullable, no default → **must pass explicitly**
@@ -23,6 +24,7 @@ Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operat
 ### DeleteSyncList
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteSyncList(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -30,6 +32,7 @@ Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operat
 ### FetchSyncList
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchSyncList(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `SyncV1ServiceSyncList`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -41,6 +44,7 @@ Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operat
 ### ListSyncList
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListSyncList(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -56,6 +60,7 @@ Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operat
 ### UpdateSyncList
 
 - **Server group**: `Default12`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateSyncList(string serviceSid, string sid, int? ttl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `ttl` — nullable, no default → **must pass explicitly**
   - `collectionTtl` — nullable, no default → **must pass explicitly**

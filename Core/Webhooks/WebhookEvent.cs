@@ -1,6 +1,6 @@
-using Twilio.Core.Enum;
+using TwilioSdk.Core.Enum;
 
-namespace Twilio.Core.Webhooks;
+namespace TwilioSdk.Core.Webhooks;
 
 public abstract record WebhookEvent<TPayload>
 {

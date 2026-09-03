@@ -9,6 +9,7 @@ Accessor: `client.NumbersV1PortingPortInPhoneNumberApi` · Source: `Api/NumbersV
 ### DeletePortingPortInPhoneNumber
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeletePortingPortInPhoneNumber(string portInRequestSid, string phoneNumberSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.NumbersV1PortingPortInPhoneNumberApi` · Source: `Api/NumbersV
 ### FetchPortingPortInPhoneNumber
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchPortingPortInPhoneNumber(string portInRequestSid, string phoneNumberSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `NumbersV1PortingPortInPhoneNumber`
 - **Error**: `SdkException<RawError>` — **Case B**

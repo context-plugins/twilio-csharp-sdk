@@ -1,8 +1,8 @@
 using System;
 using System.Text.Json.Serialization;
-using Twilio.Core.Models;
+using TwilioSdk.Core.Models;
 
-namespace Twilio.Models;
+namespace TwilioSdk.Models;
 
 /// <summary>
 /// Optional start and end date time for the report window. Defaults to the most recent 7 days when omitted.

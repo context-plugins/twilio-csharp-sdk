@@ -9,6 +9,7 @@ Accessor: `client.NumbersV2Regulation` · Source: `Api/NumbersV2Regulation.cs` �
 ### FetchRegulation
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRegulation(string sid, bool? includeConstraints, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `includeConstraints` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `IncludeConstraints` ← `includeConstraints`
@@ -22,6 +23,7 @@ Accessor: `client.NumbersV2Regulation` · Source: `Api/NumbersV2Regulation.cs` �
 ### ListRegulation
 
 - **Server group**: `Default5`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRegulation(RegulationEnumEndUserType? endUserType, string? isoCountry, string? numberType, bool? includeConstraints, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`endUserType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `EndUserType` ← `endUserType`, `IsoCountry` ← `isoCountry`, `NumberType` ← `numberType`, `IncludeConstraints` ← `includeConstraints`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

@@ -9,6 +9,7 @@ Accessor: `client.VideoV1SubscribedTrack` · Source: `Api/VideoV1SubscribedTrack
 ### FetchRoomParticipantSubscribedTrack
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRoomParticipantSubscribedTrack(string roomSid, string participantSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantSubscribedTrack`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.VideoV1SubscribedTrack` · Source: `Api/VideoV1SubscribedTrack
 ### ListRoomParticipantSubscribedTrack
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRoomParticipantSubscribedTrack(string roomSid, string participantSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

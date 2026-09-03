@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1BrandRegistrationOtp` · Source: `Api/MessagingV1Br
 ### CreateBrandRegistrationOtp
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBrandRegistrationOtp(string brandRegistrationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1BrandRegistrationsBrandRegistrationOtp`
 - **Error**: `SdkException<RawError>` — **Case B**

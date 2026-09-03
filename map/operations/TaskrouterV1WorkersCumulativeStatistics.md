@@ -9,6 +9,7 @@ Accessor: `client.TaskrouterV1WorkersCumulativeStatistics` · Source: `Api/Taskr
 ### FetchWorkersCumulativeStatistics
 
 - **Server group**: `Default8`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchWorkersCumulativeStatistics(string workspaceSid, DateTimeOffset? endDate, int? minutes, DateTimeOffset? startDate, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`endDate` … `taskChannel`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `EndDate` ← `endDate`, `Minutes` ← `minutes`, `StartDate` ← `startDate`, `TaskChannel` ← `taskChannel`

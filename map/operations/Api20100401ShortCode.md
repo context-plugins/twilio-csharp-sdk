@@ -8,6 +8,7 @@ Accessor: `client.Api20100401ShortCode` · Source: `Api/Api20100401ShortCode.cs`
 
 ### FetchShortCode
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchShortCode(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountShortCode`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401ShortCode` · Source: `Api/Api20100401ShortCode.cs`
 
 ### ListShortCode
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListShortCode(string accountSid, string? friendlyName, string? shortCode, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `ShortCode` ← `shortCode`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -30,6 +32,7 @@ Accessor: `client.Api20100401ShortCode` · Source: `Api/Api20100401ShortCode.cs`
 
 ### UpdateShortCode
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateShortCode(string accountSid, string sid, string? friendlyName, string? apiVersion, string? smsUrl, SmsMethod14? smsMethod, string? smsFallbackUrl, SmsFallbackMethod14? smsFallbackMethod, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 6 params (`friendlyName` … `smsFallbackMethod`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountShortCode`

@@ -9,6 +9,7 @@ Accessor: `client.VerifyV2NewFactor` · Source: `Api/VerifyV2NewFactor.cs` · 2 
 ### CreateNewFactor
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateNewFactor(string serviceSid, string identity, string friendlyName, NewFactorEnumFactorTypes factorType, string? bindingAlg, string? bindingPublicKey, string? configAppId, NewFactorEnumNotificationPlatforms? configNotificationPlatform, string? configNotificationToken, string? configSdkVersion, string? bindingSecret, int? configTimeStep, int? configSkew, int? configCodeLength, NewFactorEnumTotpAlgorithms? configAlg, object? metadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 12 params (`bindingAlg` … `metadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `VerifyV2ServiceEntityNewFactor`
@@ -24,6 +25,7 @@ Accessor: `client.VerifyV2NewFactor` · Source: `Api/VerifyV2NewFactor.cs` · 2 
 ### CreateNewFactorPasskey
 
 - **Server group**: `Default3`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateNewFactorPasskey(string serviceSid, CreateNewPasskeysFactorRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `V2ServicesPasskeysFactorsResponse`
 - **Error**: `SdkException<RawError>` — **Case B**

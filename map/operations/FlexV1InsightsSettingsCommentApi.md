@@ -9,6 +9,7 @@ Accessor: `client.FlexV1InsightsSettingsCommentApi` · Source: `Api/FlexV1Insigh
 ### FetchInsightsSettingsComment
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchInsightsSettingsComment(string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `authorization` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1InsightsSettingsComment`

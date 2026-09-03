@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Address` · Source: `Api/Api20100401Address.cs` · 
 
 ### CreateAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateAddress(string accountSid, string customerName, string street, string city, string region, string postalCode, string isoCountry, string? friendlyName, bool? emergencyEnabled, bool? autoCorrectAddress, string? streetSecondary, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`friendlyName` … `streetSecondary`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountAddress`
@@ -19,12 +20,14 @@ Accessor: `client.Api20100401Address` · Source: `Api/Api20100401Address.cs` · 
 
 ### DeleteAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteAddress(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
 
 ### FetchAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchAddress(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountAddress`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -35,6 +38,7 @@ Accessor: `client.Api20100401Address` · Source: `Api/Api20100401Address.cs` · 
 
 ### ListAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListAddress(string accountSid, string? customerName, string? friendlyName, bool? emergencyEnabled, string? isoCountry, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`customerName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `CustomerName` ← `customerName`, `FriendlyName` ← `friendlyName`, `EmergencyEnabled` ← `emergencyEnabled`, `IsoCountry` ← `isoCountry`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -47,6 +51,7 @@ Accessor: `client.Api20100401Address` · Source: `Api/Api20100401Address.cs` · 
 
 ### UpdateAddress
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateAddress(string accountSid, string sid, string? friendlyName, string? customerName, string? street, string? city, string? region, string? postalCode, bool? emergencyEnabled, bool? autoCorrectAddress, string? streetSecondary, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 9 params (`friendlyName` … `streetSecondary`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ApiV2010AccountAddress`

@@ -9,6 +9,7 @@ Accessor: `client.StudioV2FlowRevision` · Source: `Api/StudioV2FlowRevision.cs`
 ### FetchFlowRevision
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchFlowRevision(string sid, string revision, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV2FlowFlowRevision`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.StudioV2FlowRevision` · Source: `Api/StudioV2FlowRevision.cs`
 ### ListFlowRevision
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListFlowRevision(string sid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

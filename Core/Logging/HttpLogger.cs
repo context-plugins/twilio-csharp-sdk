@@ -8,9 +8,9 @@ using System.Text;
 using System.Threading.Tasks;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
-using Twilio.Core.Configuration;
+using TwilioSdk.Core.Configuration;
 
-namespace Twilio.Core.Logging;
+namespace TwilioSdk.Core.Logging;
 
 internal sealed class HttpLogger
 {

@@ -9,6 +9,7 @@ Accessor: `client.StudioV1EngagementContext` · Source: `Api/StudioV1EngagementC
 ### FetchEngagementContext
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchEngagementContext(string flowSid, string engagementSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowEngagementEngagementContext`
 - **Error**: `SdkException<RawError>` — **Case B**

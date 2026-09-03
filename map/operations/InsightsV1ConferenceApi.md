@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1ConferenceApi` · Source: `Api/InsightsV1ConferenceA
 ### FetchConference2
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConference2(string conferenceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `InsightsV1Conference`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -20,6 +21,7 @@ Accessor: `client.InsightsV1ConferenceApi` · Source: `Api/InsightsV1ConferenceA
 ### ListConference2
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConference2(string? conferenceSid, string? friendlyName, string? status, string? createdAfter, string? createdBefore, string? mixerRegion, string? tags, string? subaccount, string? detectedIssues, string? endReason, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 13 params (`conferenceSid` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `ConferenceSid` ← `conferenceSid`, `FriendlyName` ← `friendlyName`, `Status` ← `status`, `CreatedAfter` ← `createdAfter`, `CreatedBefore` ← `createdBefore`, `MixerRegion` ← `mixerRegion`, `Tags` ← `tags`, `Subaccount` ← `subaccount`, `DetectedIssues` ← `detectedIssues`, `EndReason` ← `endReason`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

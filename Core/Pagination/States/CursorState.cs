@@ -1,7 +1,7 @@
 using System;
 using System.Net.Http.Headers;
 
-namespace Twilio.Core.Pagination.States;
+namespace TwilioSdk.Core.Pagination.States;
 
 internal sealed record CursorState<TResponse> : IPageState<TResponse, CursorState<TResponse>>
 {

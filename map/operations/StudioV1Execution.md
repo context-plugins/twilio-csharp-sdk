@@ -9,6 +9,7 @@ Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 
 ### CreateExecution
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateExecution(string flowSid, string to, string from, object? parameters, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `parameters` — nullable, no default → **must pass explicitly**
 - **Returns**: `StudioV1FlowExecution`
@@ -21,6 +22,7 @@ Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 
 ### DeleteExecution
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteExecution(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -28,6 +30,7 @@ Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 
 ### FetchExecution
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchExecution(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowExecution`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -39,6 +42,7 @@ Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 
 ### ListExecution
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListExecution(string flowSid, DateTimeOffset? dateCreatedFrom, DateTimeOffset? dateCreatedTo, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 5 params (`dateCreatedFrom` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `DateCreatedFrom` ← `dateCreatedFrom`, `DateCreatedTo` ← `dateCreatedTo`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
@@ -52,6 +56,7 @@ Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 
 ### UpdateExecution
 
 - **Server group**: `Default11`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateExecution(string flowSid, string sid, ExecutionEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `StudioV1FlowExecution`
 - **Error**: `SdkException<RawError>` — **Case B**

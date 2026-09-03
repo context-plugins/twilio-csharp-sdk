@@ -9,6 +9,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### CreateConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateConversationParticipant(string conversationSid, Confirmation? xTwilioWebhookEnabled, string? identity, string? messagingBindingAddress, string? messagingBindingProxyAddress, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? attributes, string? messagingBindingProjectedAddress, string? roleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 9 params (`xTwilioWebhookEnabled` … `roleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ConversationConversationParticipant`
@@ -22,6 +23,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### CreateServiceConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateServiceConversationParticipant(string chatServiceSid, string conversationSid, Confirmation? xTwilioWebhookEnabled, string? identity, string? messagingBindingAddress, string? messagingBindingProxyAddress, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? attributes, string? messagingBindingProjectedAddress, string? roleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 9 params (`xTwilioWebhookEnabled` … `roleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationParticipant`
@@ -35,6 +37,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### DeleteConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteConversationParticipant(string conversationSid, string sid, Confirmation? xTwilioWebhookEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `xTwilioWebhookEnabled` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -47,6 +50,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### DeleteServiceConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteServiceConversationParticipant(string chatServiceSid, string conversationSid, string sid, Confirmation? xTwilioWebhookEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `xTwilioWebhookEnabled` — nullable, no default → **must pass explicitly**
 - **Returns**: `void` (Task)
@@ -59,6 +63,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### FetchConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConversationParticipant(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ConversationConversationParticipant`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -70,6 +75,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### FetchServiceConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchServiceConversationParticipant(string chatServiceSid, string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationParticipant`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -81,6 +87,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### ListConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConversationParticipant(string conversationSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -96,6 +103,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### ListServiceConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListServiceConversationParticipant(string chatServiceSid, string conversationSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
@@ -111,6 +119,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### UpdateConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateConversationParticipant(string conversationSid, string sid, Confirmation? xTwilioWebhookEnabled, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? attributes, string? roleSid, string? messagingBindingProxyAddress, string? messagingBindingProjectedAddress, string? identity, int? lastReadMessageIndex, string? lastReadTimestamp, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 10 params (`xTwilioWebhookEnabled` … `lastReadTimestamp`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ConversationConversationParticipant`
@@ -124,6 +133,7 @@ Accessor: `client.ConversationsV1Participant` · Source: `Api/ConversationsV1Par
 ### UpdateServiceConversationParticipant
 
 - **Server group**: `Default7`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `UpdateServiceConversationParticipant(string chatServiceSid, string conversationSid, string sid, Confirmation? xTwilioWebhookEnabled, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? identity, string? attributes, string? roleSid, string? messagingBindingProxyAddress, string? messagingBindingProjectedAddress, int? lastReadMessageIndex, string? lastReadTimestamp, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 10 params (`xTwilioWebhookEnabled` … `lastReadTimestamp`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationParticipant`

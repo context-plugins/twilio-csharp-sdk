@@ -8,6 +8,7 @@ Accessor: `client.Api20100401Notification` · Source: `Api/Api20100401Notificati
 
 ### FetchNotification
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchNotification(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `ApiV2010AccountNotificationInstance`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -18,6 +19,7 @@ Accessor: `client.Api20100401Notification` · Source: `Api/Api20100401Notificati
 
 ### ListNotification
 
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListNotification(string accountSid, int? log, DateTimeOffset? messageDate, DateTimeOffset? messageDateQuery, DateTimeOffset? messageDateQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 7 params (`log` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `Log` ← `log`, `MessageDate` ← `messageDate`, `MessageDate<` ← `messageDateQuery`, `MessageDate>` ← `messageDateQueryQuery`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

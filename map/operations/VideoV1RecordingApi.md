@@ -9,6 +9,7 @@ Accessor: `client.VideoV1RecordingApi` · Source: `Api/VideoV1RecordingApi.cs` �
 ### DeleteRecording2
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `DeleteRecording2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `void` (Task)
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -16,6 +17,7 @@ Accessor: `client.VideoV1RecordingApi` · Source: `Api/VideoV1RecordingApi.cs` �
 ### FetchRecording2
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchRecording2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `VideoV1Recording`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -27,6 +29,7 @@ Accessor: `client.VideoV1RecordingApi` · Source: `Api/VideoV1RecordingApi.cs` �
 ### ListRecording2
 
 - **Server group**: `Default6`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListRecording2(RecordingEnumStatus1? status, string? sourceSid, IReadOnlyList<string>? groupingSid, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, RecordingEnumType? mediaType, int? page, string? pageToken, long? pageSize = 50L, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 8 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
   - defaults: `pageSize` = `50L`

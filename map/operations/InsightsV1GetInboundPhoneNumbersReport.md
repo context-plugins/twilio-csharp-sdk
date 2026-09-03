@@ -9,6 +9,7 @@ Accessor: `client.InsightsV1GetInboundPhoneNumbersReport` · Source: `Api/Insigh
 ### ListInboundPhoneNumbersReport
 
 - **Server group**: `Default14`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListInboundPhoneNumbersReport(string reportId, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**

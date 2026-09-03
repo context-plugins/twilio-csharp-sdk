@@ -9,6 +9,7 @@ Accessor: `client.MessagingV1BrandVetting` · Source: `Api/MessagingV1BrandVetti
 ### CreateBrandVetting
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `CreateBrandVetting(string brandSid, BrandVettingEnumVettingProvider vettingProvider, string? vettingId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `vettingId` — nullable, no default → **must pass explicitly**
 - **Returns**: `MessagingV1BrandRegistrationsBrandVetting`
@@ -22,6 +23,7 @@ Accessor: `client.MessagingV1BrandVetting` · Source: `Api/MessagingV1BrandVetti
 ### FetchBrandVetting
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchBrandVetting(string brandSid, string brandVettingSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
 - **Returns**: `MessagingV1BrandRegistrationsBrandVetting`
 - **Error**: `SdkException<RawError>` — **Case B**
@@ -33,6 +35,7 @@ Accessor: `client.MessagingV1BrandVetting` · Source: `Api/MessagingV1BrandVetti
 ### ListBrandVetting
 
 - **Server group**: `Default1`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListBrandVetting(string brandSid, BrandVettingEnumVettingProvider? vettingProvider, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `vettingProvider` — nullable, no default → **must pass explicitly**
 - **Query params (wire ← C#)**: `VettingProvider` ← `vettingProvider`

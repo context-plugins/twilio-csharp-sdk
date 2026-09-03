@@ -9,6 +9,7 @@ Accessor: `client.FlexV1ConfiguredPlugin` · Source: `Api/FlexV1ConfiguredPlugin
 ### FetchConfiguredPlugin
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `FetchConfiguredPlugin(string configurationSid, string pluginSid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `flexMetadata` — nullable, no default → **must pass explicitly**
 - **Returns**: `FlexV1PluginConfigurationConfiguredPlugin`
@@ -21,6 +22,7 @@ Accessor: `client.FlexV1ConfiguredPlugin` · Source: `Api/FlexV1ConfiguredPlugin
 ### ListConfiguredPlugin
 
 - **Server group**: `Default13`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListConfiguredPlugin(string configurationSid, long? pageSize, int? page, string? pageToken, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - 4 params (`pageSize` … `flexMetadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
 - **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`

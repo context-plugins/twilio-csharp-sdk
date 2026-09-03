@@ -9,6 +9,7 @@ Accessor: `client.Contentv1ContentAndApprovalsApi` · Source: `Api/Contentv1Cont
 ### ListContentAndApprovals
 
 - **Server group**: `Default2`
+- **Auth**: `options.AccountSidAuthToken`
 - **Signature**: `ListContentAndApprovals(int? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
   - `pageSize` — nullable, no default → **must pass explicitly**
   - `page` — nullable, no default → **must pass explicitly**
