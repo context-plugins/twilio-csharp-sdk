@@ -2,7 +2,7 @@
 
 # MessagingV1RequestManagedCertApi — operations
 
-Accessor: `client.MessagingV1RequestManagedCertApi` · Source: `Api/MessagingV1RequestManagedCertApi.cs` · 1 operation
+Accessor: `client.MessagingV1RequestManagedCertApi` · Source: `src/TwilioSdk/Api/MessagingV1RequestManagedCertApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.MessagingV1RequestManagedCertApi` · Source: `Api/MessagingV1R
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateRequestManagedCert(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateRequestManagedCert(UpdateRequestManagedCertRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`
 - **Returns**: `MessagingV1RequestManagedCert`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1RequestManagedCert` | `Models/MessagingV1RequestManagedCert.cs` |
+| `UpdateRequestManagedCertRequest` | `src/TwilioSdk/Requests/MessagingV1RequestManagedCertApi/UpdateRequestManagedCertRequest.cs` |
+| `MessagingV1RequestManagedCert` | `src/TwilioSdk/Models/MessagingV1RequestManagedCert.cs` |
 

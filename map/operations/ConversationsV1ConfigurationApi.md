@@ -2,7 +2,7 @@
 
 # ConversationsV1ConfigurationApi — operations
 
-Accessor: `client.ConversationsV1ConfigurationApi` · Source: `Api/ConversationsV1ConfigurationApi.cs` · 4 operations
+Accessor: `client.ConversationsV1ConfigurationApi` · Source: `src/TwilioSdk/Api/ConversationsV1ConfigurationApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,49 +10,52 @@ Accessor: `client.ConversationsV1ConfigurationApi` · Source: `Api/Conversations
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConfiguration(RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConfiguration(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV1Configuration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1Configuration` | `Models/ConversationsV1Configuration.cs` |
+| `ConversationsV1Configuration` | `src/TwilioSdk/Models/ConversationsV1Configuration.cs` |
 
 ### FetchServiceConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceConfiguration(string chatServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceConfiguration(FetchServiceConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConfiguration` | `Models/ConversationsV1ServiceServiceConfiguration.cs` |
+| `FetchServiceConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConfigurationApi/FetchServiceConfigurationRequest.cs` |
+| `ConversationsV1ServiceServiceConfiguration` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConfiguration.cs` |
 
 ### UpdateConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConfiguration(string? defaultChatServiceSid, string? defaultMessagingServiceSid, string? defaultInactiveTimer, string? defaultClosedTimer, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`defaultChatServiceSid` … `defaultClosedTimer`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateConfiguration(UpdateConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV1Configuration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1Configuration` | `Models/ConversationsV1Configuration.cs` |
+| `UpdateConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConfigurationApi/UpdateConfigurationRequest.cs` |
+| `ConversationsV1Configuration` | `src/TwilioSdk/Models/ConversationsV1Configuration.cs` |
 
 ### UpdateServiceConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateServiceConfiguration(string chatServiceSid, string? defaultConversationCreatorRoleSid, string? defaultConversationRoleSid, string? defaultChatServiceRoleSid, bool? reachabilityEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`defaultConversationCreatorRoleSid` … `reachabilityEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateServiceConfiguration(UpdateServiceConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConfiguration` | `Models/ConversationsV1ServiceServiceConfiguration.cs` |
+| `UpdateServiceConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConfigurationApi/UpdateServiceConfigurationRequest.cs` |
+| `ConversationsV1ServiceServiceConfiguration` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConfiguration.cs` |
 

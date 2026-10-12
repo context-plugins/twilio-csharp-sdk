@@ -2,39 +2,41 @@
 
 # Api20100401IncomingPhoneNumberMobile — operations
 
-Accessor: `client.Api20100401IncomingPhoneNumberMobile` · Source: `Api/Api20100401IncomingPhoneNumberMobile.cs` · 2 operations
+Accessor: `client.Api20100401IncomingPhoneNumberMobile` · Source: `src/TwilioSdk/Api/Api20100401IncomingPhoneNumberMobile.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateIncomingPhoneNumberMobile
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateIncomingPhoneNumberMobile(string accountSid, string phoneNumber, string? apiVersion, string? friendlyName, string? smsApplicationSid, SmsFallbackMethod9? smsFallbackMethod, string? smsFallbackUrl, SmsMethod9? smsMethod, string? smsUrl, string? statusCallback, StatusCallbackMethod10? statusCallbackMethod, string? voiceApplicationSid, bool? voiceCallerIdLookup, VoiceFallbackMethod9? voiceFallbackMethod, string? voiceFallbackUrl, VoiceMethod9? voiceMethod, string? voiceUrl, string? identitySid, string? addressSid, IncomingPhoneNumberMobileEnumEmergencyStatus? emergencyStatus, string? emergencyAddressSid, string? trunkSid, IncomingPhoneNumberMobileEnumVoiceReceiveMode? voiceReceiveMode, string? bundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 22 params (`apiVersion` … `bundleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateIncomingPhoneNumberMobile(CreateIncomingPhoneNumberMobileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `PhoneNumber`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberMobile`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SmsFallbackMethod9` | `Models/Enums/SmsFallbackMethod9.cs` |
-| `SmsMethod9` | `Models/Enums/SmsMethod9.cs` |
-| `StatusCallbackMethod10` | `Models/Enums/StatusCallbackMethod10.cs` |
-| `VoiceFallbackMethod9` | `Models/Enums/VoiceFallbackMethod9.cs` |
-| `VoiceMethod9` | `Models/Enums/VoiceMethod9.cs` |
-| `IncomingPhoneNumberMobileEnumEmergencyStatus` | `Models/Enums/IncomingPhoneNumberMobileEnumEmergencyStatus.cs` |
-| `IncomingPhoneNumberMobileEnumVoiceReceiveMode` | `Models/Enums/IncomingPhoneNumberMobileEnumVoiceReceiveMode.cs` |
-| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberMobile` | `Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberMobile.cs` |
+| `CreateIncomingPhoneNumberMobileRequest` | `src/TwilioSdk/Requests/Api20100401IncomingPhoneNumberMobile/CreateIncomingPhoneNumberMobileRequest.cs` |
+| `SmsFallbackMethod9` | `src/TwilioSdk/Models/Enums/SmsFallbackMethod9.cs` |
+| `SmsMethod9` | `src/TwilioSdk/Models/Enums/SmsMethod9.cs` |
+| `StatusCallbackMethod10` | `src/TwilioSdk/Models/Enums/StatusCallbackMethod10.cs` |
+| `VoiceFallbackMethod9` | `src/TwilioSdk/Models/Enums/VoiceFallbackMethod9.cs` |
+| `VoiceMethod9` | `src/TwilioSdk/Models/Enums/VoiceMethod9.cs` |
+| `IncomingPhoneNumberMobileEnumEmergencyStatus` | `src/TwilioSdk/Models/Enums/IncomingPhoneNumberMobileEnumEmergencyStatus.cs` |
+| `IncomingPhoneNumberMobileEnumVoiceReceiveMode` | `src/TwilioSdk/Models/Enums/IncomingPhoneNumberMobileEnumVoiceReceiveMode.cs` |
+| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberMobile` | `src/TwilioSdk/Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberMobile.cs` |
 
 ### ListIncomingPhoneNumberMobile
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListIncomingPhoneNumberMobile(string accountSid, bool? beta, string? friendlyName, string? phoneNumber, string? origin, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`beta` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Beta` ← `beta`, `FriendlyName` ← `friendlyName`, `PhoneNumber` ← `phoneNumber`, `Origin` ← `origin`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListIncomingPhoneNumberMobile(ListIncomingPhoneNumberMobileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `Beta` ← `Beta`, `FriendlyName` ← `FriendlyName`, `PhoneNumber` ← `PhoneNumber`, `Origin` ← `Origin`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListIncomingPhoneNumberMobileResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListIncomingPhoneNumberMobileResponse` | `Models/ListIncomingPhoneNumberMobileResponse.cs` |
+| `ListIncomingPhoneNumberMobileRequest` | `src/TwilioSdk/Requests/Api20100401IncomingPhoneNumberMobile/ListIncomingPhoneNumberMobileRequest.cs` |
+| `ListIncomingPhoneNumberMobileResponse` | `src/TwilioSdk/Models/ListIncomingPhoneNumberMobileResponse.cs` |
 

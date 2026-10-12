@@ -2,7 +2,7 @@
 
 # StudioV2FlowApi — operations
 
-Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 operations
+Accessor: `client.StudioV2FlowApi` · Source: `src/TwilioSdk/Api/StudioV2FlowApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,64 +10,70 @@ Accessor: `client.StudioV2FlowApi` · Source: `Api/StudioV2FlowApi.cs` · 5 oper
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateFlow(string friendlyName, FlowEnumStatus status, object definition, string? commitMessage, string? authorSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `commitMessage` — nullable, no default → **must pass explicitly**
-  - `authorSid` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateFlow(CreateFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `Status`, `Definition`
 - **Returns**: `StudioV2Flow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlowEnumStatus` | `Models/Enums/FlowEnumStatus.cs` |
-| `StudioV2Flow` | `Models/StudioV2Flow.cs` |
+| `CreateFlowRequest` | `src/TwilioSdk/Requests/StudioV2FlowApi/CreateFlowRequest.cs` |
+| `FlowEnumStatus` | `src/TwilioSdk/Models/Enums/FlowEnumStatus.cs` |
+| `StudioV2Flow` | `src/TwilioSdk/Models/StudioV2Flow.cs` |
 
 ### DeleteFlow2
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteFlow2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteFlow2(DeleteFlow2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteFlow2Request` | `src/TwilioSdk/Requests/StudioV2FlowApi/DeleteFlow2Request.cs` |
 
 ### FetchFlow2
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchFlow2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchFlow2(FetchFlow2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `StudioV2Flow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV2Flow` | `Models/StudioV2Flow.cs` |
+| `FetchFlow2Request` | `src/TwilioSdk/Requests/StudioV2FlowApi/FetchFlow2Request.cs` |
+| `StudioV2Flow` | `src/TwilioSdk/Models/StudioV2Flow.cs` |
 
 ### ListFlow2
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListFlow2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListFlow2(ListFlow2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListFlowResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListFlowResponse1` | `Models/ListFlowResponse1.cs` |
+| `ListFlow2Request` | `src/TwilioSdk/Requests/StudioV2FlowApi/ListFlow2Request.cs` |
+| `ListFlowResponse1` | `src/TwilioSdk/Models/ListFlowResponse1.cs` |
 
 ### UpdateFlow
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateFlow(string sid, FlowEnumStatus status, string? friendlyName, object? definition, string? commitMessage, string? authorSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`friendlyName` … `authorSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateFlow(UpdateFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `Status`
 - **Returns**: `StudioV2Flow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlowEnumStatus` | `Models/Enums/FlowEnumStatus.cs` |
-| `StudioV2Flow` | `Models/StudioV2Flow.cs` |
+| `UpdateFlowRequest` | `src/TwilioSdk/Requests/StudioV2FlowApi/UpdateFlowRequest.cs` |
+| `FlowEnumStatus` | `src/TwilioSdk/Models/Enums/FlowEnumStatus.cs` |
+| `StudioV2Flow` | `src/TwilioSdk/Models/StudioV2Flow.cs` |
 

@@ -2,7 +2,7 @@
 
 # VerifyV2Webhook — operations
 
-Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 operations
+Accessor: `client.VerifyV2Webhook` · Source: `src/TwilioSdk/Api/VerifyV2Webhook.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,66 +10,73 @@ Accessor: `client.VerifyV2Webhook` · Source: `Api/VerifyV2Webhook.cs` · 5 oper
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateWebhook(string serviceSid, string friendlyName, IReadOnlyList<string> eventTypes, string webhookUrl, WebhookEnumStatus? status, WebhookEnumVersion? version, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `status` — nullable, no default → **must pass explicitly**
-  - `version` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateWebhook(CreateWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `FriendlyName`, `EventTypes`, `WebhookUrl`
 - **Returns**: `VerifyV2ServiceWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `WebhookEnumStatus` | `Models/Enums/WebhookEnumStatus.cs` |
-| `WebhookEnumVersion` | `Models/Enums/WebhookEnumVersion.cs` |
-| `VerifyV2ServiceWebhook` | `Models/VerifyV2ServiceWebhook.cs` |
+| `CreateWebhookRequest` | `src/TwilioSdk/Requests/VerifyV2Webhook/CreateWebhookRequest.cs` |
+| `WebhookEnumStatus` | `src/TwilioSdk/Models/Enums/WebhookEnumStatus.cs` |
+| `WebhookEnumVersion` | `src/TwilioSdk/Models/Enums/WebhookEnumVersion.cs` |
+| `VerifyV2ServiceWebhook` | `src/TwilioSdk/Models/VerifyV2ServiceWebhook.cs` |
 
 ### DeleteWebhook
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteWebhook(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteWebhook(DeleteWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteWebhookRequest` | `src/TwilioSdk/Requests/VerifyV2Webhook/DeleteWebhookRequest.cs` |
 
 ### FetchWebhook
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWebhook(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchWebhook(FetchWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `VerifyV2ServiceWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceWebhook` | `Models/VerifyV2ServiceWebhook.cs` |
+| `FetchWebhookRequest` | `src/TwilioSdk/Requests/VerifyV2Webhook/FetchWebhookRequest.cs` |
+| `VerifyV2ServiceWebhook` | `src/TwilioSdk/Models/VerifyV2ServiceWebhook.cs` |
 
 ### ListWebhook
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListWebhook(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListWebhook(ListWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListWebhookResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListWebhookResponse` | `Models/ListWebhookResponse.cs` |
+| `ListWebhookRequest` | `src/TwilioSdk/Requests/VerifyV2Webhook/ListWebhookRequest.cs` |
+| `ListWebhookResponse` | `src/TwilioSdk/Models/ListWebhookResponse.cs` |
 
 ### UpdateWebhook
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateWebhook(string serviceSid, string sid, string? friendlyName, IReadOnlyList<string>? eventTypes, string? webhookUrl, WebhookEnumStatus? status, WebhookEnumVersion? version, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`friendlyName` … `version`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateWebhook(UpdateWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `VerifyV2ServiceWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `WebhookEnumStatus` | `Models/Enums/WebhookEnumStatus.cs` |
-| `WebhookEnumVersion` | `Models/Enums/WebhookEnumVersion.cs` |
-| `VerifyV2ServiceWebhook` | `Models/VerifyV2ServiceWebhook.cs` |
+| `UpdateWebhookRequest` | `src/TwilioSdk/Requests/VerifyV2Webhook/UpdateWebhookRequest.cs` |
+| `WebhookEnumStatus` | `src/TwilioSdk/Models/Enums/WebhookEnumStatus.cs` |
+| `WebhookEnumVersion` | `src/TwilioSdk/Models/Enums/WebhookEnumVersion.cs` |
+| `VerifyV2ServiceWebhook` | `src/TwilioSdk/Models/VerifyV2ServiceWebhook.cs` |
 

@@ -2,7 +2,7 @@
 
 # VerifyV2NewFactor — operations
 
-Accessor: `client.VerifyV2NewFactor` · Source: `Api/VerifyV2NewFactor.cs` · 2 operations
+Accessor: `client.VerifyV2NewFactor` · Source: `src/TwilioSdk/Api/VerifyV2NewFactor.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,28 +10,31 @@ Accessor: `client.VerifyV2NewFactor` · Source: `Api/VerifyV2NewFactor.cs` · 2 
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateNewFactor(string serviceSid, string identity, string friendlyName, NewFactorEnumFactorTypes factorType, string? bindingAlg, string? bindingPublicKey, string? configAppId, NewFactorEnumNotificationPlatforms? configNotificationPlatform, string? configNotificationToken, string? configSdkVersion, string? bindingSecret, int? configTimeStep, int? configSkew, int? configCodeLength, NewFactorEnumTotpAlgorithms? configAlg, object? metadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`bindingAlg` … `metadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateNewFactor(CreateNewFactorRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `FriendlyName`, `FactorType`
 - **Returns**: `VerifyV2ServiceEntityNewFactor`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NewFactorEnumFactorTypes` | `Models/Enums/NewFactorEnumFactorTypes.cs` |
-| `NewFactorEnumNotificationPlatforms` | `Models/Enums/NewFactorEnumNotificationPlatforms.cs` |
-| `NewFactorEnumTotpAlgorithms` | `Models/Enums/NewFactorEnumTotpAlgorithms.cs` |
-| `VerifyV2ServiceEntityNewFactor` | `Models/VerifyV2ServiceEntityNewFactor.cs` |
+| `CreateNewFactorRequest` | `src/TwilioSdk/Requests/VerifyV2NewFactor/CreateNewFactorRequest.cs` |
+| `NewFactorEnumFactorTypes` | `src/TwilioSdk/Models/Enums/NewFactorEnumFactorTypes.cs` |
+| `NewFactorEnumNotificationPlatforms` | `src/TwilioSdk/Models/Enums/NewFactorEnumNotificationPlatforms.cs` |
+| `NewFactorEnumTotpAlgorithms` | `src/TwilioSdk/Models/Enums/NewFactorEnumTotpAlgorithms.cs` |
+| `VerifyV2ServiceEntityNewFactor` | `src/TwilioSdk/Models/VerifyV2ServiceEntityNewFactor.cs` |
 
 ### CreateNewFactorPasskey
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateNewFactorPasskey(string serviceSid, CreateNewPasskeysFactorRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateNewFactorPasskey(CreateNewFactorPasskeyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Body`
 - **Returns**: `V2ServicesPasskeysFactorsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CreateNewPasskeysFactorRequest` | `Models/CreateNewPasskeysFactorRequest.cs` |
-| `V2ServicesPasskeysFactorsResponse` | `Models/V2ServicesPasskeysFactorsResponse.cs` |
+| `CreateNewFactorPasskeyRequest` | `src/TwilioSdk/Requests/VerifyV2NewFactor/CreateNewFactorPasskeyRequest.cs` |
+| `CreateNewPasskeysFactorRequest` | `src/TwilioSdk/Models/CreateNewPasskeysFactorRequest.cs` |
+| `V2ServicesPasskeysFactorsResponse` | `src/TwilioSdk/Models/V2ServicesPasskeysFactorsResponse.cs` |
 

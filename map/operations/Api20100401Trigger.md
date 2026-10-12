@@ -2,70 +2,78 @@
 
 # Api20100401Trigger — operations
 
-Accessor: `client.Api20100401Trigger` · Source: `Api/Api20100401Trigger.cs` · 5 operations
+Accessor: `client.Api20100401Trigger` · Source: `src/TwilioSdk/Api/Api20100401Trigger.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateUsageTrigger
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateUsageTrigger(string accountSid, string callbackUrl, string triggerValue, string usageCategory, CallbackMethod1? callbackMethod, string? friendlyName, UsageTriggerEnumRecurring? recurring, UsageTriggerEnumTriggerField? triggerBy, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`callbackMethod` … `triggerBy`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateUsageTrigger(CreateUsageTriggerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallbackUrl`, `TriggerValue`, `UsageCategory`
 - **Returns**: `ApiV2010AccountUsageUsageTrigger`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CallbackMethod1` | `Models/Enums/CallbackMethod1.cs` |
-| `UsageTriggerEnumRecurring` | `Models/Enums/UsageTriggerEnumRecurring.cs` |
-| `UsageTriggerEnumTriggerField` | `Models/Enums/UsageTriggerEnumTriggerField.cs` |
-| `ApiV2010AccountUsageUsageTrigger` | `Models/ApiV2010AccountUsageUsageTrigger.cs` |
+| `CreateUsageTriggerRequest` | `src/TwilioSdk/Requests/Api20100401Trigger/CreateUsageTriggerRequest.cs` |
+| `CallbackMethod1` | `src/TwilioSdk/Models/Enums/CallbackMethod1.cs` |
+| `UsageTriggerEnumRecurring` | `src/TwilioSdk/Models/Enums/UsageTriggerEnumRecurring.cs` |
+| `UsageTriggerEnumTriggerField` | `src/TwilioSdk/Models/Enums/UsageTriggerEnumTriggerField.cs` |
+| `ApiV2010AccountUsageUsageTrigger` | `src/TwilioSdk/Models/ApiV2010AccountUsageUsageTrigger.cs` |
 
 ### DeleteUsageTrigger
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteUsageTrigger(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteUsageTrigger(DeleteUsageTriggerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteUsageTriggerRequest` | `src/TwilioSdk/Requests/Api20100401Trigger/DeleteUsageTriggerRequest.cs` |
 
 ### FetchUsageTrigger
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchUsageTrigger(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchUsageTrigger(FetchUsageTriggerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountUsageUsageTrigger`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountUsageUsageTrigger` | `Models/ApiV2010AccountUsageUsageTrigger.cs` |
+| `FetchUsageTriggerRequest` | `src/TwilioSdk/Requests/Api20100401Trigger/FetchUsageTriggerRequest.cs` |
+| `ApiV2010AccountUsageUsageTrigger` | `src/TwilioSdk/Models/ApiV2010AccountUsageUsageTrigger.cs` |
 
 ### ListUsageTrigger
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListUsageTrigger(string accountSid, UsageTriggerEnumRecurring? recurring, UsageTriggerEnumTriggerField? triggerBy, string? usageCategory, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`recurring` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Recurring` ← `recurring`, `TriggerBy` ← `triggerBy`, `UsageCategory` ← `usageCategory`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListUsageTrigger(ListUsageTriggerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `Recurring` ← `Recurring`, `TriggerBy` ← `TriggerBy`, `UsageCategory` ← `UsageCategory`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListUsageTriggerResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `UsageTriggerEnumRecurring` | `Models/Enums/UsageTriggerEnumRecurring.cs` |
-| `UsageTriggerEnumTriggerField` | `Models/Enums/UsageTriggerEnumTriggerField.cs` |
-| `ListUsageTriggerResponse` | `Models/ListUsageTriggerResponse.cs` |
+| `ListUsageTriggerRequest` | `src/TwilioSdk/Requests/Api20100401Trigger/ListUsageTriggerRequest.cs` |
+| `UsageTriggerEnumRecurring` | `src/TwilioSdk/Models/Enums/UsageTriggerEnumRecurring.cs` |
+| `UsageTriggerEnumTriggerField` | `src/TwilioSdk/Models/Enums/UsageTriggerEnumTriggerField.cs` |
+| `ListUsageTriggerResponse` | `src/TwilioSdk/Models/ListUsageTriggerResponse.cs` |
 
 ### UpdateUsageTrigger
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateUsageTrigger(string accountSid, string sid, CallbackMethod1? callbackMethod, string? callbackUrl, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `callbackMethod` — nullable, no default → **must pass explicitly**
-  - `callbackUrl` — nullable, no default → **must pass explicitly**
-  - `friendlyName` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateUsageTrigger(UpdateUsageTriggerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountUsageUsageTrigger`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CallbackMethod1` | `Models/Enums/CallbackMethod1.cs` |
-| `ApiV2010AccountUsageUsageTrigger` | `Models/ApiV2010AccountUsageUsageTrigger.cs` |
+| `UpdateUsageTriggerRequest` | `src/TwilioSdk/Requests/Api20100401Trigger/UpdateUsageTriggerRequest.cs` |
+| `CallbackMethod1` | `src/TwilioSdk/Models/Enums/CallbackMethod1.cs` |
+| `ApiV2010AccountUsageUsageTrigger` | `src/TwilioSdk/Models/ApiV2010AccountUsageUsageTrigger.cs` |
 

@@ -2,20 +2,21 @@
 
 # Api20100401Feedback — operations
 
-Accessor: `client.Api20100401Feedback` · Source: `Api/Api20100401Feedback.cs` · 1 operation
+Accessor: `client.Api20100401Feedback` · Source: `src/TwilioSdk/Api/Api20100401Feedback.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateMessageFeedback
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateMessageFeedback(string accountSid, string messageSid, MessageFeedbackEnumOutcome? outcome, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `outcome` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateMessageFeedback(CreateMessageFeedbackRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `MessageSid`
 - **Returns**: `ApiV2010AccountMessageMessageFeedback`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessageFeedbackEnumOutcome` | `Models/Enums/MessageFeedbackEnumOutcome.cs` |
-| `ApiV2010AccountMessageMessageFeedback` | `Models/ApiV2010AccountMessageMessageFeedback.cs` |
+| `CreateMessageFeedbackRequest` | `src/TwilioSdk/Requests/Api20100401Feedback/CreateMessageFeedbackRequest.cs` |
+| `MessageFeedbackEnumOutcome` | `src/TwilioSdk/Models/Enums/MessageFeedbackEnumOutcome.cs` |
+| `ApiV2010AccountMessageMessageFeedback` | `src/TwilioSdk/Models/ApiV2010AccountMessageMessageFeedback.cs` |
 

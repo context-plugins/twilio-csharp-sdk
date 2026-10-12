@@ -2,7 +2,7 @@
 
 # ConversationsV1ConversationWithParticipantsApi — operations
 
-Accessor: `client.ConversationsV1ConversationWithParticipantsApi` · Source: `Api/ConversationsV1ConversationWithParticipantsApi.cs` · 2 operations
+Accessor: `client.ConversationsV1ConversationWithParticipantsApi` · Source: `src/TwilioSdk/Api/ConversationsV1ConversationWithParticipantsApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,29 +10,30 @@ Accessor: `client.ConversationsV1ConversationWithParticipantsApi` · Source: `Ap
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateConversationWithParticipants(Confirmation? xTwilioWebhookEnabled, string? friendlyName, string? uniqueName, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? messagingServiceSid, string? attributes, ConversationWithParticipantsEnumState? state, string? timersInactive, string? timersClosed, string? bindingsEmailAddress, string? bindingsEmailName, IReadOnlyList<string>? participant, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 13 params (`xTwilioWebhookEnabled` … `participant`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateConversationWithParticipants(CreateConversationWithParticipantsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV1ConversationWithParticipants`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ConversationWithParticipantsEnumState` | `Models/Enums/ConversationWithParticipantsEnumState.cs` |
-| `ConversationsV1ConversationWithParticipants` | `Models/ConversationsV1ConversationWithParticipants.cs` |
+| `CreateConversationWithParticipantsRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationWithParticipantsApi/CreateConversationWithParticipantsRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ConversationWithParticipantsEnumState` | `src/TwilioSdk/Models/Enums/ConversationWithParticipantsEnumState.cs` |
+| `ConversationsV1ConversationWithParticipants` | `src/TwilioSdk/Models/ConversationsV1ConversationWithParticipants.cs` |
 
 ### CreateServiceConversationWithParticipants
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateServiceConversationWithParticipants(string chatServiceSid, Confirmation? xTwilioWebhookEnabled, string? friendlyName, string? uniqueName, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? messagingServiceSid, string? attributes, ServiceConversationWithParticipantsEnumState? state, string? timersInactive, string? timersClosed, string? bindingsEmailAddress, string? bindingsEmailName, IReadOnlyList<string>? participant, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 13 params (`xTwilioWebhookEnabled` … `participant`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateServiceConversationWithParticipants(CreateServiceConversationWithParticipantsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConversationWithParticipants`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ServiceConversationWithParticipantsEnumState` | `Models/Enums/ServiceConversationWithParticipantsEnumState.cs` |
-| `ConversationsV1ServiceServiceConversationWithParticipants` | `Models/ConversationsV1ServiceServiceConversationWithParticipants.cs` |
+| `CreateServiceConversationWithParticipantsRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationWithParticipantsApi/CreateServiceConversationWithParticipantsRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ServiceConversationWithParticipantsEnumState` | `src/TwilioSdk/Models/Enums/ServiceConversationWithParticipantsEnumState.cs` |
+| `ConversationsV1ServiceServiceConversationWithParticipants` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversationWithParticipants.cs` |
 

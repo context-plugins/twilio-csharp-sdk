@@ -2,7 +2,7 @@
 
 # ConversationsV2CommunicationApi — operations
 
-Accessor: `client.ConversationsV2CommunicationApi` · Source: `Api/ConversationsV2CommunicationApi.cs` · 3 operations
+Accessor: `client.ConversationsV2CommunicationApi` · Source: `src/TwilioSdk/Api/ConversationsV2CommunicationApi.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,50 +10,52 @@ Accessor: `client.ConversationsV2CommunicationApi` · Source: `Api/Conversations
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCommunicationInConversation(string conversationSid, V2ConversationsCommunicationsRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateCommunicationInConversation(CreateCommunicationInConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`
 - **Returns**: `ConversationsV2Communication`
-- **Error**: `SdkException<CreateCommunicationInConversationError>` — **Case A (typed)**
+- **Error**: `ApiException<CreateCommunicationInConversationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `V2ConversationsCommunicationsRequest` | `Models/V2ConversationsCommunicationsRequest.cs` |
-| `ConversationsV2Communication` | `Models/ConversationsV2Communication.cs` |
-| `CreateCommunicationInConversationError` | `Errors/CreateCommunicationInConversationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `CreateCommunicationInConversationRequest` | `src/TwilioSdk/Requests/ConversationsV2CommunicationApi/CreateCommunicationInConversationRequest.cs` |
+| `V2ConversationsCommunicationsRequest` | `src/TwilioSdk/Models/V2ConversationsCommunicationsRequest.cs` |
+| `ConversationsV2Communication` | `src/TwilioSdk/Models/ConversationsV2Communication.cs` |
+| `CreateCommunicationInConversationError` | `src/TwilioSdk/Errors/CreateCommunicationInConversationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### FetchCommunication
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCommunication(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCommunication(FetchCommunicationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `Sid`
 - **Returns**: `ConversationsV2Communication`
-- **Error**: `SdkException<FetchCommunicationError>` — **Case A (typed)**
+- **Error**: `ApiException<FetchCommunicationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV2Communication` | `Models/ConversationsV2Communication.cs` |
-| `FetchCommunicationError` | `Errors/FetchCommunicationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `FetchCommunicationRequest` | `src/TwilioSdk/Requests/ConversationsV2CommunicationApi/FetchCommunicationRequest.cs` |
+| `ConversationsV2Communication` | `src/TwilioSdk/Models/ConversationsV2Communication.cs` |
+| `FetchCommunicationError` | `src/TwilioSdk/Errors/FetchCommunicationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### ListCommunicationByConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCommunicationByConversation(string conversationSid, string? channelId, string? pageToken, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `channelId` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-  - defaults: `pageSize` = `50`
-- **Query params (wire ← C#)**: `channelId` ← `channelId`, `pageSize` ← `pageSize`, `pageToken` ← `pageToken`
+- **Signature**: `ListCommunicationByConversation(ListCommunicationByConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`
+- **Query params (wire ← C#)**: `channelId` ← `ChannelId`, `pageSize` ← `PageSize`, `pageToken` ← `PageToken`
 - **Returns**: `V2ConversationsCommunicationsResponse`
-- **Error**: `SdkException<ListCommunicationByConversationError>` — **Case A (typed)**
+- **Error**: `ApiException<ListCommunicationByConversationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `V2ConversationsCommunicationsResponse` | `Models/V2ConversationsCommunicationsResponse.cs` |
-| `ListCommunicationByConversationError` | `Errors/ListCommunicationByConversationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `ListCommunicationByConversationRequest` | `src/TwilioSdk/Requests/ConversationsV2CommunicationApi/ListCommunicationByConversationRequest.cs` |
+| `V2ConversationsCommunicationsResponse` | `src/TwilioSdk/Models/V2ConversationsCommunicationsResponse.cs` |
+| `ListCommunicationByConversationError` | `src/TwilioSdk/Errors/ListCommunicationByConversationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 

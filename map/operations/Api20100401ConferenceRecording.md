@@ -2,51 +2,60 @@
 
 # Api20100401ConferenceRecording — operations
 
-Accessor: `client.Api20100401ConferenceRecording` · Source: `Api/Api20100401ConferenceRecording.cs` · 4 operations
+Accessor: `client.Api20100401ConferenceRecording` · Source: `src/TwilioSdk/Api/Api20100401ConferenceRecording.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteConferenceRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteConferenceRecording(string accountSid, string conferenceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteConferenceRecording(DeleteConferenceRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteConferenceRecordingRequest` | `src/TwilioSdk/Requests/Api20100401ConferenceRecording/DeleteConferenceRecordingRequest.cs` |
 
 ### FetchConferenceRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConferenceRecording(string accountSid, string conferenceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConferenceRecording(FetchConferenceRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `Sid`
 - **Returns**: `ApiV2010AccountConferenceConferenceRecording`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountConferenceConferenceRecording` | `Models/ApiV2010AccountConferenceConferenceRecording.cs` |
+| `FetchConferenceRecordingRequest` | `src/TwilioSdk/Requests/Api20100401ConferenceRecording/FetchConferenceRecordingRequest.cs` |
+| `ApiV2010AccountConferenceConferenceRecording` | `src/TwilioSdk/Models/ApiV2010AccountConferenceConferenceRecording.cs` |
 
 ### ListConferenceRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConferenceRecording(string accountSid, string conferenceSid, DateTimeOffset? dateCreated, DateTimeOffset? dateCreatedQuery, DateTimeOffset? dateCreatedQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`dateCreated` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `DateCreated` ← `dateCreated`, `DateCreated<` ← `dateCreatedQuery`, `DateCreated>` ← `dateCreatedQueryQuery`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConferenceRecording(ListConferenceRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`
+- **Query params (wire ← C#)**: `DateCreated` ← `DateCreated`, `DateCreated<` ← `DateCreatedQuery`, `DateCreated>` ← `DateCreatedQueryQuery`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConferenceRecordingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConferenceRecordingResponse` | `Models/ListConferenceRecordingResponse.cs` |
+| `ListConferenceRecordingRequest` | `src/TwilioSdk/Requests/Api20100401ConferenceRecording/ListConferenceRecordingRequest.cs` |
+| `ListConferenceRecordingResponse` | `src/TwilioSdk/Models/ListConferenceRecordingResponse.cs` |
 
 ### UpdateConferenceRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConferenceRecording(string accountSid, string conferenceSid, string sid, ConferenceRecordingEnumStatus status, string? pauseBehavior, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pauseBehavior` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateConferenceRecording(UpdateConferenceRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `Sid`, `Status`
 - **Returns**: `ApiV2010AccountConferenceConferenceRecording`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConferenceRecordingEnumStatus` | `Models/Enums/ConferenceRecordingEnumStatus.cs` |
-| `ApiV2010AccountConferenceConferenceRecording` | `Models/ApiV2010AccountConferenceConferenceRecording.cs` |
+| `UpdateConferenceRecordingRequest` | `src/TwilioSdk/Requests/Api20100401ConferenceRecording/UpdateConferenceRecordingRequest.cs` |
+| `ConferenceRecordingEnumStatus` | `src/TwilioSdk/Models/Enums/ConferenceRecordingEnumStatus.cs` |
+| `ApiV2010AccountConferenceConferenceRecording` | `src/TwilioSdk/Models/ApiV2010AccountConferenceConferenceRecording.cs` |
 

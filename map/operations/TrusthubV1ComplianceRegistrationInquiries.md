@@ -2,7 +2,7 @@
 
 # TrusthubV1ComplianceRegistrationInquiries — operations
 
-Accessor: `client.TrusthubV1ComplianceRegistrationInquiries` · Source: `Api/TrusthubV1ComplianceRegistrationInquiries.cs` · 2 operations
+Accessor: `client.TrusthubV1ComplianceRegistrationInquiries` · Source: `src/TwilioSdk/Api/TrusthubV1ComplianceRegistrationInquiries.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,30 +10,31 @@ Accessor: `client.TrusthubV1ComplianceRegistrationInquiries` · Source: `Api/Tru
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateComplianceRegistration(CustomerType endUserType, ComplianceRegistrationEnumPhoneNumberType phoneNumberType, ComplianceRegistrationEnumBusinessIdentityType? businessIdentityType, ComplianceRegistrationEnumBusinessRegistrationAuthority? businessRegistrationAuthority, string? businessLegalName, string? notificationEmail, bool? acceptedNotificationReceipt, string? businessRegistrationNumber, string? businessWebsiteUrl, string? friendlyName, string? authorizedRepresentative1FirstName, string? authorizedRepresentative1LastName, string? authorizedRepresentative1Phone, string? authorizedRepresentative1Email, string? authorizedRepresentative1DateOfBirth, string? addressStreet, string? addressStreetSecondary, string? addressCity, string? addressSubdivision, string? addressPostalCode, string? addressCountryCode, string? emergencyAddressStreet, string? emergencyAddressStreetSecondary, string? emergencyAddressCity, string? emergencyAddressSubdivision, string? emergencyAddressPostalCode, string? emergencyAddressCountryCode, bool? useAddressAsEmergencyAddress, string? fileName, string? file, string? firstName, string? lastName, string? dateOfBirth, string? individualEmail, string? individualPhone, bool? isIsvEmbed, string? isvRegisteringForSelfOrTenant, string? statusCallbackUrl, string? themeSetId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 37 params (`businessIdentityType` … `themeSetId`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateComplianceRegistration(CreateComplianceRegistrationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `EndUserType`, `PhoneNumberType`
 - **Returns**: `TrusthubV1ComplianceRegistration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CustomerType` | `Models/Enums/CustomerType.cs` |
-| `ComplianceRegistrationEnumPhoneNumberType` | `Models/Enums/ComplianceRegistrationEnumPhoneNumberType.cs` |
-| `ComplianceRegistrationEnumBusinessIdentityType` | `Models/Enums/ComplianceRegistrationEnumBusinessIdentityType.cs` |
-| `ComplianceRegistrationEnumBusinessRegistrationAuthority` | `Models/Enums/ComplianceRegistrationEnumBusinessRegistrationAuthority.cs` |
-| `TrusthubV1ComplianceRegistration` | `Models/TrusthubV1ComplianceRegistration.cs` |
+| `CreateComplianceRegistrationRequest` | `src/TwilioSdk/Requests/TrusthubV1ComplianceRegistrationInquiries/CreateComplianceRegistrationRequest.cs` |
+| `CustomerType` | `src/TwilioSdk/Models/Enums/CustomerType.cs` |
+| `ComplianceRegistrationEnumPhoneNumberType` | `src/TwilioSdk/Models/Enums/ComplianceRegistrationEnumPhoneNumberType.cs` |
+| `ComplianceRegistrationEnumBusinessIdentityType` | `src/TwilioSdk/Models/Enums/ComplianceRegistrationEnumBusinessIdentityType.cs` |
+| `ComplianceRegistrationEnumBusinessRegistrationAuthority` | `src/TwilioSdk/Models/Enums/ComplianceRegistrationEnumBusinessRegistrationAuthority.cs` |
+| `TrusthubV1ComplianceRegistration` | `src/TwilioSdk/Models/TrusthubV1ComplianceRegistration.cs` |
 
 ### UpdateComplianceRegistration
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateComplianceRegistration(string registrationId, bool? isIsvEmbed, string? themeSetId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `isIsvEmbed` — nullable, no default → **must pass explicitly**
-  - `themeSetId` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateComplianceRegistration(UpdateComplianceRegistrationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RegistrationId`
 - **Returns**: `TrusthubV1ComplianceRegistration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1ComplianceRegistration` | `Models/TrusthubV1ComplianceRegistration.cs` |
+| `UpdateComplianceRegistrationRequest` | `src/TwilioSdk/Requests/TrusthubV1ComplianceRegistrationInquiries/UpdateComplianceRegistrationRequest.cs` |
+| `TrusthubV1ComplianceRegistration` | `src/TwilioSdk/Models/TrusthubV1ComplianceRegistration.cs` |
 

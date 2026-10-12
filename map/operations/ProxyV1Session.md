@@ -2,7 +2,7 @@
 
 # ProxyV1Session — operations
 
-Accessor: `client.ProxyV1Session` · Source: `Api/ProxyV1Session.cs` · 5 operations
+Accessor: `client.ProxyV1Session` · Source: `src/TwilioSdk/Api/ProxyV1Session.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,66 +10,72 @@ Accessor: `client.ProxyV1Session` · Source: `Api/ProxyV1Session.cs` · 5 operat
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSession(string serviceSid, string? uniqueName, DateTimeOffset? dateExpiry, int? ttl, SessionEnumMode? mode, SessionEnumStatus? status, IReadOnlyList<object>? participants, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`uniqueName` … `participants`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateSession(CreateSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
 - **Returns**: `ProxyV1ServiceSession`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SessionEnumMode` | `Models/Enums/SessionEnumMode.cs` |
-| `SessionEnumStatus` | `Models/Enums/SessionEnumStatus.cs` |
-| `ProxyV1ServiceSession` | `Models/ProxyV1ServiceSession.cs` |
+| `CreateSessionRequest` | `src/TwilioSdk/Requests/ProxyV1Session/CreateSessionRequest.cs` |
+| `SessionEnumMode` | `src/TwilioSdk/Models/Enums/SessionEnumMode.cs` |
+| `SessionEnumStatus` | `src/TwilioSdk/Models/Enums/SessionEnumStatus.cs` |
+| `ProxyV1ServiceSession` | `src/TwilioSdk/Models/ProxyV1ServiceSession.cs` |
 
 ### DeleteSession
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSession(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSession(DeleteSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSessionRequest` | `src/TwilioSdk/Requests/ProxyV1Session/DeleteSessionRequest.cs` |
 
 ### FetchSession
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSession(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSession(FetchSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `ProxyV1ServiceSession`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ProxyV1ServiceSession` | `Models/ProxyV1ServiceSession.cs` |
+| `FetchSessionRequest` | `src/TwilioSdk/Requests/ProxyV1Session/FetchSessionRequest.cs` |
+| `ProxyV1ServiceSession` | `src/TwilioSdk/Models/ProxyV1ServiceSession.cs` |
 
 ### ListSession
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSession(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSession(ListSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSessionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSessionResponse` | `Models/ListSessionResponse.cs` |
+| `ListSessionRequest` | `src/TwilioSdk/Requests/ProxyV1Session/ListSessionRequest.cs` |
+| `ListSessionResponse` | `src/TwilioSdk/Models/ListSessionResponse.cs` |
 
 ### UpdateSession
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSession(string serviceSid, string sid, DateTimeOffset? dateExpiry, int? ttl, SessionEnumStatus? status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `dateExpiry` — nullable, no default → **must pass explicitly**
-  - `ttl` — nullable, no default → **must pass explicitly**
-  - `status` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateSession(UpdateSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `ProxyV1ServiceSession`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SessionEnumStatus` | `Models/Enums/SessionEnumStatus.cs` |
-| `ProxyV1ServiceSession` | `Models/ProxyV1ServiceSession.cs` |
+| `UpdateSessionRequest` | `src/TwilioSdk/Requests/ProxyV1Session/UpdateSessionRequest.cs` |
+| `SessionEnumStatus` | `src/TwilioSdk/Models/Enums/SessionEnumStatus.cs` |
+| `ProxyV1ServiceSession` | `src/TwilioSdk/Models/ProxyV1ServiceSession.cs` |
 

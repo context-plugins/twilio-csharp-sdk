@@ -2,7 +2,7 @@
 
 # NumbersV1BulkEligibilityApi — operations
 
-Accessor: `client.NumbersV1BulkEligibilityApi` · Source: `Api/NumbersV1BulkEligibilityApi.cs` · 2 operations
+Accessor: `client.NumbersV1BulkEligibilityApi` · Source: `src/TwilioSdk/Api/NumbersV1BulkEligibilityApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,26 @@ Accessor: `client.NumbersV1BulkEligibilityApi` · Source: `Api/NumbersV1BulkElig
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBulkEligibility(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateBulkEligibility(CreateBulkEligibilityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `NumbersV1BulkEligibility`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1BulkEligibility` | `Models/NumbersV1BulkEligibility.cs` |
+| `CreateBulkEligibilityRequest` | `src/TwilioSdk/Requests/NumbersV1BulkEligibilityApi/CreateBulkEligibilityRequest.cs` |
+| `NumbersV1BulkEligibility` | `src/TwilioSdk/Models/NumbersV1BulkEligibility.cs` |
 
 ### FetchBulkEligibility
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchBulkEligibility(string requestId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchBulkEligibility(FetchBulkEligibilityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RequestId`
 - **Returns**: `NumbersV1BulkEligibility`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1BulkEligibility` | `Models/NumbersV1BulkEligibility.cs` |
+| `FetchBulkEligibilityRequest` | `src/TwilioSdk/Requests/NumbersV1BulkEligibilityApi/FetchBulkEligibilityRequest.cs` |
+| `NumbersV1BulkEligibility` | `src/TwilioSdk/Models/NumbersV1BulkEligibility.cs` |
 

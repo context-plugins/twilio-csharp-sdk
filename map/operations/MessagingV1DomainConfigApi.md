@@ -2,7 +2,7 @@
 
 # MessagingV1DomainConfigApi — operations
 
-Accessor: `client.MessagingV1DomainConfigApi` · Source: `Api/MessagingV1DomainConfigApi.cs` · 2 operations
+Accessor: `client.MessagingV1DomainConfigApi` · Source: `src/TwilioSdk/Api/MessagingV1DomainConfigApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,27 @@ Accessor: `client.MessagingV1DomainConfigApi` · Source: `Api/MessagingV1DomainC
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDomainConfig(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDomainConfig(FetchDomainConfigRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`
 - **Returns**: `MessagingV1DomainConfig`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1DomainConfig` | `Models/MessagingV1DomainConfig.cs` |
+| `FetchDomainConfigRequest` | `src/TwilioSdk/Requests/MessagingV1DomainConfigApi/FetchDomainConfigRequest.cs` |
+| `MessagingV1DomainConfig` | `src/TwilioSdk/Models/MessagingV1DomainConfig.cs` |
 
 ### UpdateDomainConfig
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateDomainConfig(string domainSid, string? fallbackUrl, string? callbackUrl, bool? continueOnFailure, bool? disableHttps, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`fallbackUrl` … `disableHttps`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateDomainConfig(UpdateDomainConfigRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`
 - **Returns**: `MessagingV1DomainConfig`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1DomainConfig` | `Models/MessagingV1DomainConfig.cs` |
+| `UpdateDomainConfigRequest` | `src/TwilioSdk/Requests/MessagingV1DomainConfigApi/UpdateDomainConfigRequest.cs` |
+| `MessagingV1DomainConfig` | `src/TwilioSdk/Models/MessagingV1DomainConfig.cs` |
 

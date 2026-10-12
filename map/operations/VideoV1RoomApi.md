@@ -2,7 +2,7 @@
 
 # VideoV1RoomApi — operations
 
-Accessor: `client.VideoV1RoomApi` · Source: `Api/VideoV1RoomApi.cs` · 4 operations
+Accessor: `client.VideoV1RoomApi` · Source: `src/TwilioSdk/Api/VideoV1RoomApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,55 +10,59 @@ Accessor: `client.VideoV1RoomApi` · Source: `Api/VideoV1RoomApi.cs` · 4 operat
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateRoom(bool? enableTurn, RoomEnumRoomType? type, string? uniqueName, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, int? maxParticipants, bool? recordParticipantsOnConnect, bool? transcribeParticipantsOnConnect, IReadOnlyList<RoomEnumVideoCodec>? videoCodecs, string? mediaRegion, object? recordingRules, object? transcriptionsConfiguration, bool? audioOnly, int? maxParticipantDuration, int? emptyRoomTimeout, int? unusedRoomTimeout, bool? largeRoom, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 17 params (`enableTurn` … `largeRoom`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateRoom(CreateRoomRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `VideoV1Room`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `RoomEnumRoomType` | `Models/Enums/RoomEnumRoomType.cs` |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `RoomEnumVideoCodec` | `Models/Enums/RoomEnumVideoCodec.cs` |
-| `VideoV1Room` | `Models/VideoV1Room.cs` |
+| `CreateRoomRequest` | `src/TwilioSdk/Requests/VideoV1RoomApi/CreateRoomRequest.cs` |
+| `RoomEnumRoomType` | `src/TwilioSdk/Models/Enums/RoomEnumRoomType.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `RoomEnumVideoCodec` | `src/TwilioSdk/Models/Enums/RoomEnumVideoCodec.cs` |
+| `VideoV1Room` | `src/TwilioSdk/Models/VideoV1Room.cs` |
 
 ### FetchRoom
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRoom(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRoom(FetchRoomRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `VideoV1Room`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1Room` | `Models/VideoV1Room.cs` |
+| `FetchRoomRequest` | `src/TwilioSdk/Requests/VideoV1RoomApi/FetchRoomRequest.cs` |
+| `VideoV1Room` | `src/TwilioSdk/Models/VideoV1Room.cs` |
 
 ### ListRoom
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRoom(RecordingTranscriptionEnumStatus? status, string? uniqueName, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Status` ← `status`, `UniqueName` ← `uniqueName`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRoom(ListRoomRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Status` ← `Status`, `UniqueName` ← `UniqueName`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRoomResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `RecordingTranscriptionEnumStatus` | `Models/Enums/RecordingTranscriptionEnumStatus.cs` |
-| `ListRoomResponse` | `Models/ListRoomResponse.cs` |
+| `ListRoomRequest` | `src/TwilioSdk/Requests/VideoV1RoomApi/ListRoomRequest.cs` |
+| `RecordingTranscriptionEnumStatus` | `src/TwilioSdk/Models/Enums/RecordingTranscriptionEnumStatus.cs` |
+| `ListRoomResponse` | `src/TwilioSdk/Models/ListRoomResponse.cs` |
 
 ### UpdateRoom
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateRoom(string sid, RecordingTranscriptionEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateRoom(UpdateRoomRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `Status`
 - **Returns**: `VideoV1Room`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `RecordingTranscriptionEnumStatus` | `Models/Enums/RecordingTranscriptionEnumStatus.cs` |
-| `VideoV1Room` | `Models/VideoV1Room.cs` |
+| `UpdateRoomRequest` | `src/TwilioSdk/Requests/VideoV1RoomApi/UpdateRoomRequest.cs` |
+| `RecordingTranscriptionEnumStatus` | `src/TwilioSdk/Models/Enums/RecordingTranscriptionEnumStatus.cs` |
+| `VideoV1Room` | `src/TwilioSdk/Models/VideoV1Room.cs` |
 

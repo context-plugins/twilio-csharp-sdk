@@ -2,7 +2,7 @@
 
 # VerifyV2RateLimit — operations
 
-Accessor: `client.VerifyV2RateLimit` · Source: `Api/VerifyV2RateLimit.cs` · 5 operations
+Accessor: `client.VerifyV2RateLimit` · Source: `src/TwilioSdk/Api/VerifyV2RateLimit.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,69 @@ Accessor: `client.VerifyV2RateLimit` · Source: `Api/VerifyV2RateLimit.cs` · 5 
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateRateLimit(string serviceSid, string uniqueName, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `description` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateRateLimit(CreateRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `UniqueName`
 - **Returns**: `VerifyV2ServiceRateLimit`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceRateLimit` | `Models/VerifyV2ServiceRateLimit.cs` |
+| `CreateRateLimitRequest` | `src/TwilioSdk/Requests/VerifyV2RateLimit/CreateRateLimitRequest.cs` |
+| `VerifyV2ServiceRateLimit` | `src/TwilioSdk/Models/VerifyV2ServiceRateLimit.cs` |
 
 ### DeleteRateLimit
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteRateLimit(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteRateLimit(DeleteRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteRateLimitRequest` | `src/TwilioSdk/Requests/VerifyV2RateLimit/DeleteRateLimitRequest.cs` |
 
 ### FetchRateLimit
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRateLimit(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRateLimit(FetchRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `VerifyV2ServiceRateLimit`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceRateLimit` | `Models/VerifyV2ServiceRateLimit.cs` |
+| `FetchRateLimitRequest` | `src/TwilioSdk/Requests/VerifyV2RateLimit/FetchRateLimitRequest.cs` |
+| `VerifyV2ServiceRateLimit` | `src/TwilioSdk/Models/VerifyV2ServiceRateLimit.cs` |
 
 ### ListRateLimit
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRateLimit(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRateLimit(ListRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRateLimitResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListRateLimitResponse` | `Models/ListRateLimitResponse.cs` |
+| `ListRateLimitRequest` | `src/TwilioSdk/Requests/VerifyV2RateLimit/ListRateLimitRequest.cs` |
+| `ListRateLimitResponse` | `src/TwilioSdk/Models/ListRateLimitResponse.cs` |
 
 ### UpdateRateLimit
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateRateLimit(string serviceSid, string sid, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `description` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateRateLimit(UpdateRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `VerifyV2ServiceRateLimit`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceRateLimit` | `Models/VerifyV2ServiceRateLimit.cs` |
+| `UpdateRateLimitRequest` | `src/TwilioSdk/Requests/VerifyV2RateLimit/UpdateRateLimitRequest.cs` |
+| `VerifyV2ServiceRateLimit` | `src/TwilioSdk/Models/VerifyV2ServiceRateLimit.cs` |
 

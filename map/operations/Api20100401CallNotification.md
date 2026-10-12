@@ -2,31 +2,34 @@
 
 # Api20100401CallNotification — operations
 
-Accessor: `client.Api20100401CallNotification` · Source: `Api/Api20100401CallNotification.cs` · 2 operations
+Accessor: `client.Api20100401CallNotification` · Source: `src/TwilioSdk/Api/Api20100401CallNotification.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### FetchCallNotification
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCallNotification(string accountSid, string callSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCallNotification(FetchCallNotificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`, `Sid`
 - **Returns**: `ApiV2010AccountCallCallNotificationInstance`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountCallCallNotificationInstance` | `Models/ApiV2010AccountCallCallNotificationInstance.cs` |
+| `FetchCallNotificationRequest` | `src/TwilioSdk/Requests/Api20100401CallNotification/FetchCallNotificationRequest.cs` |
+| `ApiV2010AccountCallCallNotificationInstance` | `src/TwilioSdk/Models/ApiV2010AccountCallCallNotificationInstance.cs` |
 
 ### ListCallNotification
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCallNotification(string accountSid, string callSid, int? log, DateTimeOffset? messageDate, DateTimeOffset? messageDateQuery, DateTimeOffset? messageDateQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`log` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Log` ← `log`, `MessageDate` ← `messageDate`, `MessageDate<` ← `messageDateQuery`, `MessageDate>` ← `messageDateQueryQuery`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCallNotification(ListCallNotificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`
+- **Query params (wire ← C#)**: `Log` ← `Log`, `MessageDate` ← `MessageDate`, `MessageDate<` ← `MessageDateQuery`, `MessageDate>` ← `MessageDateQueryQuery`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCallNotificationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListCallNotificationResponse` | `Models/ListCallNotificationResponse.cs` |
+| `ListCallNotificationRequest` | `src/TwilioSdk/Requests/Api20100401CallNotification/ListCallNotificationRequest.cs` |
+| `ListCallNotificationResponse` | `src/TwilioSdk/Models/ListCallNotificationResponse.cs` |
 

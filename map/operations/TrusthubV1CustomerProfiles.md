@@ -2,7 +2,7 @@
 
 # TrusthubV1CustomerProfiles — operations
 
-Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1CustomerProfiles.cs` · 5 operations
+Accessor: `client.TrusthubV1CustomerProfiles` · Source: `src/TwilioSdk/Api/TrusthubV1CustomerProfiles.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,70 @@ Accessor: `client.TrusthubV1CustomerProfiles` · Source: `Api/TrusthubV1Customer
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCustomerProfile(string friendlyName, string email, string policySid, string? statusCallback, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `statusCallback` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateCustomerProfile(CreateCustomerProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `Email`, `PolicySid`
 - **Returns**: `TrusthubV1CustomerProfile`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1CustomerProfile` | `Models/TrusthubV1CustomerProfile.cs` |
+| `CreateCustomerProfileRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfiles/CreateCustomerProfileRequest.cs` |
+| `TrusthubV1CustomerProfile` | `src/TwilioSdk/Models/TrusthubV1CustomerProfile.cs` |
 
 ### DeleteCustomerProfile
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteCustomerProfile(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteCustomerProfile(DeleteCustomerProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteCustomerProfileRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfiles/DeleteCustomerProfileRequest.cs` |
 
 ### FetchCustomerProfile
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCustomerProfile(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCustomerProfile(FetchCustomerProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1CustomerProfile`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1CustomerProfile` | `Models/TrusthubV1CustomerProfile.cs` |
+| `FetchCustomerProfileRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfiles/FetchCustomerProfileRequest.cs` |
+| `TrusthubV1CustomerProfile` | `src/TwilioSdk/Models/TrusthubV1CustomerProfile.cs` |
 
 ### ListCustomerProfile
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCustomerProfile(CustomerProfileEnumStatus? status, string? friendlyName, string? policySid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Status` ← `status`, `FriendlyName` ← `friendlyName`, `PolicySid` ← `policySid`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCustomerProfile(ListCustomerProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Status` ← `Status`, `FriendlyName` ← `FriendlyName`, `PolicySid` ← `PolicySid`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCustomerProfileResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CustomerProfileEnumStatus` | `Models/Enums/CustomerProfileEnumStatus.cs` |
-| `ListCustomerProfileResponse` | `Models/ListCustomerProfileResponse.cs` |
+| `ListCustomerProfileRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfiles/ListCustomerProfileRequest.cs` |
+| `CustomerProfileEnumStatus` | `src/TwilioSdk/Models/Enums/CustomerProfileEnumStatus.cs` |
+| `ListCustomerProfileResponse` | `src/TwilioSdk/Models/ListCustomerProfileResponse.cs` |
 
 ### UpdateCustomerProfile
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateCustomerProfile(string sid, CustomerProfileEnumStatus? status, string? statusCallback, string? friendlyName, string? email, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`status` … `email`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateCustomerProfile(UpdateCustomerProfileRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1CustomerProfile`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CustomerProfileEnumStatus` | `Models/Enums/CustomerProfileEnumStatus.cs` |
-| `TrusthubV1CustomerProfile` | `Models/TrusthubV1CustomerProfile.cs` |
+| `UpdateCustomerProfileRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfiles/UpdateCustomerProfileRequest.cs` |
+| `CustomerProfileEnumStatus` | `src/TwilioSdk/Models/Enums/CustomerProfileEnumStatus.cs` |
+| `TrusthubV1CustomerProfile` | `src/TwilioSdk/Models/TrusthubV1CustomerProfile.cs` |
 

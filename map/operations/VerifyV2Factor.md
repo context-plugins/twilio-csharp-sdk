@@ -2,7 +2,7 @@
 
 # VerifyV2Factor — operations
 
-Accessor: `client.VerifyV2Factor` · Source: `Api/VerifyV2Factor.cs` · 4 operations
+Accessor: `client.VerifyV2Factor` · Source: `src/TwilioSdk/Api/VerifyV2Factor.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,49 +10,56 @@ Accessor: `client.VerifyV2Factor` · Source: `Api/VerifyV2Factor.cs` · 4 operat
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteFactor(string serviceSid, string identity, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteFactor(DeleteFactorRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteFactorRequest` | `src/TwilioSdk/Requests/VerifyV2Factor/DeleteFactorRequest.cs` |
 
 ### FetchFactor
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchFactor(string serviceSid, string identity, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchFactor(FetchFactorRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `Sid`
 - **Returns**: `VerifyV2ServiceEntityFactor`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceEntityFactor` | `Models/VerifyV2ServiceEntityFactor.cs` |
+| `FetchFactorRequest` | `src/TwilioSdk/Requests/VerifyV2Factor/FetchFactorRequest.cs` |
+| `VerifyV2ServiceEntityFactor` | `src/TwilioSdk/Models/VerifyV2ServiceEntityFactor.cs` |
 
 ### ListFactor
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListFactor(string serviceSid, string identity, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListFactor(ListFactorRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListFactorResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListFactorResponse` | `Models/ListFactorResponse.cs` |
+| `ListFactorRequest` | `src/TwilioSdk/Requests/VerifyV2Factor/ListFactorRequest.cs` |
+| `ListFactorResponse` | `src/TwilioSdk/Models/ListFactorResponse.cs` |
 
 ### UpdateFactor
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateFactor(string serviceSid, string identity, string sid, string? authPayload, string? friendlyName, string? configNotificationToken, string? configSdkVersion, int? configTimeStep, int? configSkew, int? configCodeLength, FactorEnumTotpAlgorithms? configAlg, string? configNotificationPlatform, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`authPayload` … `configNotificationPlatform`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateFactor(UpdateFactorRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `Sid`
 - **Returns**: `VerifyV2ServiceEntityFactor`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FactorEnumTotpAlgorithms` | `Models/Enums/FactorEnumTotpAlgorithms.cs` |
-| `VerifyV2ServiceEntityFactor` | `Models/VerifyV2ServiceEntityFactor.cs` |
+| `UpdateFactorRequest` | `src/TwilioSdk/Requests/VerifyV2Factor/UpdateFactorRequest.cs` |
+| `FactorEnumTotpAlgorithms` | `src/TwilioSdk/Models/Enums/FactorEnumTotpAlgorithms.cs` |
+| `VerifyV2ServiceEntityFactor` | `src/TwilioSdk/Models/VerifyV2ServiceEntityFactor.cs` |
 

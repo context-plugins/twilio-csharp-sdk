@@ -2,50 +2,59 @@
 
 # Api20100401OutgoingCallerId — operations
 
-Accessor: `client.Api20100401OutgoingCallerId` · Source: `Api/Api20100401OutgoingCallerId.cs` · 4 operations
+Accessor: `client.Api20100401OutgoingCallerId` · Source: `src/TwilioSdk/Api/Api20100401OutgoingCallerId.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteOutgoingCallerId
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteOutgoingCallerId(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteOutgoingCallerId(DeleteOutgoingCallerIdRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteOutgoingCallerIdRequest` | `src/TwilioSdk/Requests/Api20100401OutgoingCallerId/DeleteOutgoingCallerIdRequest.cs` |
 
 ### FetchOutgoingCallerId
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchOutgoingCallerId(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchOutgoingCallerId(FetchOutgoingCallerIdRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountOutgoingCallerId`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountOutgoingCallerId` | `Models/ApiV2010AccountOutgoingCallerId.cs` |
+| `FetchOutgoingCallerIdRequest` | `src/TwilioSdk/Requests/Api20100401OutgoingCallerId/FetchOutgoingCallerIdRequest.cs` |
+| `ApiV2010AccountOutgoingCallerId` | `src/TwilioSdk/Models/ApiV2010AccountOutgoingCallerId.cs` |
 
 ### ListOutgoingCallerId
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListOutgoingCallerId(string accountSid, string? phoneNumber, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`phoneNumber` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `PhoneNumber` ← `phoneNumber`, `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListOutgoingCallerId(ListOutgoingCallerIdRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `PhoneNumber` ← `PhoneNumber`, `FriendlyName` ← `FriendlyName`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListOutgoingCallerIdResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListOutgoingCallerIdResponse` | `Models/ListOutgoingCallerIdResponse.cs` |
+| `ListOutgoingCallerIdRequest` | `src/TwilioSdk/Requests/Api20100401OutgoingCallerId/ListOutgoingCallerIdRequest.cs` |
+| `ListOutgoingCallerIdResponse` | `src/TwilioSdk/Models/ListOutgoingCallerIdResponse.cs` |
 
 ### UpdateOutgoingCallerId
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateOutgoingCallerId(string accountSid, string sid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateOutgoingCallerId(UpdateOutgoingCallerIdRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountOutgoingCallerId`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountOutgoingCallerId` | `Models/ApiV2010AccountOutgoingCallerId.cs` |
+| `UpdateOutgoingCallerIdRequest` | `src/TwilioSdk/Requests/Api20100401OutgoingCallerId/UpdateOutgoingCallerIdRequest.cs` |
+| `ApiV2010AccountOutgoingCallerId` | `src/TwilioSdk/Models/ApiV2010AccountOutgoingCallerId.cs` |
 

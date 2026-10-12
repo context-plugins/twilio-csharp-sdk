@@ -2,7 +2,7 @@
 
 # MessagingV1LinkshorteningMessagingServiceDomainAssociationApi — operations
 
-Accessor: `client.MessagingV1LinkshorteningMessagingServiceDomainAssociationApi` · Source: `Api/MessagingV1LinkshorteningMessagingServiceDomainAssociationApi.cs` · 1 operation
+Accessor: `client.MessagingV1LinkshorteningMessagingServiceDomainAssociationApi` · Source: `src/TwilioSdk/Api/MessagingV1LinkshorteningMessagingServiceDomainAssociationApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.MessagingV1LinkshorteningMessagingServiceDomainAssociationApi`
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchLinkshorteningMessagingServiceDomainAssociation(string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchLinkshorteningMessagingServiceDomainAssociation(FetchLinkshorteningMessagingServiceDomainAssociationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`
 - **Returns**: `MessagingV1LinkshorteningMessagingServiceDomainAssociation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1LinkshorteningMessagingServiceDomainAssociation` | `Models/MessagingV1LinkshorteningMessagingServiceDomainAssociation.cs` |
+| `FetchLinkshorteningMessagingServiceDomainAssociationRequest` | `src/TwilioSdk/Requests/MessagingV1LinkshorteningMessagingServiceDomainAssociationApi/FetchLinkshorteningMessagingServiceDomainAssociationRequest.cs` |
+| `MessagingV1LinkshorteningMessagingServiceDomainAssociation` | `src/TwilioSdk/Models/MessagingV1LinkshorteningMessagingServiceDomainAssociation.cs` |
 

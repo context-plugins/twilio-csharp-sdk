@@ -2,7 +2,7 @@
 
 # NumbersV3HostedNumbersHostedNumberOrderApi — operations
 
-Accessor: `client.NumbersV3HostedNumbersHostedNumberOrderApi` · Source: `Api/NumbersV3HostedNumbersHostedNumberOrderApi.cs` · 1 operation
+Accessor: `client.NumbersV3HostedNumbersHostedNumberOrderApi` · Source: `src/TwilioSdk/Api/NumbersV3HostedNumbersHostedNumberOrderApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,14 +10,15 @@ Accessor: `client.NumbersV3HostedNumbersHostedNumberOrderApi` · Source: `Api/Nu
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateHostedNumbersHostedNumberOrder(string phoneNumber, bool smsCapability, string? accountSid, string? friendlyName, string? uniqueName, IReadOnlyList<string>? ccEmails, string? smsUrl, AmdStatusCallbackMethod? smsMethod, string? smsFallbackUrl, AmdStatusCallbackMethod? smsFallbackMethod, string? statusCallbackUrl, AmdStatusCallbackMethod? statusCallbackMethod, string? smsApplicationSid, string? addressSid, string? email, DependentOrderEnumVerificationType? verificationType, string? verificationDocumentSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 15 params (`accountSid` … `verificationDocumentSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateHostedNumbersHostedNumberOrder(CreateHostedNumbersHostedNumberOrderOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PhoneNumber`, `SmsCapability`
 - **Returns**: `NumbersV3HostedNumbersHostedNumberOrder`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `DependentOrderEnumVerificationType` | `Models/Enums/DependentOrderEnumVerificationType.cs` |
-| `NumbersV3HostedNumbersHostedNumberOrder` | `Models/NumbersV3HostedNumbersHostedNumberOrder.cs` |
+| `CreateHostedNumbersHostedNumberOrderOperationRequest` | `src/TwilioSdk/Requests/NumbersV3HostedNumbersHostedNumberOrderApi/CreateHostedNumbersHostedNumberOrderOperationRequest.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `DependentOrderEnumVerificationType` | `src/TwilioSdk/Models/Enums/DependentOrderEnumVerificationType.cs` |
+| `NumbersV3HostedNumbersHostedNumberOrder` | `src/TwilioSdk/Models/NumbersV3HostedNumbersHostedNumberOrder.cs` |
 

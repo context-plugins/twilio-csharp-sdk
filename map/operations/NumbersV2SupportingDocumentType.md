@@ -2,7 +2,7 @@
 
 # NumbersV2SupportingDocumentType — operations
 
-Accessor: `client.NumbersV2SupportingDocumentType` · Source: `Api/NumbersV2SupportingDocumentType.cs` · 2 operations
+Accessor: `client.NumbersV2SupportingDocumentType` · Source: `src/TwilioSdk/Api/NumbersV2SupportingDocumentType.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,27 @@ Accessor: `client.NumbersV2SupportingDocumentType` · Source: `Api/NumbersV2Supp
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSupportingDocumentType(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSupportingDocumentType(FetchSupportingDocumentTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `NumbersV2RegulatoryComplianceSupportingDocumentType`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceSupportingDocumentType` | `Models/NumbersV2RegulatoryComplianceSupportingDocumentType.cs` |
+| `FetchSupportingDocumentTypeRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocumentType/FetchSupportingDocumentTypeRequest.cs` |
+| `NumbersV2RegulatoryComplianceSupportingDocumentType` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceSupportingDocumentType.cs` |
 
 ### ListSupportingDocumentType
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSupportingDocumentType(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSupportingDocumentType(ListSupportingDocumentTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSupportingDocumentTypeResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSupportingDocumentTypeResponse` | `Models/ListSupportingDocumentTypeResponse.cs` |
+| `ListSupportingDocumentTypeRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocumentType/ListSupportingDocumentTypeRequest.cs` |
+| `ListSupportingDocumentTypeResponse` | `src/TwilioSdk/Models/ListSupportingDocumentTypeResponse.cs` |
 

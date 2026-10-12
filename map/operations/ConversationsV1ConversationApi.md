@@ -2,7 +2,7 @@
 
 # ConversationsV1ConversationApi — operations
 
-Accessor: `client.ConversationsV1ConversationApi` · Source: `Api/ConversationsV1ConversationApi.cs` · 10 operations
+Accessor: `client.ConversationsV1ConversationApi` · Source: `src/TwilioSdk/Api/ConversationsV1ConversationApi.cs` · 10 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,139 +10,149 @@ Accessor: `client.ConversationsV1ConversationApi` · Source: `Api/ConversationsV
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateConversation(Confirmation? xTwilioWebhookEnabled, string? friendlyName, string? uniqueName, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? messagingServiceSid, string? attributes, ConversationEnumState? state, string? timersInactive, string? timersClosed, string? bindingsEmailAddress, string? bindingsEmailName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`xTwilioWebhookEnabled` … `bindingsEmailName`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateConversation(CreateConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV1Conversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ConversationEnumState` | `Models/Enums/ConversationEnumState.cs` |
-| `ConversationsV1Conversation` | `Models/ConversationsV1Conversation.cs` |
+| `CreateConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/CreateConversationRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ConversationEnumState` | `src/TwilioSdk/Models/Enums/ConversationEnumState.cs` |
+| `ConversationsV1Conversation` | `src/TwilioSdk/Models/ConversationsV1Conversation.cs` |
 
 ### CreateServiceConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateServiceConversation(string chatServiceSid, Confirmation? xTwilioWebhookEnabled, string? friendlyName, string? uniqueName, string? attributes, string? messagingServiceSid, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, ServiceConversationEnumState? state, string? timersInactive, string? timersClosed, string? bindingsEmailAddress, string? bindingsEmailName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`xTwilioWebhookEnabled` … `bindingsEmailName`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateServiceConversation(CreateServiceConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ServiceConversationEnumState` | `Models/Enums/ServiceConversationEnumState.cs` |
-| `ConversationsV1ServiceServiceConversation` | `Models/ConversationsV1ServiceServiceConversation.cs` |
+| `CreateServiceConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/CreateServiceConversationRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ServiceConversationEnumState` | `src/TwilioSdk/Models/Enums/ServiceConversationEnumState.cs` |
+| `ConversationsV1ServiceServiceConversation` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversation.cs` |
 
 ### DeleteConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteConversation(string sid, Confirmation? xTwilioWebhookEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `xTwilioWebhookEnabled` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteConversation(DeleteConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
+| `DeleteConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/DeleteConversationRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
 
 ### DeleteServiceConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteServiceConversation(string chatServiceSid, string sid, Confirmation? xTwilioWebhookEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `xTwilioWebhookEnabled` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteServiceConversation(DeleteServiceConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
+| `DeleteServiceConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/DeleteServiceConversationRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
 
 ### FetchConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConversation(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConversation(FetchConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1Conversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1Conversation` | `Models/ConversationsV1Conversation.cs` |
+| `FetchConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/FetchConversationRequest.cs` |
+| `ConversationsV1Conversation` | `src/TwilioSdk/Models/ConversationsV1Conversation.cs` |
 
 ### FetchServiceConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceConversation(string chatServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceConversation(FetchServiceConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `Sid`
 - **Returns**: `ConversationsV1ServiceServiceConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConversation` | `Models/ConversationsV1ServiceServiceConversation.cs` |
+| `FetchServiceConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/FetchServiceConversationRequest.cs` |
+| `ConversationsV1ServiceServiceConversation` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversation.cs` |
 
 ### ListConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConversation(string? startDate, string? endDate, ConversationEnumState? state, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`startDate` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `StartDate` ← `startDate`, `EndDate` ← `endDate`, `State` ← `state`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConversation(ListConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `StartDate` ← `StartDate`, `EndDate` ← `EndDate`, `State` ← `State`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConversationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationEnumState` | `Models/Enums/ConversationEnumState.cs` |
-| `ListConversationResponse` | `Models/ListConversationResponse.cs` |
+| `ListConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/ListConversationRequest.cs` |
+| `ConversationEnumState` | `src/TwilioSdk/Models/Enums/ConversationEnumState.cs` |
+| `ListConversationResponse` | `src/TwilioSdk/Models/ListConversationResponse.cs` |
 
 ### ListServiceConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListServiceConversation(string chatServiceSid, string? startDate, string? endDate, ServiceConversationEnumState? state, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`startDate` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `StartDate` ← `startDate`, `EndDate` ← `endDate`, `State` ← `state`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListServiceConversation(ListServiceConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
+- **Query params (wire ← C#)**: `StartDate` ← `StartDate`, `EndDate` ← `EndDate`, `State` ← `State`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceConversationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceConversationEnumState` | `Models/Enums/ServiceConversationEnumState.cs` |
-| `ListServiceConversationResponse` | `Models/ListServiceConversationResponse.cs` |
+| `ListServiceConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/ListServiceConversationRequest.cs` |
+| `ServiceConversationEnumState` | `src/TwilioSdk/Models/Enums/ServiceConversationEnumState.cs` |
+| `ListServiceConversationResponse` | `src/TwilioSdk/Models/ListServiceConversationResponse.cs` |
 
 ### UpdateConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConversation(string sid, Confirmation? xTwilioWebhookEnabled, string? friendlyName, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? attributes, string? messagingServiceSid, ConversationEnumState? state, string? timersInactive, string? timersClosed, string? uniqueName, string? bindingsEmailAddress, string? bindingsEmailName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`xTwilioWebhookEnabled` … `bindingsEmailName`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateConversation(UpdateConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1Conversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ConversationEnumState` | `Models/Enums/ConversationEnumState.cs` |
-| `ConversationsV1Conversation` | `Models/ConversationsV1Conversation.cs` |
+| `UpdateConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/UpdateConversationRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ConversationEnumState` | `src/TwilioSdk/Models/Enums/ConversationEnumState.cs` |
+| `ConversationsV1Conversation` | `src/TwilioSdk/Models/ConversationsV1Conversation.cs` |
 
 ### UpdateServiceConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateServiceConversation(string chatServiceSid, string sid, Confirmation? xTwilioWebhookEnabled, string? friendlyName, DateTimeOffset? dateCreated, DateTimeOffset? dateUpdated, string? attributes, string? messagingServiceSid, ServiceConversationEnumState? state, string? timersInactive, string? timersClosed, string? uniqueName, string? bindingsEmailAddress, string? bindingsEmailName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`xTwilioWebhookEnabled` … `bindingsEmailName`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateServiceConversation(UpdateServiceConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `Sid`
 - **Returns**: `ConversationsV1ServiceServiceConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ServiceConversationEnumState` | `Models/Enums/ServiceConversationEnumState.cs` |
-| `ConversationsV1ServiceServiceConversation` | `Models/ConversationsV1ServiceServiceConversation.cs` |
+| `UpdateServiceConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1ConversationApi/UpdateServiceConversationRequest.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ServiceConversationEnumState` | `src/TwilioSdk/Models/Enums/ServiceConversationEnumState.cs` |
+| `ConversationsV1ServiceServiceConversation` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversation.cs` |
 

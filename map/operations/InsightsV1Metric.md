@@ -2,7 +2,7 @@
 
 # InsightsV1Metric — operations
 
-Accessor: `client.InsightsV1Metric` · Source: `Api/InsightsV1Metric.cs` · 1 operation
+Accessor: `client.InsightsV1Metric` · Source: `src/TwilioSdk/Api/InsightsV1Metric.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,15 +10,16 @@ Accessor: `client.InsightsV1Metric` · Source: `Api/InsightsV1Metric.cs` · 1 op
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListMetric(string callSid, MetricEnumTwilioEdge? edge, MetricEnumStreamDirection? direction, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`edge` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Edge` ← `edge`, `Direction` ← `direction`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListMetric(ListMetricRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CallSid`
+- **Query params (wire ← C#)**: `Edge` ← `Edge`, `Direction` ← `Direction`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListMetricResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MetricEnumTwilioEdge` | `Models/Enums/MetricEnumTwilioEdge.cs` |
-| `MetricEnumStreamDirection` | `Models/Enums/MetricEnumStreamDirection.cs` |
-| `ListMetricResponse` | `Models/ListMetricResponse.cs` |
+| `ListMetricRequest` | `src/TwilioSdk/Requests/InsightsV1Metric/ListMetricRequest.cs` |
+| `MetricEnumTwilioEdge` | `src/TwilioSdk/Models/Enums/MetricEnumTwilioEdge.cs` |
+| `MetricEnumStreamDirection` | `src/TwilioSdk/Models/Enums/MetricEnumStreamDirection.cs` |
+| `ListMetricResponse` | `src/TwilioSdk/Models/ListMetricResponse.cs` |
 

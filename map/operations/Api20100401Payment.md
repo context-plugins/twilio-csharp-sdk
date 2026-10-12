@@ -2,38 +2,39 @@
 
 # Api20100401Payment — operations
 
-Accessor: `client.Api20100401Payment` · Source: `Api/Api20100401Payment.cs` · 2 operations
+Accessor: `client.Api20100401Payment` · Source: `src/TwilioSdk/Api/Api20100401Payment.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreatePayments
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreatePayments(string accountSid, string callSid, string idempotencyKey, string statusCallback, PaymentsEnumBankAccountType? bankAccountType, double? chargeAmount, string? currency, string? description, string? input, int? minPostalCodeLength, object? parameter, string? paymentConnector, PaymentsEnumPaymentMethod? paymentMethod, bool? postalCode, bool? securityCode, int? timeout, PaymentsEnumTokenType? tokenType, string? validCardTypes, string? requireMatchingInputs, Confirmation? confirmation, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 16 params (`bankAccountType` … `confirmation`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreatePayments(CreatePaymentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`, `IdempotencyKey`, `StatusCallback`
 - **Returns**: `ApiV2010AccountCallPayments`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `PaymentsEnumBankAccountType` | `Models/Enums/PaymentsEnumBankAccountType.cs` |
-| `PaymentsEnumPaymentMethod` | `Models/Enums/PaymentsEnumPaymentMethod.cs` |
-| `PaymentsEnumTokenType` | `Models/Enums/PaymentsEnumTokenType.cs` |
-| `Confirmation` | `Models/Enums/Confirmation.cs` |
-| `ApiV2010AccountCallPayments` | `Models/ApiV2010AccountCallPayments.cs` |
+| `CreatePaymentsRequest` | `src/TwilioSdk/Requests/Api20100401Payment/CreatePaymentsRequest.cs` |
+| `PaymentsEnumBankAccountType` | `src/TwilioSdk/Models/Enums/PaymentsEnumBankAccountType.cs` |
+| `PaymentsEnumPaymentMethod` | `src/TwilioSdk/Models/Enums/PaymentsEnumPaymentMethod.cs` |
+| `PaymentsEnumTokenType` | `src/TwilioSdk/Models/Enums/PaymentsEnumTokenType.cs` |
+| `Confirmation` | `src/TwilioSdk/Models/Enums/Confirmation.cs` |
+| `ApiV2010AccountCallPayments` | `src/TwilioSdk/Models/ApiV2010AccountCallPayments.cs` |
 
 ### UpdatePayments
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdatePayments(string accountSid, string callSid, string sid, string idempotencyKey, string statusCallback, PaymentsEnumCapture? capture, PaymentsEnumStatus? status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `capture` — nullable, no default → **must pass explicitly**
-  - `status` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdatePayments(UpdatePaymentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`, `Sid`, `IdempotencyKey`, `StatusCallback`
 - **Returns**: `ApiV2010AccountCallPayments`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `PaymentsEnumCapture` | `Models/Enums/PaymentsEnumCapture.cs` |
-| `PaymentsEnumStatus` | `Models/Enums/PaymentsEnumStatus.cs` |
-| `ApiV2010AccountCallPayments` | `Models/ApiV2010AccountCallPayments.cs` |
+| `UpdatePaymentsRequest` | `src/TwilioSdk/Requests/Api20100401Payment/UpdatePaymentsRequest.cs` |
+| `PaymentsEnumCapture` | `src/TwilioSdk/Models/Enums/PaymentsEnumCapture.cs` |
+| `PaymentsEnumStatus` | `src/TwilioSdk/Models/Enums/PaymentsEnumStatus.cs` |
+| `ApiV2010AccountCallPayments` | `src/TwilioSdk/Models/ApiV2010AccountCallPayments.cs` |
 

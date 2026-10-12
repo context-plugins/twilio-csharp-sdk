@@ -2,7 +2,7 @@
 
 # NumbersV2EndUserType — operations
 
-Accessor: `client.NumbersV2EndUserType` · Source: `Api/NumbersV2EndUserType.cs` · 2 operations
+Accessor: `client.NumbersV2EndUserType` · Source: `src/TwilioSdk/Api/NumbersV2EndUserType.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,27 @@ Accessor: `client.NumbersV2EndUserType` · Source: `Api/NumbersV2EndUserType.cs`
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchEndUserType(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchEndUserType(FetchEndUserTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `NumbersV2RegulatoryComplianceEndUserType`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceEndUserType` | `Models/NumbersV2RegulatoryComplianceEndUserType.cs` |
+| `FetchEndUserTypeRequest` | `src/TwilioSdk/Requests/NumbersV2EndUserType/FetchEndUserTypeRequest.cs` |
+| `NumbersV2RegulatoryComplianceEndUserType` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceEndUserType.cs` |
 
 ### ListEndUserType
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListEndUserType(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListEndUserType(ListEndUserTypeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListEndUserTypeResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListEndUserTypeResponse` | `Models/ListEndUserTypeResponse.cs` |
+| `ListEndUserTypeRequest` | `src/TwilioSdk/Requests/NumbersV2EndUserType/ListEndUserTypeRequest.cs` |
+| `ListEndUserTypeResponse` | `src/TwilioSdk/Models/ListEndUserTypeResponse.cs` |
 

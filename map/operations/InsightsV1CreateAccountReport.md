@@ -2,7 +2,7 @@
 
 # InsightsV1CreateAccountReport — operations
 
-Accessor: `client.InsightsV1CreateAccountReport` · Source: `Api/InsightsV1CreateAccountReport.cs` · 1 operation
+Accessor: `client.InsightsV1CreateAccountReport` · Source: `src/TwilioSdk/Api/InsightsV1CreateAccountReport.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,13 @@ Accessor: `client.InsightsV1CreateAccountReport` · Source: `Api/InsightsV1Creat
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateAccountReport(InsightsV2CreateAccountReportRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateAccountReport(CreateAccountReportRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `InsightsV2CreateReportResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV2CreateAccountReportRequest` | `Models/InsightsV2CreateAccountReportRequest.cs` |
-| `InsightsV2CreateReportResponse` | `Models/InsightsV2CreateReportResponse.cs` |
+| `CreateAccountReportRequest` | `src/TwilioSdk/Requests/InsightsV1CreateAccountReport/CreateAccountReportRequest.cs` |
+| `InsightsV2CreateAccountReportRequest` | `src/TwilioSdk/Models/InsightsV2CreateAccountReportRequest.cs` |
+| `InsightsV2CreateReportResponse` | `src/TwilioSdk/Models/InsightsV2CreateReportResponse.cs` |
 

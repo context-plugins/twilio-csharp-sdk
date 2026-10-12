@@ -2,7 +2,7 @@
 
 # VerifyV2Entity — operations
 
-Accessor: `client.VerifyV2Entity` · Source: `Api/VerifyV2Entity.cs` · 4 operations
+Accessor: `client.VerifyV2Entity` · Source: `src/TwilioSdk/Api/VerifyV2Entity.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.VerifyV2Entity` · Source: `Api/VerifyV2Entity.cs` · 4 operat
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateEntity(string serviceSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateEntity(CreateEntityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`
 - **Returns**: `VerifyV2ServiceEntity`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceEntity` | `Models/VerifyV2ServiceEntity.cs` |
+| `CreateEntityRequest` | `src/TwilioSdk/Requests/VerifyV2Entity/CreateEntityRequest.cs` |
+| `VerifyV2ServiceEntity` | `src/TwilioSdk/Models/VerifyV2ServiceEntity.cs` |
 
 ### DeleteEntity
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteEntity(string serviceSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteEntity(DeleteEntityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteEntityRequest` | `src/TwilioSdk/Requests/VerifyV2Entity/DeleteEntityRequest.cs` |
 
 ### FetchEntity
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchEntity(string serviceSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchEntity(FetchEntityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`
 - **Returns**: `VerifyV2ServiceEntity`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceEntity` | `Models/VerifyV2ServiceEntity.cs` |
+| `FetchEntityRequest` | `src/TwilioSdk/Requests/VerifyV2Entity/FetchEntityRequest.cs` |
+| `VerifyV2ServiceEntity` | `src/TwilioSdk/Models/VerifyV2ServiceEntity.cs` |
 
 ### ListEntity
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListEntity(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListEntity(ListEntityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListEntityResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListEntityResponse` | `Models/ListEntityResponse.cs` |
+| `ListEntityRequest` | `src/TwilioSdk/Requests/VerifyV2Entity/ListEntityRequest.cs` |
+| `ListEntityResponse` | `src/TwilioSdk/Models/ListEntityResponse.cs` |
 

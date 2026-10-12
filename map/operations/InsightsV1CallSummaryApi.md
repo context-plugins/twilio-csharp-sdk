@@ -2,7 +2,7 @@
 
 # InsightsV1CallSummaryApi — operations
 
-Accessor: `client.InsightsV1CallSummaryApi` · Source: `Api/InsightsV1CallSummaryApi.cs` · 1 operation
+Accessor: `client.InsightsV1CallSummaryApi` · Source: `src/TwilioSdk/Api/InsightsV1CallSummaryApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,14 +10,15 @@ Accessor: `client.InsightsV1CallSummaryApi` · Source: `Api/InsightsV1CallSummar
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSummary(string callSid, SummaryEnumProcessingState? processingState, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `processingState` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `ProcessingState` ← `processingState`
+- **Signature**: `FetchSummary(FetchSummaryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CallSid`
+- **Query params (wire ← C#)**: `ProcessingState` ← `ProcessingState`
 - **Returns**: `InsightsV1CallSummary`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SummaryEnumProcessingState` | `Models/Enums/SummaryEnumProcessingState.cs` |
-| `InsightsV1CallSummary` | `Models/InsightsV1CallSummary.cs` |
+| `FetchSummaryRequest` | `src/TwilioSdk/Requests/InsightsV1CallSummaryApi/FetchSummaryRequest.cs` |
+| `SummaryEnumProcessingState` | `src/TwilioSdk/Models/Enums/SummaryEnumProcessingState.cs` |
+| `InsightsV1CallSummary` | `src/TwilioSdk/Models/InsightsV1CallSummary.cs` |
 

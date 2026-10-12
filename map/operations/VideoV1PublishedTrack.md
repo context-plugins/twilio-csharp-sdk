@@ -2,7 +2,7 @@
 
 # VideoV1PublishedTrack — operations
 
-Accessor: `client.VideoV1PublishedTrack` · Source: `Api/VideoV1PublishedTrack.cs` · 2 operations
+Accessor: `client.VideoV1PublishedTrack` · Source: `src/TwilioSdk/Api/VideoV1PublishedTrack.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,28 @@ Accessor: `client.VideoV1PublishedTrack` · Source: `Api/VideoV1PublishedTrack.c
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRoomParticipantPublishedTrack(string roomSid, string participantSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRoomParticipantPublishedTrack(FetchRoomParticipantPublishedTrackRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`, `ParticipantSid`, `Sid`
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantPublishedTrack`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RoomRoomParticipantRoomParticipantPublishedTrack` | `Models/VideoV1RoomRoomParticipantRoomParticipantPublishedTrack.cs` |
+| `FetchRoomParticipantPublishedTrackRequest` | `src/TwilioSdk/Requests/VideoV1PublishedTrack/FetchRoomParticipantPublishedTrackRequest.cs` |
+| `VideoV1RoomRoomParticipantRoomParticipantPublishedTrack` | `src/TwilioSdk/Models/VideoV1RoomRoomParticipantRoomParticipantPublishedTrack.cs` |
 
 ### ListRoomParticipantPublishedTrack
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRoomParticipantPublishedTrack(string roomSid, string participantSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRoomParticipantPublishedTrack(ListRoomParticipantPublishedTrackRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`, `ParticipantSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRoomParticipantPublishedTrackResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListRoomParticipantPublishedTrackResponse` | `Models/ListRoomParticipantPublishedTrackResponse.cs` |
+| `ListRoomParticipantPublishedTrackRequest` | `src/TwilioSdk/Requests/VideoV1PublishedTrack/ListRoomParticipantPublishedTrackRequest.cs` |
+| `ListRoomParticipantPublishedTrackResponse` | `src/TwilioSdk/Models/ListRoomParticipantPublishedTrackResponse.cs` |
 

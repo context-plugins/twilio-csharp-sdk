@@ -2,7 +2,7 @@
 
 # StudioV2FlowRevision — operations
 
-Accessor: `client.StudioV2FlowRevision` · Source: `Api/StudioV2FlowRevision.cs` · 2 operations
+Accessor: `client.StudioV2FlowRevision` · Source: `src/TwilioSdk/Api/StudioV2FlowRevision.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,28 @@ Accessor: `client.StudioV2FlowRevision` · Source: `Api/StudioV2FlowRevision.cs`
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchFlowRevision(string sid, string revision, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchFlowRevision(FetchFlowRevisionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `Revision`
 - **Returns**: `StudioV2FlowFlowRevision`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV2FlowFlowRevision` | `Models/StudioV2FlowFlowRevision.cs` |
+| `FetchFlowRevisionRequest` | `src/TwilioSdk/Requests/StudioV2FlowRevision/FetchFlowRevisionRequest.cs` |
+| `StudioV2FlowFlowRevision` | `src/TwilioSdk/Models/StudioV2FlowFlowRevision.cs` |
 
 ### ListFlowRevision
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListFlowRevision(string sid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListFlowRevision(ListFlowRevisionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListFlowRevisionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListFlowRevisionResponse` | `Models/ListFlowRevisionResponse.cs` |
+| `ListFlowRevisionRequest` | `src/TwilioSdk/Requests/StudioV2FlowRevision/ListFlowRevisionRequest.cs` |
+| `ListFlowRevisionResponse` | `src/TwilioSdk/Models/ListFlowRevisionResponse.cs` |
 

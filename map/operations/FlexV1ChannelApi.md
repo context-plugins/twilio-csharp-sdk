@@ -2,7 +2,7 @@
 
 # FlexV1ChannelApi — operations
 
-Accessor: `client.FlexV1ChannelApi` · Source: `Api/FlexV1ChannelApi.cs` · 4 operations
+Accessor: `client.FlexV1ChannelApi` · Source: `src/TwilioSdk/Api/FlexV1ChannelApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,48 +10,54 @@ Accessor: `client.FlexV1ChannelApi` · Source: `Api/FlexV1ChannelApi.cs` · 4 op
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateChannel(string flexFlowSid, string identity, string chatUserFriendlyName, string chatFriendlyName, string? target, string? chatUniqueName, string? preEngagementData, string? taskSid, string? taskAttributes, bool? longLived, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`target` … `longLived`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateChannel(CreateChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlexFlowSid`, `Identity`, `ChatUserFriendlyName`, `ChatFriendlyName`
 - **Returns**: `FlexV1Channel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Channel` | `Models/FlexV1Channel.cs` |
+| `CreateChannelRequest` | `src/TwilioSdk/Requests/FlexV1ChannelApi/CreateChannelRequest.cs` |
+| `FlexV1Channel` | `src/TwilioSdk/Models/FlexV1Channel.cs` |
 
 ### DeleteChannel
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteChannel(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteChannel(DeleteChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteChannelRequest` | `src/TwilioSdk/Requests/FlexV1ChannelApi/DeleteChannelRequest.cs` |
 
 ### FetchChannel
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchChannel(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchChannel(FetchChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1Channel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Channel` | `Models/FlexV1Channel.cs` |
+| `FetchChannelRequest` | `src/TwilioSdk/Requests/FlexV1ChannelApi/FetchChannelRequest.cs` |
+| `FlexV1Channel` | `src/TwilioSdk/Models/FlexV1Channel.cs` |
 
 ### ListChannel
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListChannel(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListChannel(ListChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListChannelResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListChannelResponse` | `Models/ListChannelResponse.cs` |
+| `ListChannelRequest` | `src/TwilioSdk/Requests/FlexV1ChannelApi/ListChannelRequest.cs` |
+| `ListChannelResponse` | `src/TwilioSdk/Models/ListChannelResponse.cs` |
 

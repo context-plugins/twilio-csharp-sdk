@@ -2,7 +2,7 @@
 
 # MessagingV1DomainConfigMessagingServiceApi — operations
 
-Accessor: `client.MessagingV1DomainConfigMessagingServiceApi` · Source: `Api/MessagingV1DomainConfigMessagingServiceApi.cs` · 1 operation
+Accessor: `client.MessagingV1DomainConfigMessagingServiceApi` · Source: `src/TwilioSdk/Api/MessagingV1DomainConfigMessagingServiceApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.MessagingV1DomainConfigMessagingServiceApi` · Source: `Api/Me
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDomainConfigMessagingService(string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDomainConfigMessagingService(FetchDomainConfigMessagingServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`
 - **Returns**: `MessagingV1DomainConfigMessagingService`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1DomainConfigMessagingService` | `Models/MessagingV1DomainConfigMessagingService.cs` |
+| `FetchDomainConfigMessagingServiceRequest` | `src/TwilioSdk/Requests/MessagingV1DomainConfigMessagingServiceApi/FetchDomainConfigMessagingServiceRequest.cs` |
+| `MessagingV1DomainConfigMessagingService` | `src/TwilioSdk/Models/MessagingV1DomainConfigMessagingService.cs` |
 

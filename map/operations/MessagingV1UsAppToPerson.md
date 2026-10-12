@@ -2,7 +2,7 @@
 
 # MessagingV1UsAppToPerson — operations
 
-Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPerson.cs` · 5 operations
+Accessor: `client.MessagingV1UsAppToPerson` · Source: `src/TwilioSdk/Api/MessagingV1UsAppToPerson.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,62 +10,69 @@ Accessor: `client.MessagingV1UsAppToPerson` · Source: `Api/MessagingV1UsAppToPe
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateUsAppToPerson(string messagingServiceSid, string? xTwilioApiVersion, string brandRegistrationSid, string description, string messageFlow, IReadOnlyList<string> messageSamples, string usAppToPersonUsecase, bool hasEmbeddedLinks, bool hasEmbeddedPhone, string? optInMessage, string? optOutMessage, string? helpMessage, IReadOnlyList<string>? optInKeywords, IReadOnlyList<string>? optOutKeywords, IReadOnlyList<string>? helpKeywords, bool? subscriberOptIn, bool? ageGated, bool? directLending, string? privacyPolicyUrl, string? termsAndConditionsUrl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`xTwilioApiVersion` … `termsAndConditionsUrl`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateUsAppToPerson(CreateUsAppToPersonRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `BrandRegistrationSid`, `Description`, `MessageFlow`, `MessageSamples`, `UsAppToPersonUsecase`, `HasEmbeddedLinks`, `HasEmbeddedPhone`
 - **Returns**: `MessagingV1ServiceUsAppToPersonResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceUsAppToPersonResponse` | `Models/AnyOf/MessagingV1ServiceUsAppToPersonResponse.cs` |
+| `CreateUsAppToPersonRequest` | `src/TwilioSdk/Requests/MessagingV1UsAppToPerson/CreateUsAppToPersonRequest.cs` |
+| `MessagingV1ServiceUsAppToPersonResponse` | `src/TwilioSdk/Models/AnyOf/MessagingV1ServiceUsAppToPersonResponse.cs` |
 
 ### DeleteUsAppToPerson
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteUsAppToPerson(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteUsAppToPerson(DeleteUsAppToPersonRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteUsAppToPersonRequest` | `src/TwilioSdk/Requests/MessagingV1UsAppToPerson/DeleteUsAppToPersonRequest.cs` |
 
 ### FetchUsAppToPerson
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchUsAppToPerson(string messagingServiceSid, string sid, string? xTwilioApiVersion, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `xTwilioApiVersion` — nullable, no default → **must pass explicitly**
+- **Signature**: `FetchUsAppToPerson(FetchUsAppToPersonRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServiceUsAppToPersonResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceUsAppToPersonResponse` | `Models/AnyOf/MessagingV1ServiceUsAppToPersonResponse.cs` |
+| `FetchUsAppToPersonRequest` | `src/TwilioSdk/Requests/MessagingV1UsAppToPerson/FetchUsAppToPersonRequest.cs` |
+| `MessagingV1ServiceUsAppToPersonResponse` | `src/TwilioSdk/Models/AnyOf/MessagingV1ServiceUsAppToPersonResponse.cs` |
 
 ### ListUsAppToPerson
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListUsAppToPerson(string messagingServiceSid, long? pageSize, int? page, string? pageToken, string? xTwilioApiVersion, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`pageSize` … `xTwilioApiVersion`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListUsAppToPerson(ListUsAppToPersonRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListUsAppToPersonResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListUsAppToPersonResponse` | `Models/ListUsAppToPersonResponse.cs` |
+| `ListUsAppToPersonRequest` | `src/TwilioSdk/Requests/MessagingV1UsAppToPerson/ListUsAppToPersonRequest.cs` |
+| `ListUsAppToPersonResponse` | `src/TwilioSdk/Models/ListUsAppToPersonResponse.cs` |
 
 ### UpdateUsAppToPerson
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateUsAppToPerson(string messagingServiceSid, string sid, string? xTwilioApiVersion, bool hasEmbeddedLinks, bool hasEmbeddedPhone, IReadOnlyList<string> messageSamples, string messageFlow, string description, bool ageGated, bool directLending, string? privacyPolicyUrl, string? termsAndConditionsUrl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `xTwilioApiVersion` — nullable, no default → **must pass explicitly**
-  - `privacyPolicyUrl` — nullable, no default → **must pass explicitly**
-  - `termsAndConditionsUrl` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateUsAppToPerson(UpdateUsAppToPersonRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `Sid`, `HasEmbeddedLinks`, `HasEmbeddedPhone`, `MessageSamples`, `MessageFlow`, `Description`, `AgeGated`, `DirectLending`
 - **Returns**: `MessagingV1ServiceUsAppToPersonResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceUsAppToPersonResponse` | `Models/AnyOf/MessagingV1ServiceUsAppToPersonResponse.cs` |
+| `UpdateUsAppToPersonRequest` | `src/TwilioSdk/Requests/MessagingV1UsAppToPerson/UpdateUsAppToPersonRequest.cs` |
+| `MessagingV1ServiceUsAppToPersonResponse` | `src/TwilioSdk/Models/AnyOf/MessagingV1ServiceUsAppToPersonResponse.cs` |
 

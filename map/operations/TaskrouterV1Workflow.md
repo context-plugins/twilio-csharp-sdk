@@ -2,7 +2,7 @@
 
 # TaskrouterV1Workflow — operations
 
-Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs` · 5 operations
+Accessor: `client.TaskrouterV1Workflow` · Source: `src/TwilioSdk/Api/TaskrouterV1Workflow.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,69 @@ Accessor: `client.TaskrouterV1Workflow` · Source: `Api/TaskrouterV1Workflow.cs`
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateWorkflow(string workspaceSid, string friendlyName, string configuration, string? assignmentCallbackUrl, string? fallbackAssignmentCallbackUrl, int? taskReservationTimeout, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `assignmentCallbackUrl` — nullable, no default → **must pass explicitly**
-  - `fallbackAssignmentCallbackUrl` — nullable, no default → **must pass explicitly**
-  - `taskReservationTimeout` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateWorkflow(CreateWorkflowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `FriendlyName`, `Configuration`
 - **Returns**: `TaskrouterV1WorkspaceWorkflow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkflow` | `Models/TaskrouterV1WorkspaceWorkflow.cs` |
+| `CreateWorkflowRequest` | `src/TwilioSdk/Requests/TaskrouterV1Workflow/CreateWorkflowRequest.cs` |
+| `TaskrouterV1WorkspaceWorkflow` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkflow.cs` |
 
 ### DeleteWorkflow
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteWorkflow(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteWorkflow(DeleteWorkflowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteWorkflowRequest` | `src/TwilioSdk/Requests/TaskrouterV1Workflow/DeleteWorkflowRequest.cs` |
 
 ### FetchWorkflow
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkflow(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchWorkflow(FetchWorkflowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorkflow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkflow` | `Models/TaskrouterV1WorkspaceWorkflow.cs` |
+| `FetchWorkflowRequest` | `src/TwilioSdk/Requests/TaskrouterV1Workflow/FetchWorkflowRequest.cs` |
+| `TaskrouterV1WorkspaceWorkflow` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkflow.cs` |
 
 ### ListWorkflow
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListWorkflow(string workspaceSid, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListWorkflow(ListWorkflowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `FriendlyName` ← `FriendlyName`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListWorkflowResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListWorkflowResponse` | `Models/ListWorkflowResponse.cs` |
+| `ListWorkflowRequest` | `src/TwilioSdk/Requests/TaskrouterV1Workflow/ListWorkflowRequest.cs` |
+| `ListWorkflowResponse` | `src/TwilioSdk/Models/ListWorkflowResponse.cs` |
 
 ### UpdateWorkflow
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateWorkflow(string workspaceSid, string sid, string? friendlyName, string? assignmentCallbackUrl, string? fallbackAssignmentCallbackUrl, string? configuration, int? taskReservationTimeout, string? reEvaluateTasks, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`friendlyName` … `reEvaluateTasks`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateWorkflow(UpdateWorkflowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorkflow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkflow` | `Models/TaskrouterV1WorkspaceWorkflow.cs` |
+| `UpdateWorkflowRequest` | `src/TwilioSdk/Requests/TaskrouterV1Workflow/UpdateWorkflowRequest.cs` |
+| `TaskrouterV1WorkspaceWorkflow` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkflow.cs` |
 

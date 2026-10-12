@@ -2,7 +2,7 @@
 
 # FlexV1InsightsQuestionnairesCategoryApi — operations
 
-Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `Api/FlexV1InsightsQuestionnairesCategoryApi.cs` · 4 operations
+Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `src/TwilioSdk/Api/FlexV1InsightsQuestionnairesCategoryApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,48 +10,54 @@ Accessor: `client.FlexV1InsightsQuestionnairesCategoryApi` · Source: `Api/FlexV
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInsightsQuestionnairesCategory(string? authorization, string name, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateInsightsQuestionnairesCategory(CreateInsightsQuestionnairesCategoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Name`
 - **Returns**: `FlexV1InsightsQuestionnairesCategory`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsQuestionnairesCategory` | `Models/FlexV1InsightsQuestionnairesCategory.cs` |
+| `CreateInsightsQuestionnairesCategoryRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesCategoryApi/CreateInsightsQuestionnairesCategoryRequest.cs` |
+| `FlexV1InsightsQuestionnairesCategory` | `src/TwilioSdk/Models/FlexV1InsightsQuestionnairesCategory.cs` |
 
 ### DeleteInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteInsightsQuestionnairesCategory(string categorySid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteInsightsQuestionnairesCategory(DeleteInsightsQuestionnairesCategoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CategorySid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteInsightsQuestionnairesCategoryRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesCategoryApi/DeleteInsightsQuestionnairesCategoryRequest.cs` |
 
 ### ListInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInsightsQuestionnairesCategory(long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`pageSize` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInsightsQuestionnairesCategory(ListInsightsQuestionnairesCategoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInsightsQuestionnairesCategoryResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInsightsQuestionnairesCategoryResponse` | `Models/ListInsightsQuestionnairesCategoryResponse.cs` |
+| `ListInsightsQuestionnairesCategoryRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesCategoryApi/ListInsightsQuestionnairesCategoryRequest.cs` |
+| `ListInsightsQuestionnairesCategoryResponse` | `src/TwilioSdk/Models/ListInsightsQuestionnairesCategoryResponse.cs` |
 
 ### UpdateInsightsQuestionnairesCategory
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateInsightsQuestionnairesCategory(string categorySid, string? authorization, string name, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateInsightsQuestionnairesCategory(UpdateInsightsQuestionnairesCategoryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CategorySid`, `Name`
 - **Returns**: `FlexV1InsightsQuestionnairesCategory`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsQuestionnairesCategory` | `Models/FlexV1InsightsQuestionnairesCategory.cs` |
+| `UpdateInsightsQuestionnairesCategoryRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesCategoryApi/UpdateInsightsQuestionnairesCategoryRequest.cs` |
+| `FlexV1InsightsQuestionnairesCategory` | `src/TwilioSdk/Models/FlexV1InsightsQuestionnairesCategory.cs` |
 

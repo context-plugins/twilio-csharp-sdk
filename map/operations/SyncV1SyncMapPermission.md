@@ -2,7 +2,7 @@
 
 # SyncV1SyncMapPermission — operations
 
-Accessor: `client.SyncV1SyncMapPermission` · Source: `Api/SyncV1SyncMapPermission.cs` · 4 operations
+Accessor: `client.SyncV1SyncMapPermission` · Source: `src/TwilioSdk/Api/SyncV1SyncMapPermission.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.SyncV1SyncMapPermission` · Source: `Api/SyncV1SyncMapPermissi
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSyncMapPermission(string serviceSid, string mapSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSyncMapPermission(DeleteSyncMapPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Identity`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSyncMapPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapPermission/DeleteSyncMapPermissionRequest.cs` |
 
 ### FetchSyncMapPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSyncMapPermission(string serviceSid, string mapSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSyncMapPermission(FetchSyncMapPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Identity`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapPermission`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncMapSyncMapPermission` | `Models/SyncV1ServiceSyncMapSyncMapPermission.cs` |
+| `FetchSyncMapPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapPermission/FetchSyncMapPermissionRequest.cs` |
+| `SyncV1ServiceSyncMapSyncMapPermission` | `src/TwilioSdk/Models/SyncV1ServiceSyncMapSyncMapPermission.cs` |
 
 ### ListSyncMapPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSyncMapPermission(string serviceSid, string mapSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSyncMapPermission(ListSyncMapPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSyncMapPermissionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSyncMapPermissionResponse` | `Models/ListSyncMapPermissionResponse.cs` |
+| `ListSyncMapPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapPermission/ListSyncMapPermissionRequest.cs` |
+| `ListSyncMapPermissionResponse` | `src/TwilioSdk/Models/ListSyncMapPermissionResponse.cs` |
 
 ### UpdateSyncMapPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSyncMapPermission(string serviceSid, string mapSid, string identity, bool read, bool write, bool manage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateSyncMapPermission(UpdateSyncMapPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Identity`, `Read`, `Write`, `Manage`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapPermission`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncMapSyncMapPermission` | `Models/SyncV1ServiceSyncMapSyncMapPermission.cs` |
+| `UpdateSyncMapPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapPermission/UpdateSyncMapPermissionRequest.cs` |
+| `SyncV1ServiceSyncMapSyncMapPermission` | `src/TwilioSdk/Models/SyncV1ServiceSyncMapSyncMapPermission.cs` |
 

@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkflowRealTimeStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkflowRealTimeStatistics` · Source: `Api/TaskrouterV1WorkflowRealTimeStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkflowRealTimeStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkflowRealTimeStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkflowRealTimeStatistics` · Source: `Api/Taskro
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkflowRealTimeStatistics(string workspaceSid, string workflowSid, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `taskChannel` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `TaskChannel` ← `taskChannel`
+- **Signature**: `FetchWorkflowRealTimeStatistics(FetchWorkflowRealTimeStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkflowSid`
+- **Query params (wire ← C#)**: `TaskChannel` ← `TaskChannel`
 - **Returns**: `TaskrouterV1WorkspaceWorkflowWorkflowRealTimeStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkflowWorkflowRealTimeStatistics` | `Models/TaskrouterV1WorkspaceWorkflowWorkflowRealTimeStatistics.cs` |
+| `FetchWorkflowRealTimeStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkflowRealTimeStatistics/FetchWorkflowRealTimeStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkflowWorkflowRealTimeStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkflowWorkflowRealTimeStatistics.cs` |
 

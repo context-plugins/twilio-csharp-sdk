@@ -2,7 +2,7 @@
 
 # InsightsV1CallSummariesApi — operations
 
-Accessor: `client.InsightsV1CallSummariesApi` · Source: `Api/InsightsV1CallSummariesApi.cs` · 1 operation
+Accessor: `client.InsightsV1CallSummariesApi` · Source: `src/TwilioSdk/Api/InsightsV1CallSummariesApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,16 +10,16 @@ Accessor: `client.InsightsV1CallSummariesApi` · Source: `Api/InsightsV1CallSumm
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCallSummaries(string? from, string? to, string? fromCarrier, string? toCarrier, string? fromCountryCode, string? toCountryCode, bool? verifiedCaller, bool? hasTag, string? startTime, string? endTime, string? callType, string? callState, string? direction, CallSummariesEnumProcessingStateRequest? processingState, CallSummariesEnumSortBy? sortBy, string? subaccount, bool? abnormalSession, CallSummariesEnumAnsweredBy? answeredBy, string? answeredByAnnotation, string? connectivityIssueAnnotation, string? qualityIssueAnnotation, bool? spamAnnotation, string? callScoreAnnotation, bool? brandedEnabled, bool? voiceIntegrityEnabled, string? brandedBundleSid, bool? brandedLogo, string? brandedType, string? brandedUseCase, string? brandedCallReason, string? voiceIntegrityBundleSid, string? voiceIntegrityUseCase, string? businessProfileIdentity, string? businessProfileIndustry, string? businessProfileBundleSid, string? businessProfileType, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 39 params (`from` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `From` ← `from`, `To` ← `to`, `FromCarrier` ← `fromCarrier`, `ToCarrier` ← `toCarrier`, `FromCountryCode` ← `fromCountryCode`, `ToCountryCode` ← `toCountryCode`, `VerifiedCaller` ← `verifiedCaller`, `HasTag` ← `hasTag`, `StartTime` ← `startTime`, `EndTime` ← `endTime`, `CallType` ← `callType`, `CallState` ← `callState`, `Direction` ← `direction`, `ProcessingState` ← `processingState`, `SortBy` ← `sortBy`, `Subaccount` ← `subaccount`, `AbnormalSession` ← `abnormalSession`, `AnsweredBy` ← `answeredBy`, `AnsweredByAnnotation` ← `answeredByAnnotation`, `ConnectivityIssueAnnotation` ← `connectivityIssueAnnotation`, `QualityIssueAnnotation` ← `qualityIssueAnnotation`, `SpamAnnotation` ← `spamAnnotation`, `CallScoreAnnotation` ← `callScoreAnnotation`, `BrandedEnabled` ← `brandedEnabled`, `VoiceIntegrityEnabled` ← `voiceIntegrityEnabled`, `BrandedBundleSid` ← `brandedBundleSid`, `BrandedLogo` ← `brandedLogo`, `BrandedType` ← `brandedType`, `BrandedUseCase` ← `brandedUseCase`, `BrandedCallReason` ← `brandedCallReason`, `VoiceIntegrityBundleSid` ← `voiceIntegrityBundleSid`, `VoiceIntegrityUseCase` ← `voiceIntegrityUseCase`, `BusinessProfileIdentity` ← `businessProfileIdentity`, `BusinessProfileIndustry` ← `businessProfileIndustry`, `BusinessProfileBundleSid` ← `businessProfileBundleSid`, `BusinessProfileType` ← `businessProfileType`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCallSummaries(ListCallSummariesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `From` ← `From`, `To` ← `To`, `FromCarrier` ← `FromCarrier`, `ToCarrier` ← `ToCarrier`, `FromCountryCode` ← `FromCountryCode`, `ToCountryCode` ← `ToCountryCode`, `VerifiedCaller` ← `VerifiedCaller`, `HasTag` ← `HasTag`, `StartTime` ← `StartTime`, `EndTime` ← `EndTime`, `CallType` ← `CallType`, `CallState` ← `CallState`, `Direction` ← `Direction`, `ProcessingState` ← `ProcessingState`, `SortBy` ← `SortBy`, `Subaccount` ← `Subaccount`, `AbnormalSession` ← `AbnormalSession`, `AnsweredBy` ← `AnsweredBy`, `AnsweredByAnnotation` ← `AnsweredByAnnotation`, `ConnectivityIssueAnnotation` ← `ConnectivityIssueAnnotation`, `QualityIssueAnnotation` ← `QualityIssueAnnotation`, `SpamAnnotation` ← `SpamAnnotation`, `CallScoreAnnotation` ← `CallScoreAnnotation`, `BrandedEnabled` ← `BrandedEnabled`, `VoiceIntegrityEnabled` ← `VoiceIntegrityEnabled`, `BrandedBundleSid` ← `BrandedBundleSid`, `BrandedLogo` ← `BrandedLogo`, `BrandedType` ← `BrandedType`, `BrandedUseCase` ← `BrandedUseCase`, `BrandedCallReason` ← `BrandedCallReason`, `VoiceIntegrityBundleSid` ← `VoiceIntegrityBundleSid`, `VoiceIntegrityUseCase` ← `VoiceIntegrityUseCase`, `BusinessProfileIdentity` ← `BusinessProfileIdentity`, `BusinessProfileIndustry` ← `BusinessProfileIndustry`, `BusinessProfileBundleSid` ← `BusinessProfileBundleSid`, `BusinessProfileType` ← `BusinessProfileType`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCallSummariesResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CallSummariesEnumProcessingStateRequest` | `Models/Enums/CallSummariesEnumProcessingStateRequest.cs` |
-| `CallSummariesEnumSortBy` | `Models/Enums/CallSummariesEnumSortBy.cs` |
-| `CallSummariesEnumAnsweredBy` | `Models/Enums/CallSummariesEnumAnsweredBy.cs` |
-| `ListCallSummariesResponse` | `Models/ListCallSummariesResponse.cs` |
+| `ListCallSummariesRequest` | `src/TwilioSdk/Requests/InsightsV1CallSummariesApi/ListCallSummariesRequest.cs` |
+| `CallSummariesEnumProcessingStateRequest` | `src/TwilioSdk/Models/Enums/CallSummariesEnumProcessingStateRequest.cs` |
+| `CallSummariesEnumSortBy` | `src/TwilioSdk/Models/Enums/CallSummariesEnumSortBy.cs` |
+| `CallSummariesEnumAnsweredBy` | `src/TwilioSdk/Models/Enums/CallSummariesEnumAnsweredBy.cs` |
+| `ListCallSummariesResponse` | `src/TwilioSdk/Models/ListCallSummariesResponse.cs` |
 

@@ -2,7 +2,7 @@
 
 # InsightsV1ConferenceParticipant — operations
 
-Accessor: `client.InsightsV1ConferenceParticipant` · Source: `Api/InsightsV1ConferenceParticipant.cs` · 2 operations
+Accessor: `client.InsightsV1ConferenceParticipant` · Source: `src/TwilioSdk/Api/InsightsV1ConferenceParticipant.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,28 +10,29 @@ Accessor: `client.InsightsV1ConferenceParticipant` · Source: `Api/InsightsV1Con
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConferenceParticipant(string conferenceSid, string participantSid, string? events, string? metrics, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `events` — nullable, no default → **must pass explicitly**
-  - `metrics` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `Events` ← `events`, `Metrics` ← `metrics`
+- **Signature**: `FetchConferenceParticipant(FetchConferenceParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConferenceSid`, `ParticipantSid`
+- **Query params (wire ← C#)**: `Events` ← `Events`, `Metrics` ← `Metrics`
 - **Returns**: `InsightsV1ConferenceConferenceParticipant`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV1ConferenceConferenceParticipant` | `Models/InsightsV1ConferenceConferenceParticipant.cs` |
+| `FetchConferenceParticipantRequest` | `src/TwilioSdk/Requests/InsightsV1ConferenceParticipant/FetchConferenceParticipantRequest.cs` |
+| `InsightsV1ConferenceConferenceParticipant` | `src/TwilioSdk/Models/InsightsV1ConferenceConferenceParticipant.cs` |
 
 ### ListConferenceParticipant
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConferenceParticipant(string conferenceSid, string? participantSid, string? label, string? events, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`participantSid` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `ParticipantSid` ← `participantSid`, `Label` ← `label`, `Events` ← `events`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConferenceParticipant(ListConferenceParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConferenceSid`
+- **Query params (wire ← C#)**: `ParticipantSid` ← `ParticipantSid`, `Label` ← `Label`, `Events` ← `Events`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConferenceParticipantResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConferenceParticipantResponse` | `Models/ListConferenceParticipantResponse.cs` |
+| `ListConferenceParticipantRequest` | `src/TwilioSdk/Requests/InsightsV1ConferenceParticipant/ListConferenceParticipantRequest.cs` |
+| `ListConferenceParticipantResponse` | `src/TwilioSdk/Models/ListConferenceParticipantResponse.cs` |
 

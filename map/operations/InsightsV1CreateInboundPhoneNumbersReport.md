@@ -2,7 +2,7 @@
 
 # InsightsV1CreateInboundPhoneNumbersReport — operations
 
-Accessor: `client.InsightsV1CreateInboundPhoneNumbersReport` · Source: `Api/InsightsV1CreateInboundPhoneNumbersReport.cs` · 1 operation
+Accessor: `client.InsightsV1CreateInboundPhoneNumbersReport` · Source: `src/TwilioSdk/Api/InsightsV1CreateInboundPhoneNumbersReport.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,13 @@ Accessor: `client.InsightsV1CreateInboundPhoneNumbersReport` · Source: `Api/Ins
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInboundPhoneNumbersReport(InsightsV2CreatePhoneNumbersReportRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateInboundPhoneNumbersReport(CreateInboundPhoneNumbersReportRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `InsightsV2CreateReportResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV2CreatePhoneNumbersReportRequest` | `Models/InsightsV2CreatePhoneNumbersReportRequest.cs` |
-| `InsightsV2CreateReportResponse` | `Models/InsightsV2CreateReportResponse.cs` |
+| `CreateInboundPhoneNumbersReportRequest` | `src/TwilioSdk/Requests/InsightsV1CreateInboundPhoneNumbersReport/CreateInboundPhoneNumbersReportRequest.cs` |
+| `InsightsV2CreatePhoneNumbersReportRequest` | `src/TwilioSdk/Models/InsightsV2CreatePhoneNumbersReportRequest.cs` |
+| `InsightsV2CreateReportResponse` | `src/TwilioSdk/Models/InsightsV2CreateReportResponse.cs` |
 

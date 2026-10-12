@@ -2,7 +2,7 @@
 
 # NumbersV2SupportingDocument — operations
 
-Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2SupportingDocument.cs` · 5 operations
+Accessor: `client.NumbersV2SupportingDocument` · Source: `src/TwilioSdk/Api/NumbersV2SupportingDocument.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,62 +10,68 @@ Accessor: `client.NumbersV2SupportingDocument` · Source: `Api/NumbersV2Supporti
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSupportingDocument(string friendlyName, string type, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateSupportingDocument(CreateSupportingDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `Type`
 - **Returns**: `NumbersV2RegulatoryComplianceSupportingDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceSupportingDocument` | `Models/NumbersV2RegulatoryComplianceSupportingDocument.cs` |
+| `CreateSupportingDocumentRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocument/CreateSupportingDocumentRequest.cs` |
+| `NumbersV2RegulatoryComplianceSupportingDocument` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceSupportingDocument.cs` |
 
 ### DeleteSupportingDocument
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSupportingDocument(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSupportingDocument(DeleteSupportingDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSupportingDocumentRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocument/DeleteSupportingDocumentRequest.cs` |
 
 ### FetchSupportingDocument
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSupportingDocument(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSupportingDocument(FetchSupportingDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `NumbersV2RegulatoryComplianceSupportingDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceSupportingDocument` | `Models/NumbersV2RegulatoryComplianceSupportingDocument.cs` |
+| `FetchSupportingDocumentRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocument/FetchSupportingDocumentRequest.cs` |
+| `NumbersV2RegulatoryComplianceSupportingDocument` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceSupportingDocument.cs` |
 
 ### ListSupportingDocument
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSupportingDocument(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSupportingDocument(ListSupportingDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSupportingDocumentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSupportingDocumentResponse` | `Models/ListSupportingDocumentResponse.cs` |
+| `ListSupportingDocumentRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocument/ListSupportingDocumentRequest.cs` |
+| `ListSupportingDocumentResponse` | `src/TwilioSdk/Models/ListSupportingDocumentResponse.cs` |
 
 ### UpdateSupportingDocument
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSupportingDocument(string sid, string? friendlyName, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateSupportingDocument(UpdateSupportingDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `NumbersV2RegulatoryComplianceSupportingDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceSupportingDocument` | `Models/NumbersV2RegulatoryComplianceSupportingDocument.cs` |
+| `UpdateSupportingDocumentRequest` | `src/TwilioSdk/Requests/NumbersV2SupportingDocument/UpdateSupportingDocumentRequest.cs` |
+| `NumbersV2RegulatoryComplianceSupportingDocument` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceSupportingDocument.cs` |
 

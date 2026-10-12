@@ -2,7 +2,7 @@
 
 # MessagingV1AlphaSender — operations
 
-Accessor: `client.MessagingV1AlphaSender` · Source: `Api/MessagingV1AlphaSender.cs` · 4 operations
+Accessor: `client.MessagingV1AlphaSender` · Source: `src/TwilioSdk/Api/MessagingV1AlphaSender.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.MessagingV1AlphaSender` · Source: `Api/MessagingV1AlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateAlphaSender(string serviceSid, string alphaSender, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateAlphaSender(CreateAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `AlphaSender`
 - **Returns**: `MessagingV1ServiceAlphaSender`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceAlphaSender` | `Models/MessagingV1ServiceAlphaSender.cs` |
+| `CreateAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1AlphaSender/CreateAlphaSenderRequest.cs` |
+| `MessagingV1ServiceAlphaSender` | `src/TwilioSdk/Models/MessagingV1ServiceAlphaSender.cs` |
 
 ### DeleteAlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteAlphaSender(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteAlphaSender(DeleteAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1AlphaSender/DeleteAlphaSenderRequest.cs` |
 
 ### FetchAlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchAlphaSender(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchAlphaSender(FetchAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServiceAlphaSender`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceAlphaSender` | `Models/MessagingV1ServiceAlphaSender.cs` |
+| `FetchAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1AlphaSender/FetchAlphaSenderRequest.cs` |
+| `MessagingV1ServiceAlphaSender` | `src/TwilioSdk/Models/MessagingV1ServiceAlphaSender.cs` |
 
 ### ListAlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListAlphaSender(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListAlphaSender(ListAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListAlphaSenderResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListAlphaSenderResponse` | `Models/ListAlphaSenderResponse.cs` |
+| `ListAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1AlphaSender/ListAlphaSenderRequest.cs` |
+| `ListAlphaSenderResponse` | `src/TwilioSdk/Models/ListAlphaSenderResponse.cs` |
 

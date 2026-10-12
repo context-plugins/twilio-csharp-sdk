@@ -2,7 +2,7 @@
 
 # VideoV1CompositionHookApi — operations
 
-Accessor: `client.VideoV1CompositionHookApi` · Source: `Api/VideoV1CompositionHookApi.cs` · 5 operations
+Accessor: `client.VideoV1CompositionHookApi` · Source: `src/TwilioSdk/Api/VideoV1CompositionHookApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,63 +10,72 @@ Accessor: `client.VideoV1CompositionHookApi` · Source: `Api/VideoV1CompositionH
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCompositionHook(string friendlyName, bool? enabled, object? videoLayout, IReadOnlyList<string>? audioSources, IReadOnlyList<string>? audioSourcesExcluded, string? resolution, CompositionHookEnumFormat? format, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, bool? trim, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`enabled` … `trim`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateCompositionHook(CreateCompositionHookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`
 - **Returns**: `VideoV1CompositionHook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CompositionHookEnumFormat` | `Models/Enums/CompositionHookEnumFormat.cs` |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `VideoV1CompositionHook` | `Models/VideoV1CompositionHook.cs` |
+| `CreateCompositionHookRequest` | `src/TwilioSdk/Requests/VideoV1CompositionHookApi/CreateCompositionHookRequest.cs` |
+| `CompositionHookEnumFormat` | `src/TwilioSdk/Models/Enums/CompositionHookEnumFormat.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `VideoV1CompositionHook` | `src/TwilioSdk/Models/VideoV1CompositionHook.cs` |
 
 ### DeleteCompositionHook
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteCompositionHook(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteCompositionHook(DeleteCompositionHookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteCompositionHookRequest` | `src/TwilioSdk/Requests/VideoV1CompositionHookApi/DeleteCompositionHookRequest.cs` |
 
 ### FetchCompositionHook
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCompositionHook(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCompositionHook(FetchCompositionHookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `VideoV1CompositionHook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1CompositionHook` | `Models/VideoV1CompositionHook.cs` |
+| `FetchCompositionHookRequest` | `src/TwilioSdk/Requests/VideoV1CompositionHookApi/FetchCompositionHookRequest.cs` |
+| `VideoV1CompositionHook` | `src/TwilioSdk/Models/VideoV1CompositionHook.cs` |
 
 ### ListCompositionHook
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCompositionHook(bool? enabled, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`enabled` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Enabled` ← `enabled`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCompositionHook(ListCompositionHookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Enabled` ← `Enabled`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `FriendlyName` ← `FriendlyName`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCompositionHookResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListCompositionHookResponse` | `Models/ListCompositionHookResponse.cs` |
+| `ListCompositionHookRequest` | `src/TwilioSdk/Requests/VideoV1CompositionHookApi/ListCompositionHookRequest.cs` |
+| `ListCompositionHookResponse` | `src/TwilioSdk/Models/ListCompositionHookResponse.cs` |
 
 ### UpdateCompositionHook
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateCompositionHook(string sid, string friendlyName, bool? enabled, object? videoLayout, IReadOnlyList<string>? audioSources, IReadOnlyList<string>? audioSourcesExcluded, bool? trim, CompositionHookEnumFormat? format, string? resolution, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`enabled` … `statusCallbackMethod`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateCompositionHook(UpdateCompositionHookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `FriendlyName`
 - **Returns**: `VideoV1CompositionHook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CompositionHookEnumFormat` | `Models/Enums/CompositionHookEnumFormat.cs` |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `VideoV1CompositionHook` | `Models/VideoV1CompositionHook.cs` |
+| `UpdateCompositionHookRequest` | `src/TwilioSdk/Requests/VideoV1CompositionHookApi/UpdateCompositionHookRequest.cs` |
+| `CompositionHookEnumFormat` | `src/TwilioSdk/Models/Enums/CompositionHookEnumFormat.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `VideoV1CompositionHook` | `src/TwilioSdk/Models/VideoV1CompositionHook.cs` |
 

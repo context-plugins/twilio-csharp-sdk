@@ -2,7 +2,7 @@
 
 # ProxyV1MessageInteraction — operations
 
-Accessor: `client.ProxyV1MessageInteraction` · Source: `Api/ProxyV1MessageInteraction.cs` · 3 operations
+Accessor: `client.ProxyV1MessageInteraction` · Source: `src/TwilioSdk/Api/ProxyV1MessageInteraction.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,41 +10,42 @@ Accessor: `client.ProxyV1MessageInteraction` · Source: `Api/ProxyV1MessageInter
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateMessageInteraction(string serviceSid, string sessionSid, string participantSid, string? body, IReadOnlyList<string>? mediaUrl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
-  - `mediaUrl` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateMessageInteraction(CreateMessageInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `SessionSid`, `ParticipantSid`
 - **Returns**: `ProxyV1ServiceSessionParticipantMessageInteraction`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ProxyV1ServiceSessionParticipantMessageInteraction` | `Models/ProxyV1ServiceSessionParticipantMessageInteraction.cs` |
+| `CreateMessageInteractionRequest` | `src/TwilioSdk/Requests/ProxyV1MessageInteraction/CreateMessageInteractionRequest.cs` |
+| `ProxyV1ServiceSessionParticipantMessageInteraction` | `src/TwilioSdk/Models/ProxyV1ServiceSessionParticipantMessageInteraction.cs` |
 
 ### FetchMessageInteraction
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchMessageInteraction(string serviceSid, string sessionSid, string participantSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchMessageInteraction(FetchMessageInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `SessionSid`, `ParticipantSid`, `Sid`
 - **Returns**: `ProxyV1ServiceSessionParticipantMessageInteraction`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ProxyV1ServiceSessionParticipantMessageInteraction` | `Models/ProxyV1ServiceSessionParticipantMessageInteraction.cs` |
+| `FetchMessageInteractionRequest` | `src/TwilioSdk/Requests/ProxyV1MessageInteraction/FetchMessageInteractionRequest.cs` |
+| `ProxyV1ServiceSessionParticipantMessageInteraction` | `src/TwilioSdk/Models/ProxyV1ServiceSessionParticipantMessageInteraction.cs` |
 
 ### ListMessageInteraction
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListMessageInteraction(string serviceSid, string sessionSid, string participantSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListMessageInteraction(ListMessageInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `SessionSid`, `ParticipantSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListMessageInteractionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListMessageInteractionResponse` | `Models/ListMessageInteractionResponse.cs` |
+| `ListMessageInteractionRequest` | `src/TwilioSdk/Requests/ProxyV1MessageInteraction/ListMessageInteractionRequest.cs` |
+| `ListMessageInteractionResponse` | `src/TwilioSdk/Models/ListMessageInteractionResponse.cs` |
 

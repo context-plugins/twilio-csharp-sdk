@@ -2,54 +2,61 @@
 
 # Api20100401ConnectApp — operations
 
-Accessor: `client.Api20100401ConnectApp` · Source: `Api/Api20100401ConnectApp.cs` · 4 operations
+Accessor: `client.Api20100401ConnectApp` · Source: `src/TwilioSdk/Api/Api20100401ConnectApp.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteConnectApp
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteConnectApp(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteConnectApp(DeleteConnectAppRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteConnectAppRequest` | `src/TwilioSdk/Requests/Api20100401ConnectApp/DeleteConnectAppRequest.cs` |
 
 ### FetchConnectApp
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConnectApp(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConnectApp(FetchConnectAppRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountConnectApp`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountConnectApp` | `Models/ApiV2010AccountConnectApp.cs` |
+| `FetchConnectAppRequest` | `src/TwilioSdk/Requests/Api20100401ConnectApp/FetchConnectAppRequest.cs` |
+| `ApiV2010AccountConnectApp` | `src/TwilioSdk/Models/ApiV2010AccountConnectApp.cs` |
 
 ### ListConnectApp
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConnectApp(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConnectApp(ListConnectAppRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConnectAppResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConnectAppResponse` | `Models/ListConnectAppResponse.cs` |
+| `ListConnectAppRequest` | `src/TwilioSdk/Requests/Api20100401ConnectApp/ListConnectAppRequest.cs` |
+| `ListConnectAppResponse` | `src/TwilioSdk/Models/ListConnectAppResponse.cs` |
 
 ### UpdateConnectApp
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConnectApp(string accountSid, string sid, string? authorizeRedirectUrl, string? companyName, DeauthorizeCallbackMethod1? deauthorizeCallbackMethod, string? deauthorizeCallbackUrl, string? description, string? friendlyName, string? homepageUrl, IReadOnlyList<ConnectAppEnumPermission>? permissions, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`authorizeRedirectUrl` … `permissions`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateConnectApp(UpdateConnectAppRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountConnectApp`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `DeauthorizeCallbackMethod1` | `Models/Enums/DeauthorizeCallbackMethod1.cs` |
-| `ConnectAppEnumPermission` | `Models/Enums/ConnectAppEnumPermission.cs` |
-| `ApiV2010AccountConnectApp` | `Models/ApiV2010AccountConnectApp.cs` |
+| `UpdateConnectAppRequest` | `src/TwilioSdk/Requests/Api20100401ConnectApp/UpdateConnectAppRequest.cs` |
+| `DeauthorizeCallbackMethod1` | `src/TwilioSdk/Models/Enums/DeauthorizeCallbackMethod1.cs` |
+| `ConnectAppEnumPermission` | `src/TwilioSdk/Models/Enums/ConnectAppEnumPermission.cs` |
+| `ApiV2010AccountConnectApp` | `src/TwilioSdk/Models/ApiV2010AccountConnectApp.cs` |
 

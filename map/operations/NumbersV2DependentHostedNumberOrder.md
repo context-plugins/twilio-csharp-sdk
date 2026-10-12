@@ -2,7 +2,7 @@
 
 # NumbersV2DependentHostedNumberOrder — operations
 
-Accessor: `client.NumbersV2DependentHostedNumberOrder` · Source: `Api/NumbersV2DependentHostedNumberOrder.cs` · 1 operation
+Accessor: `client.NumbersV2DependentHostedNumberOrder` · Source: `src/TwilioSdk/Api/NumbersV2DependentHostedNumberOrder.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,14 +10,15 @@ Accessor: `client.NumbersV2DependentHostedNumberOrder` · Source: `Api/NumbersV2
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListDependentHostedNumberOrder(string signingDocumentSid, DependentHostedNumberOrderEnumStatus? status, string? phoneNumber, string? incomingPhoneNumberSid, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Status` ← `status`, `PhoneNumber` ← `phoneNumber`, `IncomingPhoneNumberSid` ← `incomingPhoneNumberSid`, `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListDependentHostedNumberOrder(ListDependentHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `SigningDocumentSid`
+- **Query params (wire ← C#)**: `Status` ← `Status`, `PhoneNumber` ← `PhoneNumber`, `IncomingPhoneNumberSid` ← `IncomingPhoneNumberSid`, `FriendlyName` ← `FriendlyName`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListDependentHostedNumberOrderResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `DependentHostedNumberOrderEnumStatus` | `Models/Enums/DependentHostedNumberOrderEnumStatus.cs` |
-| `ListDependentHostedNumberOrderResponse` | `Models/ListDependentHostedNumberOrderResponse.cs` |
+| `ListDependentHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2DependentHostedNumberOrder/ListDependentHostedNumberOrderRequest.cs` |
+| `DependentHostedNumberOrderEnumStatus` | `src/TwilioSdk/Models/Enums/DependentHostedNumberOrderEnumStatus.cs` |
+| `ListDependentHostedNumberOrderResponse` | `src/TwilioSdk/Models/ListDependentHostedNumberOrderResponse.cs` |
 

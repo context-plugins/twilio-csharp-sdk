@@ -2,7 +2,7 @@
 
 # ConversationsV1Webhook — operations
 
-Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook.cs` · 14 operations
+Accessor: `client.ConversationsV1Webhook` · Source: `src/TwilioSdk/Api/ConversationsV1Webhook.cs` · 14 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,180 +10,199 @@ Accessor: `client.ConversationsV1Webhook` · Source: `Api/ConversationsV1Webhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateConversationScopedWebhook(string conversationSid, ConversationScopedWebhookEnumTarget target, string? configurationUrl, ConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, int? configurationReplayAfter, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`configurationUrl` … `configurationReplayAfter`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateConversationScopedWebhook(CreateConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `Target`
 - **Returns**: `ConversationsV1ConversationConversationScopedWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationScopedWebhookEnumTarget` | `Models/Enums/ConversationScopedWebhookEnumTarget.cs` |
-| `ConversationScopedWebhookEnumMethod` | `Models/Enums/ConversationScopedWebhookEnumMethod.cs` |
-| `ConversationsV1ConversationConversationScopedWebhook` | `Models/ConversationsV1ConversationConversationScopedWebhook.cs` |
+| `CreateConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/CreateConversationScopedWebhookRequest.cs` |
+| `ConversationScopedWebhookEnumTarget` | `src/TwilioSdk/Models/Enums/ConversationScopedWebhookEnumTarget.cs` |
+| `ConversationScopedWebhookEnumMethod` | `src/TwilioSdk/Models/Enums/ConversationScopedWebhookEnumMethod.cs` |
+| `ConversationsV1ConversationConversationScopedWebhook` | `src/TwilioSdk/Models/ConversationsV1ConversationConversationScopedWebhook.cs` |
 
 ### CreateServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, ServiceConversationScopedWebhookEnumTarget target, string? configurationUrl, ServiceConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, int? configurationReplayAfter, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`configurationUrl` … `configurationReplayAfter`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateServiceConversationScopedWebhook(CreateServiceConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`, `Target`
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceConversationScopedWebhookEnumTarget` | `Models/Enums/ServiceConversationScopedWebhookEnumTarget.cs` |
-| `ServiceConversationScopedWebhookEnumMethod` | `Models/Enums/ServiceConversationScopedWebhookEnumMethod.cs` |
-| `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook` | `Models/ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook.cs` |
+| `CreateServiceConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/CreateServiceConversationScopedWebhookRequest.cs` |
+| `ServiceConversationScopedWebhookEnumTarget` | `src/TwilioSdk/Models/Enums/ServiceConversationScopedWebhookEnumTarget.cs` |
+| `ServiceConversationScopedWebhookEnumMethod` | `src/TwilioSdk/Models/Enums/ServiceConversationScopedWebhookEnumMethod.cs` |
+| `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook.cs` |
 
 ### DeleteConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteConversationScopedWebhook(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteConversationScopedWebhook(DeleteConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/DeleteConversationScopedWebhookRequest.cs` |
 
 ### DeleteServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteServiceConversationScopedWebhook(DeleteServiceConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteServiceConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/DeleteServiceConversationScopedWebhookRequest.cs` |
 
 ### FetchConfigurationWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConfigurationWebhook(RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConfigurationWebhook(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV1ConfigurationConfigurationWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ConfigurationConfigurationWebhook` | `Models/ConversationsV1ConfigurationConfigurationWebhook.cs` |
+| `ConversationsV1ConfigurationConfigurationWebhook` | `src/TwilioSdk/Models/ConversationsV1ConfigurationConfigurationWebhook.cs` |
 
 ### FetchConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConversationScopedWebhook(string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConversationScopedWebhook(FetchConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `Sid`
 - **Returns**: `ConversationsV1ConversationConversationScopedWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ConversationConversationScopedWebhook` | `Models/ConversationsV1ConversationConversationScopedWebhook.cs` |
+| `FetchConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/FetchConversationScopedWebhookRequest.cs` |
+| `ConversationsV1ConversationConversationScopedWebhook` | `src/TwilioSdk/Models/ConversationsV1ConversationConversationScopedWebhook.cs` |
 
 ### FetchServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceConversationScopedWebhook(FetchServiceConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`, `Sid`
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook` | `Models/ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook.cs` |
+| `FetchServiceConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/FetchServiceConversationScopedWebhookRequest.cs` |
+| `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook.cs` |
 
 ### FetchServiceWebhookConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceWebhookConfiguration(string chatServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceWebhookConfiguration(FetchServiceWebhookConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration` | `Models/ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration.cs` |
+| `FetchServiceWebhookConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/FetchServiceWebhookConfigurationRequest.cs` |
+| `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration.cs` |
 
 ### ListConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConversationScopedWebhook(string conversationSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConversationScopedWebhook(ListConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConversationScopedWebhookResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConversationScopedWebhookResponse` | `Models/ListConversationScopedWebhookResponse.cs` |
+| `ListConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/ListConversationScopedWebhookRequest.cs` |
+| `ListConversationScopedWebhookResponse` | `src/TwilioSdk/Models/ListConversationScopedWebhookResponse.cs` |
 
 ### ListServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListServiceConversationScopedWebhook(ListServiceConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceConversationScopedWebhookResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceConversationScopedWebhookResponse` | `Models/ListServiceConversationScopedWebhookResponse.cs` |
+| `ListServiceConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/ListServiceConversationScopedWebhookRequest.cs` |
+| `ListServiceConversationScopedWebhookResponse` | `src/TwilioSdk/Models/ListServiceConversationScopedWebhookResponse.cs` |
 
 ### UpdateConfigurationWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConfigurationWebhook(string? method, IReadOnlyList<string>? filters, string? preWebhookUrl, string? postWebhookUrl, ConfigurationWebhookEnumTarget? target, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`method` … `target`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateConfigurationWebhook(UpdateConfigurationWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV1ConfigurationConfigurationWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConfigurationWebhookEnumTarget` | `Models/Enums/ConfigurationWebhookEnumTarget.cs` |
-| `ConversationsV1ConfigurationConfigurationWebhook` | `Models/ConversationsV1ConfigurationConfigurationWebhook.cs` |
+| `UpdateConfigurationWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/UpdateConfigurationWebhookRequest.cs` |
+| `ConfigurationWebhookEnumTarget` | `src/TwilioSdk/Models/Enums/ConfigurationWebhookEnumTarget.cs` |
+| `ConversationsV1ConfigurationConfigurationWebhook` | `src/TwilioSdk/Models/ConversationsV1ConfigurationConfigurationWebhook.cs` |
 
 ### UpdateConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConversationScopedWebhook(string conversationSid, string sid, string? configurationUrl, ConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`configurationUrl` … `configurationFlowSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateConversationScopedWebhook(UpdateConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `Sid`
 - **Returns**: `ConversationsV1ConversationConversationScopedWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationScopedWebhookEnumMethod` | `Models/Enums/ConversationScopedWebhookEnumMethod.cs` |
-| `ConversationsV1ConversationConversationScopedWebhook` | `Models/ConversationsV1ConversationConversationScopedWebhook.cs` |
+| `UpdateConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/UpdateConversationScopedWebhookRequest.cs` |
+| `ConversationScopedWebhookEnumMethod` | `src/TwilioSdk/Models/Enums/ConversationScopedWebhookEnumMethod.cs` |
+| `ConversationsV1ConversationConversationScopedWebhook` | `src/TwilioSdk/Models/ConversationsV1ConversationConversationScopedWebhook.cs` |
 
 ### UpdateServiceConversationScopedWebhook
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateServiceConversationScopedWebhook(string chatServiceSid, string conversationSid, string sid, string? configurationUrl, ServiceConversationScopedWebhookEnumMethod? configurationMethod, IReadOnlyList<string>? configurationFilters, IReadOnlyList<string>? configurationTriggers, string? configurationFlowSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`configurationUrl` … `configurationFlowSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateServiceConversationScopedWebhook(UpdateServiceConversationScopedWebhookRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`, `Sid`
 - **Returns**: `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceConversationScopedWebhookEnumMethod` | `Models/Enums/ServiceConversationScopedWebhookEnumMethod.cs` |
-| `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook` | `Models/ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook.cs` |
+| `UpdateServiceConversationScopedWebhookRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/UpdateServiceConversationScopedWebhookRequest.cs` |
+| `ServiceConversationScopedWebhookEnumMethod` | `src/TwilioSdk/Models/Enums/ServiceConversationScopedWebhookEnumMethod.cs` |
+| `ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConversationServiceConversationScopedWebhook.cs` |
 
 ### UpdateServiceWebhookConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateServiceWebhookConfiguration(string chatServiceSid, string? preWebhookUrl, string? postWebhookUrl, IReadOnlyList<string>? filters, string? method, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`preWebhookUrl` … `method`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateServiceWebhookConfiguration(UpdateServiceWebhookConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration` | `Models/ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration.cs` |
+| `UpdateServiceWebhookConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV1Webhook/UpdateServiceWebhookConfigurationRequest.cs` |
+| `ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConfigurationServiceWebhookConfiguration.cs` |
 

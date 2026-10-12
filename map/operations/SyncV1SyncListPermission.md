@@ -2,7 +2,7 @@
 
 # SyncV1SyncListPermission — operations
 
-Accessor: `client.SyncV1SyncListPermission` · Source: `Api/SyncV1SyncListPermission.cs` · 4 operations
+Accessor: `client.SyncV1SyncListPermission` · Source: `src/TwilioSdk/Api/SyncV1SyncListPermission.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.SyncV1SyncListPermission` · Source: `Api/SyncV1SyncListPermis
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSyncListPermission(string serviceSid, string listSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSyncListPermission(DeleteSyncListPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `ListSid`, `Identity`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSyncListPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncListPermission/DeleteSyncListPermissionRequest.cs` |
 
 ### FetchSyncListPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSyncListPermission(string serviceSid, string listSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSyncListPermission(FetchSyncListPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `ListSid`, `Identity`
 - **Returns**: `SyncV1ServiceSyncListSyncListPermission`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncListSyncListPermission` | `Models/SyncV1ServiceSyncListSyncListPermission.cs` |
+| `FetchSyncListPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncListPermission/FetchSyncListPermissionRequest.cs` |
+| `SyncV1ServiceSyncListSyncListPermission` | `src/TwilioSdk/Models/SyncV1ServiceSyncListSyncListPermission.cs` |
 
 ### ListSyncListPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSyncListPermission(string serviceSid, string listSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSyncListPermission(ListSyncListPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `ListSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSyncListPermissionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSyncListPermissionResponse` | `Models/ListSyncListPermissionResponse.cs` |
+| `ListSyncListPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncListPermission/ListSyncListPermissionRequest.cs` |
+| `ListSyncListPermissionResponse` | `src/TwilioSdk/Models/ListSyncListPermissionResponse.cs` |
 
 ### UpdateSyncListPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSyncListPermission(string serviceSid, string listSid, string identity, bool read, bool write, bool manage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateSyncListPermission(UpdateSyncListPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `ListSid`, `Identity`, `Read`, `Write`, `Manage`
 - **Returns**: `SyncV1ServiceSyncListSyncListPermission`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncListSyncListPermission` | `Models/SyncV1ServiceSyncListSyncListPermission.cs` |
+| `UpdateSyncListPermissionRequest` | `src/TwilioSdk/Requests/SyncV1SyncListPermission/UpdateSyncListPermissionRequest.cs` |
+| `SyncV1ServiceSyncListSyncListPermission` | `src/TwilioSdk/Models/SyncV1ServiceSyncListSyncListPermission.cs` |
 

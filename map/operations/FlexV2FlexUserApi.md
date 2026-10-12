@@ -2,7 +2,7 @@
 
 # FlexV2FlexUserApi — operations
 
-Accessor: `client.FlexV2FlexUserApi` · Source: `Api/FlexV2FlexUserApi.cs` · 2 operations
+Accessor: `client.FlexV2FlexUserApi` · Source: `src/TwilioSdk/Api/FlexV2FlexUserApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,26 +10,27 @@ Accessor: `client.FlexV2FlexUserApi` · Source: `Api/FlexV2FlexUserApi.cs` · 2 
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchFlexUser(string instanceSid, string flexUserSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchFlexUser(FetchFlexUserRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InstanceSid`, `FlexUserSid`
 - **Returns**: `FlexV2FlexUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV2FlexUser` | `Models/FlexV2FlexUser.cs` |
+| `FetchFlexUserRequest` | `src/TwilioSdk/Requests/FlexV2FlexUserApi/FetchFlexUserRequest.cs` |
+| `FlexV2FlexUser` | `src/TwilioSdk/Models/FlexV2FlexUser.cs` |
 
 ### UpdateFlexUser
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateFlexUser(string instanceSid, string flexUserSid, string? email, string? userSid, string? locale, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `email` — nullable, no default → **must pass explicitly**
-  - `userSid` — nullable, no default → **must pass explicitly**
-  - `locale` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateFlexUser(UpdateFlexUserRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InstanceSid`, `FlexUserSid`
 - **Returns**: `FlexV2FlexUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV2FlexUser` | `Models/FlexV2FlexUser.cs` |
+| `UpdateFlexUserRequest` | `src/TwilioSdk/Requests/FlexV2FlexUserApi/UpdateFlexUserRequest.cs` |
+| `FlexV2FlexUser` | `src/TwilioSdk/Models/FlexV2FlexUser.cs` |
 

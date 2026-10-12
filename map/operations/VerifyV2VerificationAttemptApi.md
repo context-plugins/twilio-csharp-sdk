@@ -2,7 +2,7 @@
 
 # VerifyV2VerificationAttemptApi — operations
 
-Accessor: `client.VerifyV2VerificationAttemptApi` · Source: `Api/VerifyV2VerificationAttemptApi.cs` · 2 operations
+Accessor: `client.VerifyV2VerificationAttemptApi` · Source: `src/TwilioSdk/Api/VerifyV2VerificationAttemptApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,29 @@ Accessor: `client.VerifyV2VerificationAttemptApi` · Source: `Api/VerifyV2Verifi
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchVerificationAttempt(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchVerificationAttempt(FetchVerificationAttemptRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `VerifyV2VerificationAttempt`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2VerificationAttempt` | `Models/VerifyV2VerificationAttempt.cs` |
+| `FetchVerificationAttemptRequest` | `src/TwilioSdk/Requests/VerifyV2VerificationAttemptApi/FetchVerificationAttemptRequest.cs` |
+| `VerifyV2VerificationAttempt` | `src/TwilioSdk/Models/VerifyV2VerificationAttempt.cs` |
 
 ### ListVerificationAttempt
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListVerificationAttempt(DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? channelDataTo, string? country, VerificationAttemptEnumChannels? channel, string? verifyServiceSid, string? verificationSid, VerificationAttemptEnumConversionStatus? status, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 11 params (`dateCreatedAfter` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `ChannelData.To` ← `channelDataTo`, `Country` ← `country`, `Channel` ← `channel`, `VerifyServiceSid` ← `verifyServiceSid`, `VerificationSid` ← `verificationSid`, `Status` ← `status`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListVerificationAttempt(ListVerificationAttemptRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `ChannelData.To` ← `ChannelDataTo`, `Country` ← `Country`, `Channel` ← `Channel`, `VerifyServiceSid` ← `VerifyServiceSid`, `VerificationSid` ← `VerificationSid`, `Status` ← `Status`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListVerificationAttemptResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerificationAttemptEnumChannels` | `Models/Enums/VerificationAttemptEnumChannels.cs` |
-| `VerificationAttemptEnumConversionStatus` | `Models/Enums/VerificationAttemptEnumConversionStatus.cs` |
-| `ListVerificationAttemptResponse` | `Models/ListVerificationAttemptResponse.cs` |
+| `ListVerificationAttemptRequest` | `src/TwilioSdk/Requests/VerifyV2VerificationAttemptApi/ListVerificationAttemptRequest.cs` |
+| `VerificationAttemptEnumChannels` | `src/TwilioSdk/Models/Enums/VerificationAttemptEnumChannels.cs` |
+| `VerificationAttemptEnumConversionStatus` | `src/TwilioSdk/Models/Enums/VerificationAttemptEnumConversionStatus.cs` |
+| `ListVerificationAttemptResponse` | `src/TwilioSdk/Models/ListVerificationAttemptResponse.cs` |
 

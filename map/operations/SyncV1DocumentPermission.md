@@ -2,7 +2,7 @@
 
 # SyncV1DocumentPermission — operations
 
-Accessor: `client.SyncV1DocumentPermission` · Source: `Api/SyncV1DocumentPermission.cs` · 4 operations
+Accessor: `client.SyncV1DocumentPermission` · Source: `src/TwilioSdk/Api/SyncV1DocumentPermission.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.SyncV1DocumentPermission` · Source: `Api/SyncV1DocumentPermis
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteDocumentPermission(string serviceSid, string documentSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteDocumentPermission(DeleteDocumentPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `DocumentSid`, `Identity`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteDocumentPermissionRequest` | `src/TwilioSdk/Requests/SyncV1DocumentPermission/DeleteDocumentPermissionRequest.cs` |
 
 ### FetchDocumentPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDocumentPermission(string serviceSid, string documentSid, string identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDocumentPermission(FetchDocumentPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `DocumentSid`, `Identity`
 - **Returns**: `SyncV1ServiceDocumentDocumentPermission`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceDocumentDocumentPermission` | `Models/SyncV1ServiceDocumentDocumentPermission.cs` |
+| `FetchDocumentPermissionRequest` | `src/TwilioSdk/Requests/SyncV1DocumentPermission/FetchDocumentPermissionRequest.cs` |
+| `SyncV1ServiceDocumentDocumentPermission` | `src/TwilioSdk/Models/SyncV1ServiceDocumentDocumentPermission.cs` |
 
 ### ListDocumentPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListDocumentPermission(string serviceSid, string documentSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListDocumentPermission(ListDocumentPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `DocumentSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListDocumentPermissionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListDocumentPermissionResponse` | `Models/ListDocumentPermissionResponse.cs` |
+| `ListDocumentPermissionRequest` | `src/TwilioSdk/Requests/SyncV1DocumentPermission/ListDocumentPermissionRequest.cs` |
+| `ListDocumentPermissionResponse` | `src/TwilioSdk/Models/ListDocumentPermissionResponse.cs` |
 
 ### UpdateDocumentPermission
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateDocumentPermission(string serviceSid, string documentSid, string identity, bool read, bool write, bool manage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateDocumentPermission(UpdateDocumentPermissionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `DocumentSid`, `Identity`, `Read`, `Write`, `Manage`
 - **Returns**: `SyncV1ServiceDocumentDocumentPermission`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceDocumentDocumentPermission` | `Models/SyncV1ServiceDocumentDocumentPermission.cs` |
+| `UpdateDocumentPermissionRequest` | `src/TwilioSdk/Requests/SyncV1DocumentPermission/UpdateDocumentPermissionRequest.cs` |
+| `SyncV1ServiceDocumentDocumentPermission` | `src/TwilioSdk/Models/SyncV1ServiceDocumentDocumentPermission.cs` |
 

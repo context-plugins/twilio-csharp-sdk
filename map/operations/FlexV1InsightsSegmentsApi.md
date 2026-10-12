@@ -2,7 +2,7 @@
 
 # FlexV1InsightsSegmentsApi — operations
 
-Accessor: `client.FlexV1InsightsSegmentsApi` · Source: `Api/FlexV1InsightsSegmentsApi.cs` · 1 operation
+Accessor: `client.FlexV1InsightsSegmentsApi` · Source: `src/TwilioSdk/Api/FlexV1InsightsSegmentsApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,13 @@ Accessor: `client.FlexV1InsightsSegmentsApi` · Source: `Api/FlexV1InsightsSegme
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInsightsSegments(string? segmentId, IReadOnlyList<string>? reservationId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `ReservationId` ← `reservationId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInsightsSegments(ListInsightsSegmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `SegmentId` ← `SegmentId`, `ReservationId` ← `ReservationId`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInsightsSegmentsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInsightsSegmentsResponse` | `Models/ListInsightsSegmentsResponse.cs` |
+| `ListInsightsSegmentsRequest` | `src/TwilioSdk/Requests/FlexV1InsightsSegmentsApi/ListInsightsSegmentsRequest.cs` |
+| `ListInsightsSegmentsResponse` | `src/TwilioSdk/Models/ListInsightsSegmentsResponse.cs` |
 

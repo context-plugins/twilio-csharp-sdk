@@ -2,7 +2,7 @@
 
 # StudioV1FlowApi — operations
 
-Accessor: `client.StudioV1FlowApi` · Source: `Api/StudioV1FlowApi.cs` · 3 operations
+Accessor: `client.StudioV1FlowApi` · Source: `src/TwilioSdk/Api/StudioV1FlowApi.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,35 +10,40 @@ Accessor: `client.StudioV1FlowApi` · Source: `Api/StudioV1FlowApi.cs` · 3 oper
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteFlow(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteFlow(DeleteFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteFlowRequest` | `src/TwilioSdk/Requests/StudioV1FlowApi/DeleteFlowRequest.cs` |
 
 ### FetchFlow
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchFlow(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchFlow(FetchFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `StudioV1Flow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1Flow` | `Models/StudioV1Flow.cs` |
+| `FetchFlowRequest` | `src/TwilioSdk/Requests/StudioV1FlowApi/FetchFlowRequest.cs` |
+| `StudioV1Flow` | `src/TwilioSdk/Models/StudioV1Flow.cs` |
 
 ### ListFlow
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListFlow(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListFlow(ListFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListFlowResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListFlowResponse` | `Models/ListFlowResponse.cs` |
+| `ListFlowRequest` | `src/TwilioSdk/Requests/StudioV1FlowApi/ListFlowRequest.cs` |
+| `ListFlowResponse` | `src/TwilioSdk/Models/ListFlowResponse.cs` |
 

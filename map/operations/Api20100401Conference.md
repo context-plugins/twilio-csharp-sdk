@@ -2,48 +2,50 @@
 
 # Api20100401Conference — operations
 
-Accessor: `client.Api20100401Conference` · Source: `Api/Api20100401Conference.cs` · 3 operations
+Accessor: `client.Api20100401Conference` · Source: `src/TwilioSdk/Api/Api20100401Conference.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### FetchConference
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConference(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConference(FetchConferenceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountConference`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountConference` | `Models/ApiV2010AccountConference.cs` |
+| `FetchConferenceRequest` | `src/TwilioSdk/Requests/Api20100401Conference/FetchConferenceRequest.cs` |
+| `ApiV2010AccountConference` | `src/TwilioSdk/Models/ApiV2010AccountConference.cs` |
 
 ### ListConference
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConference(string accountSid, DateTimeOffset? dateCreated, DateTimeOffset? dateCreatedQuery, DateTimeOffset? dateCreatedQueryQuery, DateTimeOffset? dateUpdated, DateTimeOffset? dateUpdatedQuery, DateTimeOffset? dateUpdatedQueryQuery, string? friendlyName, ConferenceEnumStatus? status, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 11 params (`dateCreated` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `DateCreated` ← `dateCreated`, `DateCreated<` ← `dateCreatedQuery`, `DateCreated>` ← `dateCreatedQueryQuery`, `DateUpdated` ← `dateUpdated`, `DateUpdated<` ← `dateUpdatedQuery`, `DateUpdated>` ← `dateUpdatedQueryQuery`, `FriendlyName` ← `friendlyName`, `Status` ← `status`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConference(ListConferenceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `DateCreated` ← `DateCreated`, `DateCreated<` ← `DateCreatedQuery`, `DateCreated>` ← `DateCreatedQueryQuery`, `DateUpdated` ← `DateUpdated`, `DateUpdated<` ← `DateUpdatedQuery`, `DateUpdated>` ← `DateUpdatedQueryQuery`, `FriendlyName` ← `FriendlyName`, `Status` ← `Status`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConferenceResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConferenceEnumStatus` | `Models/Enums/ConferenceEnumStatus.cs` |
-| `ListConferenceResponse` | `Models/ListConferenceResponse.cs` |
+| `ListConferenceRequest` | `src/TwilioSdk/Requests/Api20100401Conference/ListConferenceRequest.cs` |
+| `ConferenceEnumStatus` | `src/TwilioSdk/Models/Enums/ConferenceEnumStatus.cs` |
+| `ListConferenceResponse` | `src/TwilioSdk/Models/ListConferenceResponse.cs` |
 
 ### UpdateConference
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConference(string accountSid, string sid, ConferenceEnumUpdateStatus? status, string? announceUrl, AnnounceMethod? announceMethod, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `status` — nullable, no default → **must pass explicitly**
-  - `announceUrl` — nullable, no default → **must pass explicitly**
-  - `announceMethod` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateConference(UpdateConferenceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountConference`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConferenceEnumUpdateStatus` | `Models/Enums/ConferenceEnumUpdateStatus.cs` |
-| `AnnounceMethod` | `Models/Enums/AnnounceMethod.cs` |
-| `ApiV2010AccountConference` | `Models/ApiV2010AccountConference.cs` |
+| `UpdateConferenceRequest` | `src/TwilioSdk/Requests/Api20100401Conference/UpdateConferenceRequest.cs` |
+| `ConferenceEnumUpdateStatus` | `src/TwilioSdk/Models/Enums/ConferenceEnumUpdateStatus.cs` |
+| `AnnounceMethod` | `src/TwilioSdk/Models/Enums/AnnounceMethod.cs` |
+| `ApiV2010AccountConference` | `src/TwilioSdk/Models/ApiV2010AccountConference.cs` |
 

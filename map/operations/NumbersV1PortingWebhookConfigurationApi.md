@@ -2,7 +2,7 @@
 
 # NumbersV1PortingWebhookConfigurationApi — operations
 
-Accessor: `client.NumbersV1PortingWebhookConfigurationApi` · Source: `Api/NumbersV1PortingWebhookConfigurationApi.cs` · 1 operation
+Accessor: `client.NumbersV1PortingWebhookConfigurationApi` · Source: `src/TwilioSdk/Api/NumbersV1PortingWebhookConfigurationApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,12 @@ Accessor: `client.NumbersV1PortingWebhookConfigurationApi` · Source: `Api/Numbe
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreatePortingWebhookConfiguration(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreatePortingWebhookConfiguration(CreatePortingWebhookConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `NumbersV1PortingWebhookConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1PortingWebhookConfiguration` | `Models/NumbersV1PortingWebhookConfiguration.cs` |
+| `CreatePortingWebhookConfigurationRequest` | `src/TwilioSdk/Requests/NumbersV1PortingWebhookConfigurationApi/CreatePortingWebhookConfigurationRequest.cs` |
+| `NumbersV1PortingWebhookConfiguration` | `src/TwilioSdk/Models/NumbersV1PortingWebhookConfiguration.cs` |
 

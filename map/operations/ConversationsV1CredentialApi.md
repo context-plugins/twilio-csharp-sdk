@@ -2,7 +2,7 @@
 
 # ConversationsV1CredentialApi — operations
 
-Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1CredentialApi.cs` · 5 operations
+Accessor: `client.ConversationsV1CredentialApi` · Source: `src/TwilioSdk/Api/ConversationsV1CredentialApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,63 +10,70 @@ Accessor: `client.ConversationsV1CredentialApi` · Source: `Api/ConversationsV1C
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCredential(CredentialEnumPushType type, string? friendlyName, string? certificate, string? privateKey, bool? sandbox, string? apiKey, string? secret, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`friendlyName` … `secret`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateCredential(CreateCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Type`
 - **Returns**: `ConversationsV1Credential`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CredentialEnumPushType` | `Models/Enums/CredentialEnumPushType.cs` |
-| `ConversationsV1Credential` | `Models/ConversationsV1Credential.cs` |
+| `CreateCredentialRequest` | `src/TwilioSdk/Requests/ConversationsV1CredentialApi/CreateCredentialRequest.cs` |
+| `CredentialEnumPushType` | `src/TwilioSdk/Models/Enums/CredentialEnumPushType.cs` |
+| `ConversationsV1Credential` | `src/TwilioSdk/Models/ConversationsV1Credential.cs` |
 
 ### DeleteCredential
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteCredential(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteCredential(DeleteCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteCredentialRequest` | `src/TwilioSdk/Requests/ConversationsV1CredentialApi/DeleteCredentialRequest.cs` |
 
 ### FetchCredential
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCredential(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCredential(FetchCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1Credential`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1Credential` | `Models/ConversationsV1Credential.cs` |
+| `FetchCredentialRequest` | `src/TwilioSdk/Requests/ConversationsV1CredentialApi/FetchCredentialRequest.cs` |
+| `ConversationsV1Credential` | `src/TwilioSdk/Models/ConversationsV1Credential.cs` |
 
 ### ListCredential
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCredential(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCredential(ListCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCredentialResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListCredentialResponse` | `Models/ListCredentialResponse.cs` |
+| `ListCredentialRequest` | `src/TwilioSdk/Requests/ConversationsV1CredentialApi/ListCredentialRequest.cs` |
+| `ListCredentialResponse` | `src/TwilioSdk/Models/ListCredentialResponse.cs` |
 
 ### UpdateCredential
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateCredential(string sid, CredentialEnumPushType? type, string? friendlyName, string? certificate, string? privateKey, bool? sandbox, string? apiKey, string? secret, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`type` … `secret`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateCredential(UpdateCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1Credential`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CredentialEnumPushType` | `Models/Enums/CredentialEnumPushType.cs` |
-| `ConversationsV1Credential` | `Models/ConversationsV1Credential.cs` |
+| `UpdateCredentialRequest` | `src/TwilioSdk/Requests/ConversationsV1CredentialApi/UpdateCredentialRequest.cs` |
+| `CredentialEnumPushType` | `src/TwilioSdk/Models/Enums/CredentialEnumPushType.cs` |
+| `ConversationsV1Credential` | `src/TwilioSdk/Models/ConversationsV1Credential.cs` |
 

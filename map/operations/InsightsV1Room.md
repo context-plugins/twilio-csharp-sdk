@@ -2,7 +2,7 @@
 
 # InsightsV1Room — operations
 
-Accessor: `client.InsightsV1Room` · Source: `Api/InsightsV1Room.cs` · 2 operations
+Accessor: `client.InsightsV1Room` · Source: `src/TwilioSdk/Api/InsightsV1Room.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,29 @@ Accessor: `client.InsightsV1Room` · Source: `Api/InsightsV1Room.cs` · 2 operat
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchVideoRoomSummary(string roomSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchVideoRoomSummary(FetchVideoRoomSummaryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`
 - **Returns**: `InsightsV1VideoRoomSummary`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV1VideoRoomSummary` | `Models/InsightsV1VideoRoomSummary.cs` |
+| `FetchVideoRoomSummaryRequest` | `src/TwilioSdk/Requests/InsightsV1Room/FetchVideoRoomSummaryRequest.cs` |
+| `InsightsV1VideoRoomSummary` | `src/TwilioSdk/Models/InsightsV1VideoRoomSummary.cs` |
 
 ### ListVideoRoomSummary
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListVideoRoomSummary(IReadOnlyList<VideoRoomSummaryEnumRoomType>? roomType, IReadOnlyList<VideoRoomSummaryEnumCodec>? codec, string? roomName, DateTimeOffset? createdAfter, DateTimeOffset? createdBefore, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`roomType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `RoomType` ← `roomType`, `Codec` ← `codec`, `RoomName` ← `roomName`, `CreatedAfter` ← `createdAfter`, `CreatedBefore` ← `createdBefore`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListVideoRoomSummary(ListVideoRoomSummaryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `RoomType` ← `RoomType`, `Codec` ← `Codec`, `RoomName` ← `RoomName`, `CreatedAfter` ← `CreatedAfter`, `CreatedBefore` ← `CreatedBefore`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListVideoRoomSummaryResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoRoomSummaryEnumRoomType` | `Models/Enums/VideoRoomSummaryEnumRoomType.cs` |
-| `VideoRoomSummaryEnumCodec` | `Models/Enums/VideoRoomSummaryEnumCodec.cs` |
-| `ListVideoRoomSummaryResponse` | `Models/ListVideoRoomSummaryResponse.cs` |
+| `ListVideoRoomSummaryRequest` | `src/TwilioSdk/Requests/InsightsV1Room/ListVideoRoomSummaryRequest.cs` |
+| `VideoRoomSummaryEnumRoomType` | `src/TwilioSdk/Models/Enums/VideoRoomSummaryEnumRoomType.cs` |
+| `VideoRoomSummaryEnumCodec` | `src/TwilioSdk/Models/Enums/VideoRoomSummaryEnumCodec.cs` |
+| `ListVideoRoomSummaryResponse` | `src/TwilioSdk/Models/ListVideoRoomSummaryResponse.cs` |
 

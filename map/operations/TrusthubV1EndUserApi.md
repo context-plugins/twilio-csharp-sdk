@@ -2,7 +2,7 @@
 
 # TrusthubV1EndUserApi — operations
 
-Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs` · 5 operations
+Accessor: `client.TrusthubV1EndUserApi` · Source: `src/TwilioSdk/Api/TrusthubV1EndUserApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,62 +10,68 @@ Accessor: `client.TrusthubV1EndUserApi` · Source: `Api/TrusthubV1EndUserApi.cs`
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateEndUser2(string friendlyName, string type, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateEndUser2(CreateEndUser2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `Type`
 - **Returns**: `TrusthubV1EndUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1EndUser` | `Models/TrusthubV1EndUser.cs` |
+| `CreateEndUser2Request` | `src/TwilioSdk/Requests/TrusthubV1EndUserApi/CreateEndUser2Request.cs` |
+| `TrusthubV1EndUser` | `src/TwilioSdk/Models/TrusthubV1EndUser.cs` |
 
 ### DeleteEndUser2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteEndUser2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteEndUser2(DeleteEndUser2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteEndUser2Request` | `src/TwilioSdk/Requests/TrusthubV1EndUserApi/DeleteEndUser2Request.cs` |
 
 ### FetchEndUser2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchEndUser2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchEndUser2(FetchEndUser2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1EndUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1EndUser` | `Models/TrusthubV1EndUser.cs` |
+| `FetchEndUser2Request` | `src/TwilioSdk/Requests/TrusthubV1EndUserApi/FetchEndUser2Request.cs` |
+| `TrusthubV1EndUser` | `src/TwilioSdk/Models/TrusthubV1EndUser.cs` |
 
 ### ListEndUser2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListEndUser2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListEndUser2(ListEndUser2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListEndUserResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListEndUserResponse1` | `Models/ListEndUserResponse1.cs` |
+| `ListEndUser2Request` | `src/TwilioSdk/Requests/TrusthubV1EndUserApi/ListEndUser2Request.cs` |
+| `ListEndUserResponse1` | `src/TwilioSdk/Models/ListEndUserResponse1.cs` |
 
 ### UpdateEndUser2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateEndUser2(string sid, string? friendlyName, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateEndUser2(UpdateEndUser2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1EndUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1EndUser` | `Models/TrusthubV1EndUser.cs` |
+| `UpdateEndUser2Request` | `src/TwilioSdk/Requests/TrusthubV1EndUserApi/UpdateEndUser2Request.cs` |
+| `TrusthubV1EndUser` | `src/TwilioSdk/Models/TrusthubV1EndUser.cs` |
 

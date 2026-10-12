@@ -2,7 +2,7 @@
 
 # FlexV2WebChannels — operations
 
-Accessor: `client.FlexV2WebChannels` · Source: `Api/FlexV2WebChannels.cs` · 1 operation
+Accessor: `client.FlexV2WebChannels` · Source: `src/TwilioSdk/Api/FlexV2WebChannels.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,13 @@ Accessor: `client.FlexV2WebChannels` · Source: `Api/FlexV2WebChannels.cs` · 1 
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateWebChannel2(string? uiVersion, string addressSid, string? chatFriendlyName, string? customerFriendlyName, string? preEngagementData, string? identity, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`uiVersion` … `identity`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateWebChannel2(CreateWebChannel2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AddressSid`
 - **Returns**: `FlexV2WebChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV2WebChannel` | `Models/FlexV2WebChannel.cs` |
+| `CreateWebChannel2Request` | `src/TwilioSdk/Requests/FlexV2WebChannels/CreateWebChannel2Request.cs` |
+| `FlexV2WebChannel` | `src/TwilioSdk/Models/FlexV2WebChannel.cs` |
 

@@ -2,20 +2,21 @@
 
 # Api20100401TollFree — operations
 
-Accessor: `client.Api20100401TollFree` · Source: `Api/Api20100401TollFree.cs` · 1 operation
+Accessor: `client.Api20100401TollFree` · Source: `src/TwilioSdk/Api/Api20100401TollFree.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### ListAvailablePhoneNumberTollFree
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListAvailablePhoneNumberTollFree(string accountSid, string countryCode, int? areaCode, string? contains, bool? smsEnabled, bool? mmsEnabled, bool? voiceEnabled, bool? excludeAllAddressRequired, bool? excludeLocalAddressRequired, bool? excludeForeignAddressRequired, bool? beta, string? nearNumber, string? nearLatLong, int? distance, string? inPostalCode, string? inRegion, string? inRateCenter, string? inLata, string? inLocality, bool? faxEnabled, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 21 params (`areaCode` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `AreaCode` ← `areaCode`, `Contains` ← `contains`, `SmsEnabled` ← `smsEnabled`, `MmsEnabled` ← `mmsEnabled`, `VoiceEnabled` ← `voiceEnabled`, `ExcludeAllAddressRequired` ← `excludeAllAddressRequired`, `ExcludeLocalAddressRequired` ← `excludeLocalAddressRequired`, `ExcludeForeignAddressRequired` ← `excludeForeignAddressRequired`, `Beta` ← `beta`, `NearNumber` ← `nearNumber`, `NearLatLong` ← `nearLatLong`, `Distance` ← `distance`, `InPostalCode` ← `inPostalCode`, `InRegion` ← `inRegion`, `InRateCenter` ← `inRateCenter`, `InLata` ← `inLata`, `InLocality` ← `inLocality`, `FaxEnabled` ← `faxEnabled`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListAvailablePhoneNumberTollFree(ListAvailablePhoneNumberTollFreeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CountryCode`
+- **Query params (wire ← C#)**: `AreaCode` ← `AreaCode`, `Contains` ← `Contains`, `SmsEnabled` ← `SmsEnabled`, `MmsEnabled` ← `MmsEnabled`, `VoiceEnabled` ← `VoiceEnabled`, `ExcludeAllAddressRequired` ← `ExcludeAllAddressRequired`, `ExcludeLocalAddressRequired` ← `ExcludeLocalAddressRequired`, `ExcludeForeignAddressRequired` ← `ExcludeForeignAddressRequired`, `Beta` ← `Beta`, `NearNumber` ← `NearNumber`, `NearLatLong` ← `NearLatLong`, `Distance` ← `Distance`, `InPostalCode` ← `InPostalCode`, `InRegion` ← `InRegion`, `InRateCenter` ← `InRateCenter`, `InLata` ← `InLata`, `InLocality` ← `InLocality`, `FaxEnabled` ← `FaxEnabled`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListAvailablePhoneNumberTollFreeResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListAvailablePhoneNumberTollFreeResponse` | `Models/ListAvailablePhoneNumberTollFreeResponse.cs` |
+| `ListAvailablePhoneNumberTollFreeRequest` | `src/TwilioSdk/Requests/Api20100401TollFree/ListAvailablePhoneNumberTollFreeRequest.cs` |
+| `ListAvailablePhoneNumberTollFreeResponse` | `src/TwilioSdk/Models/ListAvailablePhoneNumberTollFreeResponse.cs` |
 

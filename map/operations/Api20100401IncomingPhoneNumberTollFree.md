@@ -2,39 +2,41 @@
 
 # Api20100401IncomingPhoneNumberTollFree — operations
 
-Accessor: `client.Api20100401IncomingPhoneNumberTollFree` · Source: `Api/Api20100401IncomingPhoneNumberTollFree.cs` · 2 operations
+Accessor: `client.Api20100401IncomingPhoneNumberTollFree` · Source: `src/TwilioSdk/Api/Api20100401IncomingPhoneNumberTollFree.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateIncomingPhoneNumberTollFree
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateIncomingPhoneNumberTollFree(string accountSid, string phoneNumber, string? apiVersion, string? friendlyName, string? smsApplicationSid, SmsFallbackMethod9? smsFallbackMethod, string? smsFallbackUrl, SmsMethod9? smsMethod, string? smsUrl, string? statusCallback, StatusCallbackMethod10? statusCallbackMethod, string? voiceApplicationSid, bool? voiceCallerIdLookup, VoiceFallbackMethod9? voiceFallbackMethod, string? voiceFallbackUrl, VoiceMethod9? voiceMethod, string? voiceUrl, string? identitySid, string? addressSid, IncomingPhoneNumberTollFreeEnumEmergencyStatus? emergencyStatus, string? emergencyAddressSid, string? trunkSid, IncomingPhoneNumberTollFreeEnumVoiceReceiveMode? voiceReceiveMode, string? bundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 22 params (`apiVersion` … `bundleSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateIncomingPhoneNumberTollFree(CreateIncomingPhoneNumberTollFreeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `PhoneNumber`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberTollFree`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SmsFallbackMethod9` | `Models/Enums/SmsFallbackMethod9.cs` |
-| `SmsMethod9` | `Models/Enums/SmsMethod9.cs` |
-| `StatusCallbackMethod10` | `Models/Enums/StatusCallbackMethod10.cs` |
-| `VoiceFallbackMethod9` | `Models/Enums/VoiceFallbackMethod9.cs` |
-| `VoiceMethod9` | `Models/Enums/VoiceMethod9.cs` |
-| `IncomingPhoneNumberTollFreeEnumEmergencyStatus` | `Models/Enums/IncomingPhoneNumberTollFreeEnumEmergencyStatus.cs` |
-| `IncomingPhoneNumberTollFreeEnumVoiceReceiveMode` | `Models/Enums/IncomingPhoneNumberTollFreeEnumVoiceReceiveMode.cs` |
-| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberTollFree` | `Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberTollFree.cs` |
+| `CreateIncomingPhoneNumberTollFreeRequest` | `src/TwilioSdk/Requests/Api20100401IncomingPhoneNumberTollFree/CreateIncomingPhoneNumberTollFreeRequest.cs` |
+| `SmsFallbackMethod9` | `src/TwilioSdk/Models/Enums/SmsFallbackMethod9.cs` |
+| `SmsMethod9` | `src/TwilioSdk/Models/Enums/SmsMethod9.cs` |
+| `StatusCallbackMethod10` | `src/TwilioSdk/Models/Enums/StatusCallbackMethod10.cs` |
+| `VoiceFallbackMethod9` | `src/TwilioSdk/Models/Enums/VoiceFallbackMethod9.cs` |
+| `VoiceMethod9` | `src/TwilioSdk/Models/Enums/VoiceMethod9.cs` |
+| `IncomingPhoneNumberTollFreeEnumEmergencyStatus` | `src/TwilioSdk/Models/Enums/IncomingPhoneNumberTollFreeEnumEmergencyStatus.cs` |
+| `IncomingPhoneNumberTollFreeEnumVoiceReceiveMode` | `src/TwilioSdk/Models/Enums/IncomingPhoneNumberTollFreeEnumVoiceReceiveMode.cs` |
+| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberTollFree` | `src/TwilioSdk/Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberTollFree.cs` |
 
 ### ListIncomingPhoneNumberTollFree
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListIncomingPhoneNumberTollFree(string accountSid, bool? beta, string? friendlyName, string? phoneNumber, string? origin, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`beta` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Beta` ← `beta`, `FriendlyName` ← `friendlyName`, `PhoneNumber` ← `phoneNumber`, `Origin` ← `origin`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListIncomingPhoneNumberTollFree(ListIncomingPhoneNumberTollFreeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `Beta` ← `Beta`, `FriendlyName` ← `FriendlyName`, `PhoneNumber` ← `PhoneNumber`, `Origin` ← `Origin`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListIncomingPhoneNumberTollFreeResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListIncomingPhoneNumberTollFreeResponse` | `Models/ListIncomingPhoneNumberTollFreeResponse.cs` |
+| `ListIncomingPhoneNumberTollFreeRequest` | `src/TwilioSdk/Requests/Api20100401IncomingPhoneNumberTollFree/ListIncomingPhoneNumberTollFreeRequest.cs` |
+| `ListIncomingPhoneNumberTollFreeResponse` | `src/TwilioSdk/Models/ListIncomingPhoneNumberTollFreeResponse.cs` |
 

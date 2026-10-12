@@ -2,7 +2,7 @@
 
 # VerifyV2FormApi — operations
 
-Accessor: `client.VerifyV2FormApi` · Source: `Api/VerifyV2FormApi.cs` · 1 operation
+Accessor: `client.VerifyV2FormApi` · Source: `src/TwilioSdk/Api/VerifyV2FormApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,14 @@ Accessor: `client.VerifyV2FormApi` · Source: `Api/VerifyV2FormApi.cs` · 1 oper
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchForm(FormEnumFormTypes formType, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchForm(FetchFormRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FormType`
 - **Returns**: `VerifyV2Form`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FormEnumFormTypes` | `Models/Enums/FormEnumFormTypes.cs` |
-| `VerifyV2Form` | `Models/VerifyV2Form.cs` |
+| `FetchFormRequest` | `src/TwilioSdk/Requests/VerifyV2FormApi/FetchFormRequest.cs` |
+| `FormEnumFormTypes` | `src/TwilioSdk/Models/Enums/FormEnumFormTypes.cs` |
+| `VerifyV2Form` | `src/TwilioSdk/Models/VerifyV2Form.cs` |
 

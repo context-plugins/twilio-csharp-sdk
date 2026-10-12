@@ -2,7 +2,7 @@
 
 # ConversationsV1Notification — operations
 
-Accessor: `client.ConversationsV1Notification` · Source: `Api/ConversationsV1Notification.cs` · 2 operations
+Accessor: `client.ConversationsV1Notification` · Source: `src/TwilioSdk/Api/ConversationsV1Notification.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,27 @@ Accessor: `client.ConversationsV1Notification` · Source: `Api/ConversationsV1No
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceNotification(string chatServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceNotification(FetchServiceNotificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceNotification`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConfigurationServiceNotification` | `Models/ConversationsV1ServiceServiceConfigurationServiceNotification.cs` |
+| `FetchServiceNotificationRequest` | `src/TwilioSdk/Requests/ConversationsV1Notification/FetchServiceNotificationRequest.cs` |
+| `ConversationsV1ServiceServiceConfigurationServiceNotification` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConfigurationServiceNotification.cs` |
 
 ### UpdateServiceNotification
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateServiceNotification(string chatServiceSid, bool? logEnabled, bool? newMessageEnabled, string? newMessageTemplate, string? newMessageSound, bool? newMessageBadgeCountEnabled, bool? addedToConversationEnabled, string? addedToConversationTemplate, string? addedToConversationSound, bool? removedFromConversationEnabled, string? removedFromConversationTemplate, string? removedFromConversationSound, bool? newMessageWithMediaEnabled, string? newMessageWithMediaTemplate, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 13 params (`logEnabled` … `newMessageWithMediaTemplate`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateServiceNotification(UpdateServiceNotificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
 - **Returns**: `ConversationsV1ServiceServiceConfigurationServiceNotification`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceConfigurationServiceNotification` | `Models/ConversationsV1ServiceServiceConfigurationServiceNotification.cs` |
+| `UpdateServiceNotificationRequest` | `src/TwilioSdk/Requests/ConversationsV1Notification/UpdateServiceNotificationRequest.cs` |
+| `ConversationsV1ServiceServiceConfigurationServiceNotification` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceConfigurationServiceNotification.cs` |
 

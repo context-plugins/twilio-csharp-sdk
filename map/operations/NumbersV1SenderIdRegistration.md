@@ -2,7 +2,7 @@
 
 # NumbersV1SenderIdRegistration — operations
 
-Accessor: `client.NumbersV1SenderIdRegistration` · Source: `Api/NumbersV1SenderIdRegistration.cs` · 1 operation
+Accessor: `client.NumbersV1SenderIdRegistration` · Source: `src/TwilioSdk/Api/NumbersV1SenderIdRegistration.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,15 +10,17 @@ Accessor: `client.NumbersV1SenderIdRegistration` · Source: `Api/NumbersV1Sender
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSenderIdRegistration(NumbersV1CreateEmbeddedRegistrationRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateSenderIdRegistration(CreateSenderIdRegistrationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Body`
 - **Returns**: `NumbersV1CreateEmbeddedRegistrationResponse`
-- **Error**: `SdkException<CreateSenderIdRegistrationError>` — **Case A (typed)**
+- **Error**: `ApiException<CreateSenderIdRegistrationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 500] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1CreateEmbeddedRegistrationRequest` | `Models/NumbersV1CreateEmbeddedRegistrationRequest.cs` |
-| `NumbersV1CreateEmbeddedRegistrationResponse` | `Models/NumbersV1CreateEmbeddedRegistrationResponse.cs` |
-| `CreateSenderIdRegistrationError` | `Errors/CreateSenderIdRegistrationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `CreateSenderIdRegistrationRequest` | `src/TwilioSdk/Requests/NumbersV1SenderIdRegistration/CreateSenderIdRegistrationRequest.cs` |
+| `NumbersV1CreateEmbeddedRegistrationRequest` | `src/TwilioSdk/Models/NumbersV1CreateEmbeddedRegistrationRequest.cs` |
+| `NumbersV1CreateEmbeddedRegistrationResponse` | `src/TwilioSdk/Models/NumbersV1CreateEmbeddedRegistrationResponse.cs` |
+| `CreateSenderIdRegistrationError` | `src/TwilioSdk/Errors/CreateSenderIdRegistrationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 

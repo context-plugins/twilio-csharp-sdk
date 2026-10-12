@@ -2,7 +2,7 @@
 
 # V2ShortCodeApplications — operations
 
-Accessor: `client.V2ShortCodeApplications` · Source: `Api/V2ShortCodeApplications.cs` · 3 operations
+Accessor: `client.V2ShortCodeApplications` · Source: `src/TwilioSdk/Api/V2ShortCodeApplications.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,39 +10,42 @@ Accessor: `client.V2ShortCodeApplications` · Source: `Api/V2ShortCodeApplicatio
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateShortCodeApplication(CreateShortCodeApplicationRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateShortCodeApplication(CreateShortCodeApplicationOperationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Body`
 - **Returns**: `CreateShortCodeApplicationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CreateShortCodeApplicationRequest` | `Models/CreateShortCodeApplicationRequest.cs` |
-| `CreateShortCodeApplicationResponse` | `Models/CreateShortCodeApplicationResponse.cs` |
+| `CreateShortCodeApplicationOperationRequest` | `src/TwilioSdk/Requests/V2ShortCodeApplications/CreateShortCodeApplicationOperationRequest.cs` |
+| `CreateShortCodeApplicationRequest` | `src/TwilioSdk/Models/CreateShortCodeApplicationRequest.cs` |
+| `CreateShortCodeApplicationResponse` | `src/TwilioSdk/Models/CreateShortCodeApplicationResponse.cs` |
 
 ### FetchShortCodeApplication
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchShortCodeApplication(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchShortCodeApplication(FetchShortCodeApplicationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ShortCodeApplication`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ShortCodeApplication` | `Models/ShortCodeApplication.cs` |
+| `FetchShortCodeApplicationRequest` | `src/TwilioSdk/Requests/V2ShortCodeApplications/FetchShortCodeApplicationRequest.cs` |
+| `ShortCodeApplication` | `src/TwilioSdk/Models/ShortCodeApplication.cs` |
 
 ### ListShortCodeApplications
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListShortCodeApplications(string? accountSid, string? isoCountry, string? status, string? friendlyName, string? sid, int? pageSize, int? page = 0, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`accountSid` … `pageSize`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-  - defaults: `page` = `0`
-- **Query params (wire ← C#)**: `AccountSid` ← `accountSid`, `IsoCountry` ← `isoCountry`, `Status` ← `status`, `FriendlyName` ← `friendlyName`, `Sid` ← `sid`, `PageSize` ← `pageSize`, `Page` ← `page`
+- **Signature**: `ListShortCodeApplications(ListShortCodeApplicationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `AccountSid` ← `AccountSid`, `IsoCountry` ← `IsoCountry`, `Status` ← `Status`, `FriendlyName` ← `FriendlyName`, `Sid` ← `Sid`, `PageSize` ← `PageSize`, `Page` ← `Page`
 - **Returns**: `ShortCodeApplicationResponsePage`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ShortCodeApplicationResponsePage` | `Models/ShortCodeApplicationResponsePage.cs` |
+| `ListShortCodeApplicationsRequest` | `src/TwilioSdk/Requests/V2ShortCodeApplications/ListShortCodeApplicationsRequest.cs` |
+| `ShortCodeApplicationResponsePage` | `src/TwilioSdk/Models/ShortCodeApplicationResponsePage.cs` |
 

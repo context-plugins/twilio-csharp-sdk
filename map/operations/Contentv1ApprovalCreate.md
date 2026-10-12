@@ -2,7 +2,7 @@
 
 # Contentv1ApprovalCreate — operations
 
-Accessor: `client.Contentv1ApprovalCreate` · Source: `Api/Contentv1ApprovalCreate.cs` · 1 operation
+Accessor: `client.Contentv1ApprovalCreate` · Source: `src/TwilioSdk/Api/Contentv1ApprovalCreate.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,14 @@ Accessor: `client.Contentv1ApprovalCreate` · Source: `Api/Contentv1ApprovalCrea
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateApprovalCreate(string contentSid, ContentApprovalRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateApprovalCreate(CreateApprovalCreateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ContentSid`, `Body`
 - **Returns**: `ContentV1ContentApprovalCreate`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ContentApprovalRequest` | `Models/ContentApprovalRequest.cs` |
-| `ContentV1ContentApprovalCreate` | `Models/ContentV1ContentApprovalCreate.cs` |
+| `CreateApprovalCreateRequest` | `src/TwilioSdk/Requests/Contentv1ApprovalCreate/CreateApprovalCreateRequest.cs` |
+| `ContentApprovalRequest` | `src/TwilioSdk/Models/ContentApprovalRequest.cs` |
+| `ContentV1ContentApprovalCreate` | `src/TwilioSdk/Models/ContentV1ContentApprovalCreate.cs` |
 

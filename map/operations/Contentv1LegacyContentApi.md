@@ -2,7 +2,7 @@
 
 # Contentv1LegacyContentApi — operations
 
-Accessor: `client.Contentv1LegacyContentApi` · Source: `Api/Contentv1LegacyContentApi.cs` · 1 operation
+Accessor: `client.Contentv1LegacyContentApi` · Source: `src/TwilioSdk/Api/Contentv1LegacyContentApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,15 +10,13 @@ Accessor: `client.Contentv1LegacyContentApi` · Source: `Api/Contentv1LegacyCont
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListLegacyContent(int? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListLegacyContent(ListLegacyContentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListLegacyContentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListLegacyContentResponse` | `Models/ListLegacyContentResponse.cs` |
+| `ListLegacyContentRequest` | `src/TwilioSdk/Requests/Contentv1LegacyContentApi/ListLegacyContentRequest.cs` |
+| `ListLegacyContentResponse` | `src/TwilioSdk/Models/ListLegacyContentResponse.cs` |
 

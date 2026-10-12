@@ -2,7 +2,7 @@
 
 # FlexV1InsightsAssessmentsCommentApi — operations
 
-Accessor: `client.FlexV1InsightsAssessmentsCommentApi` · Source: `Api/FlexV1InsightsAssessmentsCommentApi.cs` · 2 operations
+Accessor: `client.FlexV1InsightsAssessmentsCommentApi` · Source: `src/TwilioSdk/Api/FlexV1InsightsAssessmentsCommentApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,26 +10,27 @@ Accessor: `client.FlexV1InsightsAssessmentsCommentApi` · Source: `Api/FlexV1Ins
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInsightsAssessmentsComment(string? authorization, string categoryId, string categoryName, string comment, string segmentId, string agentId, double offset, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateInsightsAssessmentsComment(CreateInsightsAssessmentsCommentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CategoryId`, `CategoryName`, `Comment`, `SegmentId`, `AgentId`, `Offset`
 - **Returns**: `FlexV1InsightsAssessmentsComment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsAssessmentsComment` | `Models/FlexV1InsightsAssessmentsComment.cs` |
+| `CreateInsightsAssessmentsCommentRequest` | `src/TwilioSdk/Requests/FlexV1InsightsAssessmentsCommentApi/CreateInsightsAssessmentsCommentRequest.cs` |
+| `FlexV1InsightsAssessmentsComment` | `src/TwilioSdk/Models/FlexV1InsightsAssessmentsComment.cs` |
 
 ### ListInsightsAssessmentsComment
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInsightsAssessmentsComment(string? segmentId, string? agentId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `AgentId` ← `agentId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInsightsAssessmentsComment(ListInsightsAssessmentsCommentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `SegmentId` ← `SegmentId`, `AgentId` ← `AgentId`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInsightsAssessmentsCommentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInsightsAssessmentsCommentResponse` | `Models/ListInsightsAssessmentsCommentResponse.cs` |
+| `ListInsightsAssessmentsCommentRequest` | `src/TwilioSdk/Requests/FlexV1InsightsAssessmentsCommentApi/ListInsightsAssessmentsCommentRequest.cs` |
+| `ListInsightsAssessmentsCommentResponse` | `src/TwilioSdk/Models/ListInsightsAssessmentsCommentResponse.cs` |
 

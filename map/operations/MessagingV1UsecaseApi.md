@@ -2,7 +2,7 @@
 
 # MessagingV1UsecaseApi — operations
 
-Accessor: `client.MessagingV1UsecaseApi` · Source: `Api/MessagingV1UsecaseApi.cs` · 1 operation
+Accessor: `client.MessagingV1UsecaseApi` · Source: `src/TwilioSdk/Api/MessagingV1UsecaseApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,11 @@ Accessor: `client.MessagingV1UsecaseApi` · Source: `Api/MessagingV1UsecaseApi.c
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchUsecase(RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchUsecase(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `MessagingV1Usecase`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1Usecase` | `Models/MessagingV1Usecase.cs` |
+| `MessagingV1Usecase` | `src/TwilioSdk/Models/MessagingV1Usecase.cs` |
 

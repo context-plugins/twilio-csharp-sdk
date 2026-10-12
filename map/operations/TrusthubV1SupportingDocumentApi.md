@@ -2,7 +2,7 @@
 
 # TrusthubV1SupportingDocumentApi — operations
 
-Accessor: `client.TrusthubV1SupportingDocumentApi` · Source: `Api/TrusthubV1SupportingDocumentApi.cs` · 5 operations
+Accessor: `client.TrusthubV1SupportingDocumentApi` · Source: `src/TwilioSdk/Api/TrusthubV1SupportingDocumentApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,62 +10,68 @@ Accessor: `client.TrusthubV1SupportingDocumentApi` · Source: `Api/TrusthubV1Sup
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSupportingDocument2(string friendlyName, string type, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateSupportingDocument2(CreateSupportingDocument2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `Type`
 - **Returns**: `TrusthubV1SupportingDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1SupportingDocument` | `Models/TrusthubV1SupportingDocument.cs` |
+| `CreateSupportingDocument2Request` | `src/TwilioSdk/Requests/TrusthubV1SupportingDocumentApi/CreateSupportingDocument2Request.cs` |
+| `TrusthubV1SupportingDocument` | `src/TwilioSdk/Models/TrusthubV1SupportingDocument.cs` |
 
 ### DeleteSupportingDocument2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSupportingDocument2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSupportingDocument2(DeleteSupportingDocument2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSupportingDocument2Request` | `src/TwilioSdk/Requests/TrusthubV1SupportingDocumentApi/DeleteSupportingDocument2Request.cs` |
 
 ### FetchSupportingDocument2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSupportingDocument2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSupportingDocument2(FetchSupportingDocument2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1SupportingDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1SupportingDocument` | `Models/TrusthubV1SupportingDocument.cs` |
+| `FetchSupportingDocument2Request` | `src/TwilioSdk/Requests/TrusthubV1SupportingDocumentApi/FetchSupportingDocument2Request.cs` |
+| `TrusthubV1SupportingDocument` | `src/TwilioSdk/Models/TrusthubV1SupportingDocument.cs` |
 
 ### ListSupportingDocument2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSupportingDocument2(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSupportingDocument2(ListSupportingDocument2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSupportingDocumentResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSupportingDocumentResponse1` | `Models/ListSupportingDocumentResponse1.cs` |
+| `ListSupportingDocument2Request` | `src/TwilioSdk/Requests/TrusthubV1SupportingDocumentApi/ListSupportingDocument2Request.cs` |
+| `ListSupportingDocumentResponse1` | `src/TwilioSdk/Models/ListSupportingDocumentResponse1.cs` |
 
 ### UpdateSupportingDocument2
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSupportingDocument2(string sid, string? friendlyName, object? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateSupportingDocument2(UpdateSupportingDocument2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1SupportingDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1SupportingDocument` | `Models/TrusthubV1SupportingDocument.cs` |
+| `UpdateSupportingDocument2Request` | `src/TwilioSdk/Requests/TrusthubV1SupportingDocumentApi/UpdateSupportingDocument2Request.cs` |
+| `TrusthubV1SupportingDocument` | `src/TwilioSdk/Models/TrusthubV1SupportingDocument.cs` |
 

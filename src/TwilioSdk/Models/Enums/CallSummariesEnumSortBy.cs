@@ -1,0 +1,34 @@
+using System;
+using System.Text.Json.Serialization;
+using TwilioSdk.Core.Enum;
+
+namespace TwilioSdk.Models.Enums;
+
+[JsonConverter(typeof(StringEnumConverter<CallSummariesEnumSortBy>))]
+public sealed record CallSummariesEnumSortBy : OpenStringEnum<CallSummariesEnumSortBy>
+{
+    private CallSummariesEnumSortBy(string value) : base(value)
+    {
+    }
+
+    public static readonly CallSummariesEnumSortBy StartTime = new("start_time");
+
+    public static readonly CallSummariesEnumSortBy EndTime = new("end_time");
+
+    public TResult Match<TResult>(Func<TResult> onStartTime,
+        Func<TResult> onEndTime,
+        Func<string, TResult> otherwise) =>
+        this switch
+        {
+            _ when this == StartTime => onStartTime(),
+            _ when this == EndTime => onEndTime(),
+            _ => otherwise(Value)
+        };
+
+    public void Match(Action onStartTime, Action onEndTime, Action<string> otherwise)
+    {
+        if (this == StartTime) onStartTime();
+        else if (this == EndTime) onEndTime();
+        else otherwise(Value);
+    }
+}

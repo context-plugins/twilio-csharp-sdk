@@ -2,7 +2,7 @@
 
 # MessagingV1ServiceApi — operations
 
-Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.cs` · 5 operations
+Accessor: `client.MessagingV1ServiceApi` · Source: `src/TwilioSdk/Api/MessagingV1ServiceApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,65 +10,72 @@ Accessor: `client.MessagingV1ServiceApi` · Source: `Api/MessagingV1ServiceApi.c
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateService(string friendlyName, string? inboundRequestUrl, AmdStatusCallbackMethod? inboundMethod, string? fallbackUrl, AmdStatusCallbackMethod? fallbackMethod, string? statusCallback, bool? stickySender, bool? mmsConverter, bool? smartEncoding, ServiceEnumScanMessageContent? scanMessageContent, bool? fallbackToLongCode, bool? areaCodeGeomatch, int? validityPeriod, bool? synchronousValidation, string? usecase, bool? useInboundWebhookOnNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 15 params (`inboundRequestUrl` … `useInboundWebhookOnNumber`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateService(CreateServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`
 - **Returns**: `MessagingV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `ServiceEnumScanMessageContent` | `Models/Enums/ServiceEnumScanMessageContent.cs` |
-| `MessagingV1Service` | `Models/MessagingV1Service.cs` |
+| `CreateServiceRequest` | `src/TwilioSdk/Requests/MessagingV1ServiceApi/CreateServiceRequest.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `ServiceEnumScanMessageContent` | `src/TwilioSdk/Models/Enums/ServiceEnumScanMessageContent.cs` |
+| `MessagingV1Service` | `src/TwilioSdk/Models/MessagingV1Service.cs` |
 
 ### DeleteService
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteService(DeleteServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteServiceRequest` | `src/TwilioSdk/Requests/MessagingV1ServiceApi/DeleteServiceRequest.cs` |
 
 ### FetchService
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchService(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchService(FetchServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `MessagingV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1Service` | `Models/MessagingV1Service.cs` |
+| `FetchServiceRequest` | `src/TwilioSdk/Requests/MessagingV1ServiceApi/FetchServiceRequest.cs` |
+| `MessagingV1Service` | `src/TwilioSdk/Models/MessagingV1Service.cs` |
 
 ### ListService
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListService(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListService(ListServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceResponse` | `Models/ListServiceResponse.cs` |
+| `ListServiceRequest` | `src/TwilioSdk/Requests/MessagingV1ServiceApi/ListServiceRequest.cs` |
+| `ListServiceResponse` | `src/TwilioSdk/Models/ListServiceResponse.cs` |
 
 ### UpdateService
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateService(string sid, string? friendlyName, string? inboundRequestUrl, AmdStatusCallbackMethod? inboundMethod, string? fallbackUrl, AmdStatusCallbackMethod? fallbackMethod, string? statusCallback, bool? stickySender, bool? mmsConverter, bool? smartEncoding, ServiceEnumScanMessageContent? scanMessageContent, bool? fallbackToLongCode, bool? areaCodeGeomatch, int? validityPeriod, bool? synchronousValidation, string? usecase, bool? useInboundWebhookOnNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 16 params (`friendlyName` … `useInboundWebhookOnNumber`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateService(UpdateServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `MessagingV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `ServiceEnumScanMessageContent` | `Models/Enums/ServiceEnumScanMessageContent.cs` |
-| `MessagingV1Service` | `Models/MessagingV1Service.cs` |
+| `UpdateServiceRequest` | `src/TwilioSdk/Requests/MessagingV1ServiceApi/UpdateServiceRequest.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `ServiceEnumScanMessageContent` | `src/TwilioSdk/Models/Enums/ServiceEnumScanMessageContent.cs` |
+| `MessagingV1Service` | `src/TwilioSdk/Models/MessagingV1Service.cs` |
 

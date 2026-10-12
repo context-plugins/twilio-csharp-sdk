@@ -2,7 +2,7 @@
 
 # VerifyV2Challenge — operations
 
-Accessor: `client.VerifyV2Challenge` · Source: `Api/VerifyV2Challenge.cs` · 4 operations
+Accessor: `client.VerifyV2Challenge` · Source: `src/TwilioSdk/Api/VerifyV2Challenge.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,54 +10,58 @@ Accessor: `client.VerifyV2Challenge` · Source: `Api/VerifyV2Challenge.cs` · 4 
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateChallenge(string serviceSid, string identity, string factorSid, DateTimeOffset? expirationDate, string? detailsMessage, IReadOnlyList<object>? detailsFields, object? hiddenDetails, string? authPayload, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`expirationDate` … `authPayload`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateChallenge(CreateChallengeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `FactorSid`
 - **Returns**: `VerifyV2ServiceEntityChallenge`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceEntityChallenge` | `Models/VerifyV2ServiceEntityChallenge.cs` |
+| `CreateChallengeRequest` | `src/TwilioSdk/Requests/VerifyV2Challenge/CreateChallengeRequest.cs` |
+| `VerifyV2ServiceEntityChallenge` | `src/TwilioSdk/Models/VerifyV2ServiceEntityChallenge.cs` |
 
 ### FetchChallenge
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchChallenge(string serviceSid, string identity, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchChallenge(FetchChallengeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `Sid`
 - **Returns**: `VerifyV2ServiceEntityChallenge`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceEntityChallenge` | `Models/VerifyV2ServiceEntityChallenge.cs` |
+| `FetchChallengeRequest` | `src/TwilioSdk/Requests/VerifyV2Challenge/FetchChallengeRequest.cs` |
+| `VerifyV2ServiceEntityChallenge` | `src/TwilioSdk/Models/VerifyV2ServiceEntityChallenge.cs` |
 
 ### ListChallenge
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListChallenge(string serviceSid, string identity, string? factorSid, ChallengeEnumChallengeStatuses? status, ChallengeEnumListOrders? order, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`factorSid` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `FactorSid` ← `factorSid`, `Status` ← `status`, `Order` ← `order`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListChallenge(ListChallengeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`
+- **Query params (wire ← C#)**: `FactorSid` ← `FactorSid`, `Status` ← `Status`, `Order` ← `Order`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListChallengeResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ChallengeEnumChallengeStatuses` | `Models/Enums/ChallengeEnumChallengeStatuses.cs` |
-| `ChallengeEnumListOrders` | `Models/Enums/ChallengeEnumListOrders.cs` |
-| `ListChallengeResponse` | `Models/ListChallengeResponse.cs` |
+| `ListChallengeRequest` | `src/TwilioSdk/Requests/VerifyV2Challenge/ListChallengeRequest.cs` |
+| `ChallengeEnumChallengeStatuses` | `src/TwilioSdk/Models/Enums/ChallengeEnumChallengeStatuses.cs` |
+| `ChallengeEnumListOrders` | `src/TwilioSdk/Models/Enums/ChallengeEnumListOrders.cs` |
+| `ListChallengeResponse` | `src/TwilioSdk/Models/ListChallengeResponse.cs` |
 
 ### UpdateChallenge
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateChallenge(string serviceSid, string identity, string sid, string? authPayload, object? metadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authPayload` — nullable, no default → **must pass explicitly**
-  - `metadata` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateChallenge(UpdateChallengeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `Sid`
 - **Returns**: `VerifyV2ServiceEntityChallenge`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceEntityChallenge` | `Models/VerifyV2ServiceEntityChallenge.cs` |
+| `UpdateChallengeRequest` | `src/TwilioSdk/Requests/VerifyV2Challenge/UpdateChallengeRequest.cs` |
+| `VerifyV2ServiceEntityChallenge` | `src/TwilioSdk/Models/VerifyV2ServiceEntityChallenge.cs` |
 

@@ -2,7 +2,7 @@
 
 # FlexV1InsightsQuestionnairesApi — operations
 
-Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1InsightsQuestionnairesApi.cs` · 5 operations
+Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `src/TwilioSdk/Api/FlexV1InsightsQuestionnairesApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,68 @@ Accessor: `client.FlexV1InsightsQuestionnairesApi` · Source: `Api/FlexV1Insight
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInsightsQuestionnaires(string? authorization, string name, string? description, bool? active, IReadOnlyList<string>? questionSids, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`authorization` … `questionSids`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateInsightsQuestionnaires(CreateInsightsQuestionnairesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Name`
 - **Returns**: `FlexV1InsightsQuestionnaires`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsQuestionnaires` | `Models/FlexV1InsightsQuestionnaires.cs` |
+| `CreateInsightsQuestionnairesRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesApi/CreateInsightsQuestionnairesRequest.cs` |
+| `FlexV1InsightsQuestionnaires` | `src/TwilioSdk/Models/FlexV1InsightsQuestionnaires.cs` |
 
 ### DeleteInsightsQuestionnaires
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteInsightsQuestionnaires(string questionnaireSid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteInsightsQuestionnaires(DeleteInsightsQuestionnairesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `QuestionnaireSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteInsightsQuestionnairesRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesApi/DeleteInsightsQuestionnairesRequest.cs` |
 
 ### FetchInsightsQuestionnaires
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchInsightsQuestionnaires(string questionnaireSid, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `FetchInsightsQuestionnaires(FetchInsightsQuestionnairesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `QuestionnaireSid`
 - **Returns**: `FlexV1InsightsQuestionnaires`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsQuestionnaires` | `Models/FlexV1InsightsQuestionnaires.cs` |
+| `FetchInsightsQuestionnairesRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesApi/FetchInsightsQuestionnairesRequest.cs` |
+| `FlexV1InsightsQuestionnaires` | `src/TwilioSdk/Models/FlexV1InsightsQuestionnaires.cs` |
 
 ### ListInsightsQuestionnaires
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInsightsQuestionnaires(bool? includeInactive, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`includeInactive` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `IncludeInactive` ← `includeInactive`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInsightsQuestionnaires(ListInsightsQuestionnairesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `IncludeInactive` ← `IncludeInactive`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInsightsQuestionnairesResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInsightsQuestionnairesResponse` | `Models/ListInsightsQuestionnairesResponse.cs` |
+| `ListInsightsQuestionnairesRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesApi/ListInsightsQuestionnairesRequest.cs` |
+| `ListInsightsQuestionnairesResponse` | `src/TwilioSdk/Models/ListInsightsQuestionnairesResponse.cs` |
 
 ### UpdateInsightsQuestionnaires
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateInsightsQuestionnaires(string questionnaireSid, string? authorization, bool active, string? name, string? description, IReadOnlyList<string>? questionSids, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`authorization` … `questionSids`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateInsightsQuestionnaires(UpdateInsightsQuestionnairesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `QuestionnaireSid`, `Active`
 - **Returns**: `FlexV1InsightsQuestionnaires`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsQuestionnaires` | `Models/FlexV1InsightsQuestionnaires.cs` |
+| `UpdateInsightsQuestionnairesRequest` | `src/TwilioSdk/Requests/FlexV1InsightsQuestionnairesApi/UpdateInsightsQuestionnairesRequest.cs` |
+| `FlexV1InsightsQuestionnaires` | `src/TwilioSdk/Models/FlexV1InsightsQuestionnaires.cs` |
 

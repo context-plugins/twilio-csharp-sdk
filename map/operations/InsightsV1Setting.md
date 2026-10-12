@@ -2,7 +2,7 @@
 
 # InsightsV1Setting — operations
 
-Accessor: `client.InsightsV1Setting` · Source: `Api/InsightsV1Setting.cs` · 2 operations
+Accessor: `client.InsightsV1Setting` · Source: `src/TwilioSdk/Api/InsightsV1Setting.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,28 +10,26 @@ Accessor: `client.InsightsV1Setting` · Source: `Api/InsightsV1Setting.cs` · 2 
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchAccountSettings(string? subaccountSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `subaccountSid` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `SubaccountSid` ← `subaccountSid`
+- **Signature**: `FetchAccountSettings(FetchAccountSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `SubaccountSid` ← `SubaccountSid`
 - **Returns**: `InsightsV1AccountSettings`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV1AccountSettings` | `Models/InsightsV1AccountSettings.cs` |
+| `FetchAccountSettingsRequest` | `src/TwilioSdk/Requests/InsightsV1Setting/FetchAccountSettingsRequest.cs` |
+| `InsightsV1AccountSettings` | `src/TwilioSdk/Models/InsightsV1AccountSettings.cs` |
 
 ### UpdateAccountSettings
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateAccountSettings(bool? advancedFeatures, bool? voiceTrace, string? subaccountSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `advancedFeatures` — nullable, no default → **must pass explicitly**
-  - `voiceTrace` — nullable, no default → **must pass explicitly**
-  - `subaccountSid` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateAccountSettings(UpdateAccountSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `InsightsV1AccountSettings`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV1AccountSettings` | `Models/InsightsV1AccountSettings.cs` |
+| `UpdateAccountSettingsRequest` | `src/TwilioSdk/Requests/InsightsV1Setting/UpdateAccountSettingsRequest.cs` |
+| `InsightsV1AccountSettings` | `src/TwilioSdk/Models/InsightsV1AccountSettings.cs` |
 

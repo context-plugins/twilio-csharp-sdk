@@ -2,40 +2,46 @@
 
 # Api20100401RecordingTranscription — operations
 
-Accessor: `client.Api20100401RecordingTranscription` · Source: `Api/Api20100401RecordingTranscription.cs` · 3 operations
+Accessor: `client.Api20100401RecordingTranscription` · Source: `src/TwilioSdk/Api/Api20100401RecordingTranscription.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteRecordingTranscription
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteRecordingTranscription(string accountSid, string recordingSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteRecordingTranscription(DeleteRecordingTranscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `RecordingSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteRecordingTranscriptionRequest` | `src/TwilioSdk/Requests/Api20100401RecordingTranscription/DeleteRecordingTranscriptionRequest.cs` |
 
 ### FetchRecordingTranscription
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRecordingTranscription(string accountSid, string recordingSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRecordingTranscription(FetchRecordingTranscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `RecordingSid`, `Sid`
 - **Returns**: `ApiV2010AccountRecordingRecordingTranscription`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountRecordingRecordingTranscription` | `Models/ApiV2010AccountRecordingRecordingTranscription.cs` |
+| `FetchRecordingTranscriptionRequest` | `src/TwilioSdk/Requests/Api20100401RecordingTranscription/FetchRecordingTranscriptionRequest.cs` |
+| `ApiV2010AccountRecordingRecordingTranscription` | `src/TwilioSdk/Models/ApiV2010AccountRecordingRecordingTranscription.cs` |
 
 ### ListRecordingTranscription
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRecordingTranscription(string accountSid, string recordingSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRecordingTranscription(ListRecordingTranscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `RecordingSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRecordingTranscriptionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListRecordingTranscriptionResponse` | `Models/ListRecordingTranscriptionResponse.cs` |
+| `ListRecordingTranscriptionRequest` | `src/TwilioSdk/Requests/Api20100401RecordingTranscription/ListRecordingTranscriptionRequest.cs` |
+| `ListRecordingTranscriptionResponse` | `src/TwilioSdk/Models/ListRecordingTranscriptionResponse.cs` |
 

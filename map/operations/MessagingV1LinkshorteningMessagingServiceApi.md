@@ -2,7 +2,7 @@
 
 # MessagingV1LinkshorteningMessagingServiceApi — operations
 
-Accessor: `client.MessagingV1LinkshorteningMessagingServiceApi` · Source: `Api/MessagingV1LinkshorteningMessagingServiceApi.cs` · 2 operations
+Accessor: `client.MessagingV1LinkshorteningMessagingServiceApi` · Source: `src/TwilioSdk/Api/MessagingV1LinkshorteningMessagingServiceApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,19 +10,26 @@ Accessor: `client.MessagingV1LinkshorteningMessagingServiceApi` · Source: `Api/
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateLinkshorteningMessagingService(string domainSid, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateLinkshorteningMessagingService(CreateLinkshorteningMessagingServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`, `MessagingServiceSid`
 - **Returns**: `MessagingV1LinkshorteningMessagingService`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1LinkshorteningMessagingService` | `Models/MessagingV1LinkshorteningMessagingService.cs` |
+| `CreateLinkshorteningMessagingServiceRequest` | `src/TwilioSdk/Requests/MessagingV1LinkshorteningMessagingServiceApi/CreateLinkshorteningMessagingServiceRequest.cs` |
+| `MessagingV1LinkshorteningMessagingService` | `src/TwilioSdk/Models/MessagingV1LinkshorteningMessagingService.cs` |
 
 ### DeleteLinkshorteningMessagingService
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteLinkshorteningMessagingService(string domainSid, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteLinkshorteningMessagingService(DeleteLinkshorteningMessagingServiceRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`, `MessagingServiceSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteLinkshorteningMessagingServiceRequest` | `src/TwilioSdk/Requests/MessagingV1LinkshorteningMessagingServiceApi/DeleteLinkshorteningMessagingServiceRequest.cs` |
 

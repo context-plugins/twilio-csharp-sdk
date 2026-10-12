@@ -2,7 +2,7 @@
 
 # SyncV1Document — operations
 
-Accessor: `client.SyncV1Document` · Source: `Api/SyncV1Document.cs` · 5 operations
+Accessor: `client.SyncV1Document` · Source: `src/TwilioSdk/Api/SyncV1Document.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,65 +10,69 @@ Accessor: `client.SyncV1Document` · Source: `Api/SyncV1Document.cs` · 5 operat
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateDocument(string serviceSid, string? uniqueName, object? data, int? ttl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `uniqueName` — nullable, no default → **must pass explicitly**
-  - `data` — nullable, no default → **must pass explicitly**
-  - `ttl` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateDocument(CreateDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
 - **Returns**: `SyncV1ServiceDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceDocument` | `Models/SyncV1ServiceDocument.cs` |
+| `CreateDocumentRequest` | `src/TwilioSdk/Requests/SyncV1Document/CreateDocumentRequest.cs` |
+| `SyncV1ServiceDocument` | `src/TwilioSdk/Models/SyncV1ServiceDocument.cs` |
 
 ### DeleteDocument
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteDocument(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteDocument(DeleteDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteDocumentRequest` | `src/TwilioSdk/Requests/SyncV1Document/DeleteDocumentRequest.cs` |
 
 ### FetchDocument
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDocument(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDocument(FetchDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `SyncV1ServiceDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceDocument` | `Models/SyncV1ServiceDocument.cs` |
+| `FetchDocumentRequest` | `src/TwilioSdk/Requests/SyncV1Document/FetchDocumentRequest.cs` |
+| `SyncV1ServiceDocument` | `src/TwilioSdk/Models/SyncV1ServiceDocument.cs` |
 
 ### ListDocument
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListDocument(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListDocument(ListDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListDocumentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListDocumentResponse` | `Models/ListDocumentResponse.cs` |
+| `ListDocumentRequest` | `src/TwilioSdk/Requests/SyncV1Document/ListDocumentRequest.cs` |
+| `ListDocumentResponse` | `src/TwilioSdk/Models/ListDocumentResponse.cs` |
 
 ### UpdateDocument
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateDocument(string serviceSid, string sid, string? ifMatch, object? data, int? ttl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `ifMatch` — nullable, no default → **must pass explicitly**
-  - `data` — nullable, no default → **must pass explicitly**
-  - `ttl` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateDocument(UpdateDocumentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `SyncV1ServiceDocument`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceDocument` | `Models/SyncV1ServiceDocument.cs` |
+| `UpdateDocumentRequest` | `src/TwilioSdk/Requests/SyncV1Document/UpdateDocumentRequest.cs` |
+| `SyncV1ServiceDocument` | `src/TwilioSdk/Models/SyncV1ServiceDocument.cs` |
 

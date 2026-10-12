@@ -2,7 +2,7 @@
 
 # TrusthubV1TrustProductsEntityAssignments — operations
 
-Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `Api/TrusthubV1TrustProductsEntityAssignments.cs` · 4 operations
+Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `src/TwilioSdk/Api/TrusthubV1TrustProductsEntityAssignments.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,45 +10,55 @@ Accessor: `client.TrusthubV1TrustProductsEntityAssignments` · Source: `Api/Trus
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateTrustProductEntityAssignment(string trustProductSid, string objectSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateTrustProductEntityAssignment(CreateTrustProductEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`, `ObjectSid`
 - **Returns**: `TrusthubV1TrustProductTrustProductEntityAssignment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1TrustProductTrustProductEntityAssignment` | `Models/TrusthubV1TrustProductTrustProductEntityAssignment.cs` |
+| `CreateTrustProductEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEntityAssignments/CreateTrustProductEntityAssignmentRequest.cs` |
+| `TrusthubV1TrustProductTrustProductEntityAssignment` | `src/TwilioSdk/Models/TrusthubV1TrustProductTrustProductEntityAssignment.cs` |
 
 ### DeleteTrustProductEntityAssignment
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteTrustProductEntityAssignment(string trustProductSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteTrustProductEntityAssignment(DeleteTrustProductEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteTrustProductEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEntityAssignments/DeleteTrustProductEntityAssignmentRequest.cs` |
 
 ### FetchTrustProductEntityAssignment
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchTrustProductEntityAssignment(string trustProductSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchTrustProductEntityAssignment(FetchTrustProductEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`, `Sid`
 - **Returns**: `TrusthubV1TrustProductTrustProductEntityAssignment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1TrustProductTrustProductEntityAssignment` | `Models/TrusthubV1TrustProductTrustProductEntityAssignment.cs` |
+| `FetchTrustProductEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEntityAssignments/FetchTrustProductEntityAssignmentRequest.cs` |
+| `TrusthubV1TrustProductTrustProductEntityAssignment` | `src/TwilioSdk/Models/TrusthubV1TrustProductTrustProductEntityAssignment.cs` |
 
 ### ListTrustProductEntityAssignment
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListTrustProductEntityAssignment(string trustProductSid, string? objectType, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`objectType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `ObjectType` ← `objectType`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListTrustProductEntityAssignment(ListTrustProductEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`
+- **Query params (wire ← C#)**: `ObjectType` ← `ObjectType`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListTrustProductEntityAssignmentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListTrustProductEntityAssignmentResponse` | `Models/ListTrustProductEntityAssignmentResponse.cs` |
+| `ListTrustProductEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEntityAssignments/ListTrustProductEntityAssignmentRequest.cs` |
+| `ListTrustProductEntityAssignmentResponse` | `src/TwilioSdk/Models/ListTrustProductEntityAssignmentResponse.cs` |
 

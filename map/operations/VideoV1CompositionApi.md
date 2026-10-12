@@ -2,7 +2,7 @@
 
 # VideoV1CompositionApi — operations
 
-Accessor: `client.VideoV1CompositionApi` · Source: `Api/VideoV1CompositionApi.cs` · 4 operations
+Accessor: `client.VideoV1CompositionApi` · Source: `src/TwilioSdk/Api/VideoV1CompositionApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,50 +10,57 @@ Accessor: `client.VideoV1CompositionApi` · Source: `Api/VideoV1CompositionApi.c
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateComposition(string roomSid, object? videoLayout, IReadOnlyList<string>? audioSources, IReadOnlyList<string>? audioSourcesExcluded, string? resolution, CompositionEnumFormat? format, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, bool? trim, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`videoLayout` … `trim`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateComposition(CreateCompositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`
 - **Returns**: `VideoV1Composition`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CompositionEnumFormat` | `Models/Enums/CompositionEnumFormat.cs` |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `VideoV1Composition` | `Models/VideoV1Composition.cs` |
+| `CreateCompositionRequest` | `src/TwilioSdk/Requests/VideoV1CompositionApi/CreateCompositionRequest.cs` |
+| `CompositionEnumFormat` | `src/TwilioSdk/Models/Enums/CompositionEnumFormat.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `VideoV1Composition` | `src/TwilioSdk/Models/VideoV1Composition.cs` |
 
 ### DeleteComposition
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteComposition(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteComposition(DeleteCompositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteCompositionRequest` | `src/TwilioSdk/Requests/VideoV1CompositionApi/DeleteCompositionRequest.cs` |
 
 ### FetchComposition
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchComposition(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchComposition(FetchCompositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `VideoV1Composition`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1Composition` | `Models/VideoV1Composition.cs` |
+| `FetchCompositionRequest` | `src/TwilioSdk/Requests/VideoV1CompositionApi/FetchCompositionRequest.cs` |
+| `VideoV1Composition` | `src/TwilioSdk/Models/VideoV1Composition.cs` |
 
 ### ListComposition
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListComposition(CompositionEnumStatus? status, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? roomSid, int? page, string? pageToken, long? pageSize = 50L, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-  - defaults: `pageSize` = `50L`
-- **Query params (wire ← C#)**: `Status` ← `status`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `RoomSid` ← `roomSid`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListComposition(ListCompositionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Status` ← `Status`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `RoomSid` ← `RoomSid`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCompositionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CompositionEnumStatus` | `Models/Enums/CompositionEnumStatus.cs` |
-| `ListCompositionResponse` | `Models/ListCompositionResponse.cs` |
+| `ListCompositionRequest` | `src/TwilioSdk/Requests/VideoV1CompositionApi/ListCompositionRequest.cs` |
+| `CompositionEnumStatus` | `src/TwilioSdk/Models/Enums/CompositionEnumStatus.cs` |
+| `ListCompositionResponse` | `src/TwilioSdk/Models/ListCompositionResponse.cs` |
 

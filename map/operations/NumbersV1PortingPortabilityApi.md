@@ -2,7 +2,7 @@
 
 # NumbersV1PortingPortabilityApi — operations
 
-Accessor: `client.NumbersV1PortingPortabilityApi` · Source: `Api/NumbersV1PortingPortabilityApi.cs` · 1 operation
+Accessor: `client.NumbersV1PortingPortabilityApi` · Source: `src/TwilioSdk/Api/NumbersV1PortingPortabilityApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,14 +10,14 @@ Accessor: `client.NumbersV1PortingPortabilityApi` · Source: `Api/NumbersV1Porti
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPortingPortability(string phoneNumber, string? targetAccountSid, string? addressSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `targetAccountSid` — nullable, no default → **must pass explicitly**
-  - `addressSid` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `TargetAccountSid` ← `targetAccountSid`, `AddressSid` ← `addressSid`
+- **Signature**: `FetchPortingPortability(FetchPortingPortabilityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PhoneNumber`
+- **Query params (wire ← C#)**: `TargetAccountSid` ← `TargetAccountSid`, `AddressSid` ← `AddressSid`
 - **Returns**: `NumbersV1PortingPortability`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1PortingPortability` | `Models/NumbersV1PortingPortability.cs` |
+| `FetchPortingPortabilityRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortabilityApi/FetchPortingPortabilityRequest.cs` |
+| `NumbersV1PortingPortability` | `src/TwilioSdk/Models/NumbersV1PortingPortability.cs` |
 

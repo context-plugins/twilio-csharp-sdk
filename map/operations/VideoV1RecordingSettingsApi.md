@@ -2,7 +2,7 @@
 
 # VideoV1RecordingSettingsApi — operations
 
-Accessor: `client.VideoV1RecordingSettingsApi` · Source: `Api/VideoV1RecordingSettingsApi.cs` · 2 operations
+Accessor: `client.VideoV1RecordingSettingsApi` · Source: `src/TwilioSdk/Api/VideoV1RecordingSettingsApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,25 @@ Accessor: `client.VideoV1RecordingSettingsApi` · Source: `Api/VideoV1RecordingS
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateRecordingSettings(string friendlyName, string? awsCredentialsSid, string? encryptionKeySid, string? awsS3Url, bool? awsStorageEnabled, bool? encryptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`awsCredentialsSid` … `encryptionEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateRecordingSettings(CreateRecordingSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`
 - **Returns**: `VideoV1RecordingSettings`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RecordingSettings` | `Models/VideoV1RecordingSettings.cs` |
+| `CreateRecordingSettingsRequest` | `src/TwilioSdk/Requests/VideoV1RecordingSettingsApi/CreateRecordingSettingsRequest.cs` |
+| `VideoV1RecordingSettings` | `src/TwilioSdk/Models/VideoV1RecordingSettings.cs` |
 
 ### FetchRecordingSettings
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRecordingSettings(RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRecordingSettings(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `VideoV1RecordingSettings`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RecordingSettings` | `Models/VideoV1RecordingSettings.cs` |
+| `VideoV1RecordingSettings` | `src/TwilioSdk/Models/VideoV1RecordingSettings.cs` |
 

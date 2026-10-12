@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkspaceStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkspaceStatistics` · Source: `Api/TaskrouterV1WorkspaceStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkspaceStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkspaceStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkspaceStatistics` · Source: `Api/TaskrouterV1W
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkspaceStatistics(string workspaceSid, int? minutes, DateTimeOffset? startDate, DateTimeOffset? endDate, string? taskChannel, string? splitByWaitTime, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`minutes` … `splitByWaitTime`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Minutes` ← `minutes`, `StartDate` ← `startDate`, `EndDate` ← `endDate`, `TaskChannel` ← `taskChannel`, `SplitByWaitTime` ← `splitByWaitTime`
+- **Signature**: `FetchWorkspaceStatistics(FetchWorkspaceStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `EndDate` ← `EndDate`, `TaskChannel` ← `TaskChannel`, `SplitByWaitTime` ← `SplitByWaitTime`
 - **Returns**: `TaskrouterV1WorkspaceWorkspaceStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkspaceStatistics` | `Models/TaskrouterV1WorkspaceWorkspaceStatistics.cs` |
+| `FetchWorkspaceStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkspaceStatistics/FetchWorkspaceStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkspaceStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkspaceStatistics.cs` |
 

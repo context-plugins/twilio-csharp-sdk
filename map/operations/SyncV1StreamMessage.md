@@ -2,7 +2,7 @@
 
 # SyncV1StreamMessage — operations
 
-Accessor: `client.SyncV1StreamMessage` · Source: `Api/SyncV1StreamMessage.cs` · 1 operation
+Accessor: `client.SyncV1StreamMessage` · Source: `src/TwilioSdk/Api/SyncV1StreamMessage.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.SyncV1StreamMessage` · Source: `Api/SyncV1StreamMessage.cs` �
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateStreamMessage(string serviceSid, string streamSid, object data, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateStreamMessage(CreateStreamMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `StreamSid`, `Data`
 - **Returns**: `SyncV1ServiceSyncStreamStreamMessage`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncStreamStreamMessage` | `Models/SyncV1ServiceSyncStreamStreamMessage.cs` |
+| `CreateStreamMessageRequest` | `src/TwilioSdk/Requests/SyncV1StreamMessage/CreateStreamMessageRequest.cs` |
+| `SyncV1ServiceSyncStreamStreamMessage` | `src/TwilioSdk/Models/SyncV1ServiceSyncStreamStreamMessage.cs` |
 

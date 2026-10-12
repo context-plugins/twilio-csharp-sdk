@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkerChannel — operations
 
-Accessor: `client.TaskrouterV1WorkerChannel` · Source: `Api/TaskrouterV1WorkerChannel.cs` · 3 operations
+Accessor: `client.TaskrouterV1WorkerChannel` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkerChannel.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,41 +10,42 @@ Accessor: `client.TaskrouterV1WorkerChannel` · Source: `Api/TaskrouterV1WorkerC
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkerChannel(string workspaceSid, string workerSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchWorkerChannel(FetchWorkerChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkerWorkerChannel` | `Models/TaskrouterV1WorkspaceWorkerWorkerChannel.cs` |
+| `FetchWorkerChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerChannel/FetchWorkerChannelRequest.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkerChannel` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkerChannel.cs` |
 
 ### ListWorkerChannel
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListWorkerChannel(string workspaceSid, string workerSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListWorkerChannel(ListWorkerChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListWorkerChannelResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListWorkerChannelResponse` | `Models/ListWorkerChannelResponse.cs` |
+| `ListWorkerChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerChannel/ListWorkerChannelRequest.cs` |
+| `ListWorkerChannelResponse` | `src/TwilioSdk/Models/ListWorkerChannelResponse.cs` |
 
 ### UpdateWorkerChannel
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateWorkerChannel(string workspaceSid, string workerSid, string sid, int? capacity, bool? available, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `capacity` — nullable, no default → **must pass explicitly**
-  - `available` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateWorkerChannel(UpdateWorkerChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkerWorkerChannel` | `Models/TaskrouterV1WorkspaceWorkerWorkerChannel.cs` |
+| `UpdateWorkerChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerChannel/UpdateWorkerChannelRequest.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkerChannel` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkerChannel.cs` |
 

@@ -2,7 +2,7 @@
 
 # StudioV1Step — operations
 
-Accessor: `client.StudioV1Step` · Source: `Api/StudioV1Step.cs` · 2 operations
+Accessor: `client.StudioV1Step` · Source: `src/TwilioSdk/Api/StudioV1Step.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,28 @@ Accessor: `client.StudioV1Step` · Source: `Api/StudioV1Step.cs` · 2 operations
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchStep(string flowSid, string engagementSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchStep(FetchStepRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `EngagementSid`, `Sid`
 - **Returns**: `StudioV1FlowEngagementStep`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowEngagementStep` | `Models/StudioV1FlowEngagementStep.cs` |
+| `FetchStepRequest` | `src/TwilioSdk/Requests/StudioV1Step/FetchStepRequest.cs` |
+| `StudioV1FlowEngagementStep` | `src/TwilioSdk/Models/StudioV1FlowEngagementStep.cs` |
 
 ### ListStep
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListStep(string flowSid, string engagementSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListStep(ListStepRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `EngagementSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListStepResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListStepResponse` | `Models/ListStepResponse.cs` |
+| `ListStepRequest` | `src/TwilioSdk/Requests/StudioV1Step/ListStepRequest.cs` |
+| `ListStepResponse` | `src/TwilioSdk/Models/ListStepResponse.cs` |
 

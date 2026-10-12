@@ -2,7 +2,7 @@
 
 # VerifyV2VerificationAttemptsSummaryApi — operations
 
-Accessor: `client.VerifyV2VerificationAttemptsSummaryApi` · Source: `Api/VerifyV2VerificationAttemptsSummaryApi.cs` · 1 operation
+Accessor: `client.VerifyV2VerificationAttemptsSummaryApi` · Source: `src/TwilioSdk/Api/VerifyV2VerificationAttemptsSummaryApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,14 +10,14 @@ Accessor: `client.VerifyV2VerificationAttemptsSummaryApi` · Source: `Api/Verify
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchVerificationAttemptsSummary(string? verifyServiceSid, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? country, VerificationAttemptsSummaryEnumChannels? channel, string? destinationPrefix, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`verifyServiceSid` … `destinationPrefix`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `VerifyServiceSid` ← `verifyServiceSid`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `Country` ← `country`, `Channel` ← `channel`, `DestinationPrefix` ← `destinationPrefix`
+- **Signature**: `FetchVerificationAttemptsSummary(FetchVerificationAttemptsSummaryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `VerifyServiceSid` ← `VerifyServiceSid`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `Country` ← `Country`, `Channel` ← `Channel`, `DestinationPrefix` ← `DestinationPrefix`
 - **Returns**: `VerifyV2VerificationAttemptsSummary`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerificationAttemptsSummaryEnumChannels` | `Models/Enums/VerificationAttemptsSummaryEnumChannels.cs` |
-| `VerifyV2VerificationAttemptsSummary` | `Models/VerifyV2VerificationAttemptsSummary.cs` |
+| `FetchVerificationAttemptsSummaryRequest` | `src/TwilioSdk/Requests/VerifyV2VerificationAttemptsSummaryApi/FetchVerificationAttemptsSummaryRequest.cs` |
+| `VerificationAttemptsSummaryEnumChannels` | `src/TwilioSdk/Models/Enums/VerificationAttemptsSummaryEnumChannels.cs` |
+| `VerifyV2VerificationAttemptsSummary` | `src/TwilioSdk/Models/VerifyV2VerificationAttemptsSummary.cs` |
 

@@ -2,7 +2,7 @@
 
 # TaskrouterV1TaskQueueBulkRealTimeStatistics — operations
 
-Accessor: `client.TaskrouterV1TaskQueueBulkRealTimeStatistics` · Source: `Api/TaskrouterV1TaskQueueBulkRealTimeStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1TaskQueueBulkRealTimeStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1TaskQueueBulkRealTimeStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,13 @@ Accessor: `client.TaskrouterV1TaskQueueBulkRealTimeStatistics` · Source: `Api/T
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateTaskQueueBulkRealTimeStatistics(string workspaceSid, object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateTaskQueueBulkRealTimeStatistics(CreateTaskQueueBulkRealTimeStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
 - **Returns**: `TaskrouterV1WorkspaceTaskQueueTaskQueueBulkRealTimeStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceTaskQueueTaskQueueBulkRealTimeStatistics` | `Models/TaskrouterV1WorkspaceTaskQueueTaskQueueBulkRealTimeStatistics.cs` |
+| `CreateTaskQueueBulkRealTimeStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskQueueBulkRealTimeStatistics/CreateTaskQueueBulkRealTimeStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceTaskQueueTaskQueueBulkRealTimeStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTaskQueueTaskQueueBulkRealTimeStatistics.cs` |
 

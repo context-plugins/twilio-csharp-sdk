@@ -2,7 +2,7 @@
 
 # NumbersV2ItemAssignment — operations
 
-Accessor: `client.NumbersV2ItemAssignment` · Source: `Api/NumbersV2ItemAssignment.cs` · 4 operations
+Accessor: `client.NumbersV2ItemAssignment` · Source: `src/TwilioSdk/Api/NumbersV2ItemAssignment.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.NumbersV2ItemAssignment` · Source: `Api/NumbersV2ItemAssignme
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateItemAssignment(string bundleSid, string objectSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateItemAssignment(CreateItemAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`, `ObjectSid`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleItemAssignment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceBundleItemAssignment` | `Models/NumbersV2RegulatoryComplianceBundleItemAssignment.cs` |
+| `CreateItemAssignmentRequest` | `src/TwilioSdk/Requests/NumbersV2ItemAssignment/CreateItemAssignmentRequest.cs` |
+| `NumbersV2RegulatoryComplianceBundleItemAssignment` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceBundleItemAssignment.cs` |
 
 ### DeleteItemAssignment
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteItemAssignment(string bundleSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteItemAssignment(DeleteItemAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteItemAssignmentRequest` | `src/TwilioSdk/Requests/NumbersV2ItemAssignment/DeleteItemAssignmentRequest.cs` |
 
 ### FetchItemAssignment
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchItemAssignment(string bundleSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchItemAssignment(FetchItemAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`, `Sid`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleItemAssignment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceBundleItemAssignment` | `Models/NumbersV2RegulatoryComplianceBundleItemAssignment.cs` |
+| `FetchItemAssignmentRequest` | `src/TwilioSdk/Requests/NumbersV2ItemAssignment/FetchItemAssignmentRequest.cs` |
+| `NumbersV2RegulatoryComplianceBundleItemAssignment` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceBundleItemAssignment.cs` |
 
 ### ListItemAssignment
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListItemAssignment(string bundleSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListItemAssignment(ListItemAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListItemAssignmentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListItemAssignmentResponse` | `Models/ListItemAssignmentResponse.cs` |
+| `ListItemAssignmentRequest` | `src/TwilioSdk/Requests/NumbersV2ItemAssignment/ListItemAssignmentRequest.cs` |
+| `ListItemAssignmentResponse` | `src/TwilioSdk/Models/ListItemAssignmentResponse.cs` |
 

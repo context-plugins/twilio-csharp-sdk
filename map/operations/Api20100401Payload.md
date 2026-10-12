@@ -2,40 +2,46 @@
 
 # Api20100401Payload — operations
 
-Accessor: `client.Api20100401Payload` · Source: `Api/Api20100401Payload.cs` · 3 operations
+Accessor: `client.Api20100401Payload` · Source: `src/TwilioSdk/Api/Api20100401Payload.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteRecordingAddOnResultPayload
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteRecordingAddOnResultPayload(string accountSid, string referenceSid, string addOnResultSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteRecordingAddOnResultPayload(DeleteRecordingAddOnResultPayloadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ReferenceSid`, `AddOnResultSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteRecordingAddOnResultPayloadRequest` | `src/TwilioSdk/Requests/Api20100401Payload/DeleteRecordingAddOnResultPayloadRequest.cs` |
 
 ### FetchRecordingAddOnResultPayload
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRecordingAddOnResultPayload(string accountSid, string referenceSid, string addOnResultSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRecordingAddOnResultPayload(FetchRecordingAddOnResultPayloadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ReferenceSid`, `AddOnResultSid`, `Sid`
 - **Returns**: `ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayload`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayload` | `Models/ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayload.cs` |
+| `FetchRecordingAddOnResultPayloadRequest` | `src/TwilioSdk/Requests/Api20100401Payload/FetchRecordingAddOnResultPayloadRequest.cs` |
+| `ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayload` | `src/TwilioSdk/Models/ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayload.cs` |
 
 ### ListRecordingAddOnResultPayload
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRecordingAddOnResultPayload(string accountSid, string referenceSid, string addOnResultSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRecordingAddOnResultPayload(ListRecordingAddOnResultPayloadRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ReferenceSid`, `AddOnResultSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRecordingAddOnResultPayloadResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListRecordingAddOnResultPayloadResponse` | `Models/ListRecordingAddOnResultPayloadResponse.cs` |
+| `ListRecordingAddOnResultPayloadRequest` | `src/TwilioSdk/Requests/Api20100401Payload/ListRecordingAddOnResultPayloadRequest.cs` |
+| `ListRecordingAddOnResultPayloadResponse` | `src/TwilioSdk/Models/ListRecordingAddOnResultPayloadResponse.cs` |
 

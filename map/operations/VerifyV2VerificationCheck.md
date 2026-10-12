@@ -2,7 +2,7 @@
 
 # VerifyV2VerificationCheck — operations
 
-Accessor: `client.VerifyV2VerificationCheck` · Source: `Api/VerifyV2VerificationCheck.cs` · 1 operation
+Accessor: `client.VerifyV2VerificationCheck` · Source: `src/TwilioSdk/Api/VerifyV2VerificationCheck.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,13 @@ Accessor: `client.VerifyV2VerificationCheck` · Source: `Api/VerifyV2Verificatio
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateVerificationCheck(string serviceSid, string? code, string? to, string? verificationSid, string? amount, string? payee, string? snaClientToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`code` … `snaClientToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateVerificationCheck(CreateVerificationCheckRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
 - **Returns**: `VerifyV2ServiceVerificationCheck`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceVerificationCheck` | `Models/VerifyV2ServiceVerificationCheck.cs` |
+| `CreateVerificationCheckRequest` | `src/TwilioSdk/Requests/VerifyV2VerificationCheck/CreateVerificationCheckRequest.cs` |
+| `VerifyV2ServiceVerificationCheck` | `src/TwilioSdk/Models/VerifyV2ServiceVerificationCheck.cs` |
 

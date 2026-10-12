@@ -2,7 +2,7 @@
 
 # NumbersV2BulkHostedNumberOrderApi — operations
 
-Accessor: `client.NumbersV2BulkHostedNumberOrderApi` · Source: `Api/NumbersV2BulkHostedNumberOrderApi.cs` · 2 operations
+Accessor: `client.NumbersV2BulkHostedNumberOrderApi` · Source: `src/TwilioSdk/Api/NumbersV2BulkHostedNumberOrderApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,26 +10,27 @@ Accessor: `client.NumbersV2BulkHostedNumberOrderApi` · Source: `Api/NumbersV2Bu
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBulkHostedNumberOrder(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateBulkHostedNumberOrder(CreateBulkHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `NumbersV2BulkHostedNumberOrder`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2BulkHostedNumberOrder` | `Models/NumbersV2BulkHostedNumberOrder.cs` |
+| `CreateBulkHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2BulkHostedNumberOrderApi/CreateBulkHostedNumberOrderRequest.cs` |
+| `NumbersV2BulkHostedNumberOrder` | `src/TwilioSdk/Models/NumbersV2BulkHostedNumberOrder.cs` |
 
 ### FetchBulkHostedNumberOrder
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchBulkHostedNumberOrder(string bulkHostingSid, string? orderStatus, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `orderStatus` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `OrderStatus` ← `orderStatus`
+- **Signature**: `FetchBulkHostedNumberOrder(FetchBulkHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BulkHostingSid`
+- **Query params (wire ← C#)**: `OrderStatus` ← `OrderStatus`
 - **Returns**: `NumbersV2BulkHostedNumberOrder`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2BulkHostedNumberOrder` | `Models/NumbersV2BulkHostedNumberOrder.cs` |
+| `FetchBulkHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2BulkHostedNumberOrderApi/FetchBulkHostedNumberOrderRequest.cs` |
+| `NumbersV2BulkHostedNumberOrder` | `src/TwilioSdk/Models/NumbersV2BulkHostedNumberOrder.cs` |
 

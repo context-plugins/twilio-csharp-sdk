@@ -2,7 +2,7 @@
 
 # LookupsV2PhoneNumber — operations
 
-Accessor: `client.LookupsV2PhoneNumber` · Source: `Api/LookupsV2PhoneNumber.cs` · 1 operation
+Accessor: `client.LookupsV2PhoneNumber` · Source: `src/TwilioSdk/Api/LookupsV2PhoneNumber.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.LookupsV2PhoneNumber` · Source: `Api/LookupsV2PhoneNumber.cs`
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPhoneNumber3(string phoneNumber, string? fields, string? countryCode, string? firstName, string? lastName, string? addressLine1, string? addressLine2, string? city, string? state, string? postalCode, string? addressCountryCode, string? nationalId, string? dateOfBirth, string? lastVerifiedDate, string? verificationSid, string? partnerSubId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 15 params (`fields` … `partnerSubId`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Fields` ← `fields`, `CountryCode` ← `countryCode`, `FirstName` ← `firstName`, `LastName` ← `lastName`, `AddressLine1` ← `addressLine1`, `AddressLine2` ← `addressLine2`, `City` ← `city`, `State` ← `state`, `PostalCode` ← `postalCode`, `AddressCountryCode` ← `addressCountryCode`, `NationalId` ← `nationalId`, `DateOfBirth` ← `dateOfBirth`, `LastVerifiedDate` ← `lastVerifiedDate`, `VerificationSid` ← `verificationSid`, `PartnerSubId` ← `partnerSubId`
+- **Signature**: `FetchPhoneNumber3(FetchPhoneNumber3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PhoneNumber`
+- **Query params (wire ← C#)**: `Fields` ← `Fields`, `CountryCode` ← `CountryCode`, `FirstName` ← `FirstName`, `LastName` ← `LastName`, `AddressLine1` ← `AddressLine1`, `AddressLine2` ← `AddressLine2`, `City` ← `City`, `State` ← `State`, `PostalCode` ← `PostalCode`, `AddressCountryCode` ← `AddressCountryCode`, `NationalId` ← `NationalId`, `DateOfBirth` ← `DateOfBirth`, `LastVerifiedDate` ← `LastVerifiedDate`, `VerificationSid` ← `VerificationSid`, `PartnerSubId` ← `PartnerSubId`
 - **Returns**: `LookupResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `LookupResponse` | `Models/LookupResponse.cs` |
+| `FetchPhoneNumber3Request` | `src/TwilioSdk/Requests/LookupsV2PhoneNumber/FetchPhoneNumber3Request.cs` |
+| `LookupResponse` | `src/TwilioSdk/Models/LookupResponse.cs` |
 

@@ -2,7 +2,7 @@
 
 # FlexV1ConfigurationApi — operations
 
-Accessor: `client.FlexV1ConfigurationApi` · Source: `Api/FlexV1ConfigurationApi.cs` · 2 operations
+Accessor: `client.FlexV1ConfigurationApi` · Source: `src/TwilioSdk/Api/FlexV1ConfigurationApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,26 +10,26 @@ Accessor: `client.FlexV1ConfigurationApi` · Source: `Api/FlexV1ConfigurationApi
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConfiguration3(string? uiVersion, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `uiVersion` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `UiVersion` ← `uiVersion`
+- **Signature**: `FetchConfiguration3(FetchConfiguration3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `UiVersion` ← `UiVersion`
 - **Returns**: `FlexV1Configuration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Configuration` | `Models/FlexV1Configuration.cs` |
+| `FetchConfiguration3Request` | `src/TwilioSdk/Requests/FlexV1ConfigurationApi/FetchConfiguration3Request.cs` |
+| `FlexV1Configuration` | `src/TwilioSdk/Models/FlexV1Configuration.cs` |
 
 ### UpdateConfiguration3
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConfiguration3(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateConfiguration3(UpdateConfiguration3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `FlexV1Configuration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Configuration` | `Models/FlexV1Configuration.cs` |
+| `UpdateConfiguration3Request` | `src/TwilioSdk/Requests/FlexV1ConfigurationApi/UpdateConfiguration3Request.cs` |
+| `FlexV1Configuration` | `src/TwilioSdk/Models/FlexV1Configuration.cs` |
 

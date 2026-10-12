@@ -2,7 +2,7 @@
 
 # VideoV1CompositionSettingsApi — operations
 
-Accessor: `client.VideoV1CompositionSettingsApi` · Source: `Api/VideoV1CompositionSettingsApi.cs` · 2 operations
+Accessor: `client.VideoV1CompositionSettingsApi` · Source: `src/TwilioSdk/Api/VideoV1CompositionSettingsApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,25 @@ Accessor: `client.VideoV1CompositionSettingsApi` · Source: `Api/VideoV1Composit
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCompositionSettings(string friendlyName, string? awsCredentialsSid, string? encryptionKeySid, string? awsS3Url, bool? awsStorageEnabled, bool? encryptionEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`awsCredentialsSid` … `encryptionEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateCompositionSettings(CreateCompositionSettingsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`
 - **Returns**: `VideoV1CompositionSettings`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1CompositionSettings` | `Models/VideoV1CompositionSettings.cs` |
+| `CreateCompositionSettingsRequest` | `src/TwilioSdk/Requests/VideoV1CompositionSettingsApi/CreateCompositionSettingsRequest.cs` |
+| `VideoV1CompositionSettings` | `src/TwilioSdk/Models/VideoV1CompositionSettings.cs` |
 
 ### FetchCompositionSettings
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCompositionSettings(RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCompositionSettings(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `VideoV1CompositionSettings`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1CompositionSettings` | `Models/VideoV1CompositionSettings.cs` |
+| `VideoV1CompositionSettings` | `src/TwilioSdk/Models/VideoV1CompositionSettings.cs` |
 

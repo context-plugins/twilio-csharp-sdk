@@ -2,7 +2,7 @@
 
 # NumbersV1SigningRequestConfigurationApi — operations
 
-Accessor: `client.NumbersV1SigningRequestConfigurationApi` · Source: `Api/NumbersV1SigningRequestConfigurationApi.cs` · 2 operations
+Accessor: `client.NumbersV1SigningRequestConfigurationApi` · Source: `src/TwilioSdk/Api/NumbersV1SigningRequestConfigurationApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,26 +10,26 @@ Accessor: `client.NumbersV1SigningRequestConfigurationApi` · Source: `Api/Numbe
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSigningRequestConfiguration(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateSigningRequestConfiguration(CreateSigningRequestConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `NumbersV1SigningRequestConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1SigningRequestConfiguration` | `Models/NumbersV1SigningRequestConfiguration.cs` |
+| `CreateSigningRequestConfigurationRequest` | `src/TwilioSdk/Requests/NumbersV1SigningRequestConfigurationApi/CreateSigningRequestConfigurationRequest.cs` |
+| `NumbersV1SigningRequestConfiguration` | `src/TwilioSdk/Models/NumbersV1SigningRequestConfiguration.cs` |
 
 ### ListSigningRequestConfiguration
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSigningRequestConfiguration(string? country, string? product, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`country` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Country` ← `country`, `Product` ← `product`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSigningRequestConfiguration(ListSigningRequestConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Country` ← `Country`, `Product` ← `Product`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSigningRequestConfigurationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSigningRequestConfigurationResponse` | `Models/ListSigningRequestConfigurationResponse.cs` |
+| `ListSigningRequestConfigurationRequest` | `src/TwilioSdk/Requests/NumbersV1SigningRequestConfigurationApi/ListSigningRequestConfigurationRequest.cs` |
+| `ListSigningRequestConfigurationResponse` | `src/TwilioSdk/Models/ListSigningRequestConfigurationResponse.cs` |
 

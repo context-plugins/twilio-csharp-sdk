@@ -2,7 +2,7 @@
 
 # TrusthubV1CustomerProfilesEvaluations — operations
 
-Accessor: `client.TrusthubV1CustomerProfilesEvaluations` · Source: `Api/TrusthubV1CustomerProfilesEvaluations.cs` · 3 operations
+Accessor: `client.TrusthubV1CustomerProfilesEvaluations` · Source: `src/TwilioSdk/Api/TrusthubV1CustomerProfilesEvaluations.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,39 +10,42 @@ Accessor: `client.TrusthubV1CustomerProfilesEvaluations` · Source: `Api/Trusthu
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCustomerProfileEvaluation(string customerProfileSid, string policySid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateCustomerProfileEvaluation(CreateCustomerProfileEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`, `PolicySid`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEvaluation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1CustomerProfileCustomerProfileEvaluation` | `Models/TrusthubV1CustomerProfileCustomerProfileEvaluation.cs` |
+| `CreateCustomerProfileEvaluationRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEvaluations/CreateCustomerProfileEvaluationRequest.cs` |
+| `TrusthubV1CustomerProfileCustomerProfileEvaluation` | `src/TwilioSdk/Models/TrusthubV1CustomerProfileCustomerProfileEvaluation.cs` |
 
 ### FetchCustomerProfileEvaluation
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCustomerProfileEvaluation(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCustomerProfileEvaluation(FetchCustomerProfileEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`, `Sid`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEvaluation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1CustomerProfileCustomerProfileEvaluation` | `Models/TrusthubV1CustomerProfileCustomerProfileEvaluation.cs` |
+| `FetchCustomerProfileEvaluationRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEvaluations/FetchCustomerProfileEvaluationRequest.cs` |
+| `TrusthubV1CustomerProfileCustomerProfileEvaluation` | `src/TwilioSdk/Models/TrusthubV1CustomerProfileCustomerProfileEvaluation.cs` |
 
 ### ListCustomerProfileEvaluation
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCustomerProfileEvaluation(string customerProfileSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCustomerProfileEvaluation(ListCustomerProfileEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCustomerProfileEvaluationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListCustomerProfileEvaluationResponse` | `Models/ListCustomerProfileEvaluationResponse.cs` |
+| `ListCustomerProfileEvaluationRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEvaluations/ListCustomerProfileEvaluationRequest.cs` |
+| `ListCustomerProfileEvaluationResponse` | `src/TwilioSdk/Models/ListCustomerProfileEvaluationResponse.cs` |
 

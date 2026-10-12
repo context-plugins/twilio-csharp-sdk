@@ -2,7 +2,7 @@
 
 # FlexV1Assessments — operations
 
-Accessor: `client.FlexV1Assessments` · Source: `Api/FlexV1Assessments.cs` · 3 operations
+Accessor: `client.FlexV1Assessments` · Source: `src/TwilioSdk/Api/FlexV1Assessments.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,39 +10,41 @@ Accessor: `client.FlexV1Assessments` · Source: `Api/FlexV1Assessments.cs` · 3 
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInsightsAssessments(string? authorization, string categorySid, string categoryName, string segmentId, string agentId, double offset, string metricId, string metricName, string answerText, string answerId, string questionnaireSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateInsightsAssessments(CreateInsightsAssessmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CategorySid`, `CategoryName`, `SegmentId`, `AgentId`, `Offset`, `MetricId`, `MetricName`, `AnswerText`, `AnswerId`, `QuestionnaireSid`
 - **Returns**: `FlexV1InsightsAssessments`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsAssessments` | `Models/FlexV1InsightsAssessments.cs` |
+| `CreateInsightsAssessmentsRequest` | `src/TwilioSdk/Requests/FlexV1Assessments/CreateInsightsAssessmentsRequest.cs` |
+| `FlexV1InsightsAssessments` | `src/TwilioSdk/Models/FlexV1InsightsAssessments.cs` |
 
 ### ListInsightsAssessments
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInsightsAssessments(string? segmentId, long? pageSize, int? page, string? pageToken, string? authorization, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`segmentId` … `authorization`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `SegmentId` ← `segmentId`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInsightsAssessments(ListInsightsAssessmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `SegmentId` ← `SegmentId`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInsightsAssessmentsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInsightsAssessmentsResponse` | `Models/ListInsightsAssessmentsResponse.cs` |
+| `ListInsightsAssessmentsRequest` | `src/TwilioSdk/Requests/FlexV1Assessments/ListInsightsAssessmentsRequest.cs` |
+| `ListInsightsAssessmentsResponse` | `src/TwilioSdk/Models/ListInsightsAssessmentsResponse.cs` |
 
 ### UpdateInsightsAssessments
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateInsightsAssessments(string assessmentSid, string? authorization, double offset, string answerText, string answerId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `authorization` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateInsightsAssessments(UpdateInsightsAssessmentsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AssessmentSid`, `Offset`, `AnswerText`, `AnswerId`
 - **Returns**: `FlexV1InsightsAssessments`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InsightsAssessments` | `Models/FlexV1InsightsAssessments.cs` |
+| `UpdateInsightsAssessmentsRequest` | `src/TwilioSdk/Requests/FlexV1Assessments/UpdateInsightsAssessmentsRequest.cs` |
+| `FlexV1InsightsAssessments` | `src/TwilioSdk/Models/FlexV1InsightsAssessments.cs` |
 

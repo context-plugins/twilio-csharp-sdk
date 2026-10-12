@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkerReservation — operations
 
-Accessor: `client.TaskrouterV1WorkerReservation` · Source: `Api/TaskrouterV1WorkerReservation.cs` · 3 operations
+Accessor: `client.TaskrouterV1WorkerReservation` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkerReservation.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,43 +10,47 @@ Accessor: `client.TaskrouterV1WorkerReservation` · Source: `Api/TaskrouterV1Wor
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkerReservation(string workspaceSid, string workerSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchWorkerReservation(FetchWorkerReservationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerReservation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkerWorkerReservation` | `Models/TaskrouterV1WorkspaceWorkerWorkerReservation.cs` |
+| `FetchWorkerReservationRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerReservation/FetchWorkerReservationRequest.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkerReservation` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkerReservation.cs` |
 
 ### ListWorkerReservation
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListWorkerReservation(string workspaceSid, string workerSid, WorkerReservationEnumStatus? reservationStatus, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`reservationStatus` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `ReservationStatus` ← `reservationStatus`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListWorkerReservation(ListWorkerReservationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`
+- **Query params (wire ← C#)**: `ReservationStatus` ← `ReservationStatus`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListWorkerReservationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `WorkerReservationEnumStatus` | `Models/Enums/WorkerReservationEnumStatus.cs` |
-| `ListWorkerReservationResponse` | `Models/ListWorkerReservationResponse.cs` |
+| `ListWorkerReservationRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerReservation/ListWorkerReservationRequest.cs` |
+| `WorkerReservationEnumStatus` | `src/TwilioSdk/Models/Enums/WorkerReservationEnumStatus.cs` |
+| `ListWorkerReservationResponse` | `src/TwilioSdk/Models/ListWorkerReservationResponse.cs` |
 
 ### UpdateWorkerReservation
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateWorkerReservation(string workspaceSid, string workerSid, string sid, string? ifMatch, WorkerReservationEnumStatus? reservationStatus, string? workerActivitySid, string? instruction, string? dequeuePostWorkActivitySid, string? dequeueFrom, string? dequeueRecord, int? dequeueTimeout, string? dequeueTo, string? dequeueStatusCallbackUrl, string? callFrom, string? callRecord, int? callTimeout, string? callTo, string? callUrl, string? callStatusCallbackUrl, bool? callAccept, string? redirectCallSid, bool? redirectAccept, string? redirectUrl, string? to, string? from, string? statusCallback, AmdStatusCallbackMethod? statusCallbackMethod, IReadOnlyList<CallEnumEvent>? statusCallbackEvent, int? timeout, bool? record, bool? muted, string? beep, bool? startConferenceOnEnter, bool? endConferenceOnExit, string? waitUrl, AmdStatusCallbackMethod? waitMethod, bool? earlyMedia, int? maxParticipants, string? conferenceStatusCallback, AmdStatusCallbackMethod? conferenceStatusCallbackMethod, IReadOnlyList<WorkerReservationEnumConferenceEvent>? conferenceStatusCallbackEvent, string? conferenceRecord, string? conferenceTrim, string? recordingChannels, string? recordingStatusCallback, AmdStatusCallbackMethod? recordingStatusCallbackMethod, string? conferenceRecordingStatusCallback, AmdStatusCallbackMethod? conferenceRecordingStatusCallbackMethod, string? region, string? sipAuthUsername, string? sipAuthPassword, IReadOnlyList<string>? dequeueStatusCallbackEvent, string? postWorkActivitySid, bool? endConferenceOnCustomerExit, bool? beepOnCustomerEntrance, string? jitterBufferSize, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 53 params (`ifMatch` … `jitterBufferSize`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateWorkerReservation(UpdateWorkerReservationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerReservation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `WorkerReservationEnumStatus` | `Models/Enums/WorkerReservationEnumStatus.cs` |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `CallEnumEvent` | `Models/Enums/CallEnumEvent.cs` |
-| `WorkerReservationEnumConferenceEvent` | `Models/Enums/WorkerReservationEnumConferenceEvent.cs` |
-| `TaskrouterV1WorkspaceWorkerWorkerReservation` | `Models/TaskrouterV1WorkspaceWorkerWorkerReservation.cs` |
+| `UpdateWorkerReservationRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerReservation/UpdateWorkerReservationRequest.cs` |
+| `WorkerReservationEnumStatus` | `src/TwilioSdk/Models/Enums/WorkerReservationEnumStatus.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `CallEnumEvent` | `src/TwilioSdk/Models/Enums/CallEnumEvent.cs` |
+| `WorkerReservationEnumConferenceEvent` | `src/TwilioSdk/Models/Enums/WorkerReservationEnumConferenceEvent.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkerReservation` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkerReservation.cs` |
 

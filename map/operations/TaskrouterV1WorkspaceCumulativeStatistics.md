@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkspaceCumulativeStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkspaceCumulativeStatistics` · Source: `Api/TaskrouterV1WorkspaceCumulativeStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkspaceCumulativeStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkspaceCumulativeStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkspaceCumulativeStatistics` · Source: `Api/Tas
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkspaceCumulativeStatistics(string workspaceSid, DateTimeOffset? endDate, int? minutes, DateTimeOffset? startDate, string? taskChannel, string? splitByWaitTime, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`endDate` … `splitByWaitTime`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `EndDate` ← `endDate`, `Minutes` ← `minutes`, `StartDate` ← `startDate`, `TaskChannel` ← `taskChannel`, `SplitByWaitTime` ← `splitByWaitTime`
+- **Signature**: `FetchWorkspaceCumulativeStatistics(FetchWorkspaceCumulativeStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `EndDate` ← `EndDate`, `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `TaskChannel` ← `TaskChannel`, `SplitByWaitTime` ← `SplitByWaitTime`
 - **Returns**: `TaskrouterV1WorkspaceWorkspaceCumulativeStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkspaceCumulativeStatistics` | `Models/TaskrouterV1WorkspaceWorkspaceCumulativeStatistics.cs` |
+| `FetchWorkspaceCumulativeStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkspaceCumulativeStatistics/FetchWorkspaceCumulativeStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkspaceCumulativeStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkspaceCumulativeStatistics.cs` |
 

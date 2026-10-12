@@ -2,7 +2,7 @@
 
 # FlexV1InteractionChannel — operations
 
-Accessor: `client.FlexV1InteractionChannel` · Source: `Api/FlexV1InteractionChannel.cs` · 3 operations
+Accessor: `client.FlexV1InteractionChannel` · Source: `src/TwilioSdk/Api/FlexV1InteractionChannel.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,41 +10,43 @@ Accessor: `client.FlexV1InteractionChannel` · Source: `Api/FlexV1InteractionCha
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchInteractionChannel(string interactionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchInteractionChannel(FetchInteractionChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InteractionSid`, `Sid`
 - **Returns**: `FlexV1InteractionInteractionChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InteractionInteractionChannel` | `Models/FlexV1InteractionInteractionChannel.cs` |
+| `FetchInteractionChannelRequest` | `src/TwilioSdk/Requests/FlexV1InteractionChannel/FetchInteractionChannelRequest.cs` |
+| `FlexV1InteractionInteractionChannel` | `src/TwilioSdk/Models/FlexV1InteractionInteractionChannel.cs` |
 
 ### ListInteractionChannel
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInteractionChannel(string interactionSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInteractionChannel(ListInteractionChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InteractionSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInteractionChannelResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInteractionChannelResponse` | `Models/ListInteractionChannelResponse.cs` |
+| `ListInteractionChannelRequest` | `src/TwilioSdk/Requests/FlexV1InteractionChannel/ListInteractionChannelRequest.cs` |
+| `ListInteractionChannelResponse` | `src/TwilioSdk/Models/ListInteractionChannelResponse.cs` |
 
 ### UpdateInteractionChannel
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateInteractionChannel(string interactionSid, string sid, InteractionChannelEnumUpdateChannelStatus status, object? routing, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `routing` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateInteractionChannel(UpdateInteractionChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InteractionSid`, `Sid`, `Status`
 - **Returns**: `FlexV1InteractionInteractionChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InteractionChannelEnumUpdateChannelStatus` | `Models/Enums/InteractionChannelEnumUpdateChannelStatus.cs` |
-| `FlexV1InteractionInteractionChannel` | `Models/FlexV1InteractionInteractionChannel.cs` |
+| `UpdateInteractionChannelRequest` | `src/TwilioSdk/Requests/FlexV1InteractionChannel/UpdateInteractionChannelRequest.cs` |
+| `InteractionChannelEnumUpdateChannelStatus` | `src/TwilioSdk/Models/Enums/InteractionChannelEnumUpdateChannelStatus.cs` |
+| `FlexV1InteractionInteractionChannel` | `src/TwilioSdk/Models/FlexV1InteractionInteractionChannel.cs` |
 

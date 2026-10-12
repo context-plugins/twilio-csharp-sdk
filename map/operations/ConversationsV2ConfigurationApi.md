@@ -2,7 +2,7 @@
 
 # ConversationsV2ConfigurationApi — operations
 
-Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/ConversationsV2ConfigurationApi.cs` · 5 operations
+Accessor: `client.ConversationsV2ConfigurationApi` · Source: `src/TwilioSdk/Api/ConversationsV2ConfigurationApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,85 +10,85 @@ Accessor: `client.ConversationsV2ConfigurationApi` · Source: `Api/Conversations
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateConfiguration(string? idempotencyKey, V2ControlPlaneConfigurationsRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `idempotencyKey` — nullable, no default → **must pass explicitly**
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateConfiguration(CreateConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `ConversationsV2OperationAccepted`
-- **Error**: `SdkException<CreateConfigurationError>` — **Case A (typed)**
+- **Error**: `ApiException<CreateConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 409, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `V2ControlPlaneConfigurationsRequest` | `Models/V2ControlPlaneConfigurationsRequest.cs` |
-| `ConversationsV2OperationAccepted` | `Models/ConversationsV2OperationAccepted.cs` |
-| `CreateConfigurationError` | `Errors/CreateConfigurationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `CreateConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV2ConfigurationApi/CreateConfigurationRequest.cs` |
+| `V2ControlPlaneConfigurationsRequest` | `src/TwilioSdk/Models/V2ControlPlaneConfigurationsRequest.cs` |
+| `ConversationsV2OperationAccepted` | `src/TwilioSdk/Models/ConversationsV2OperationAccepted.cs` |
+| `CreateConfigurationError` | `src/TwilioSdk/Errors/CreateConfigurationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### DeleteConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteConfiguration(string sid, string? idempotencyKey, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `idempotencyKey` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteConfiguration(DeleteConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV2OperationAccepted`
-- **Error**: `SdkException<DeleteConfigurationError>` — **Case A (typed)**
+- **Error**: `ApiException<DeleteConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [404, 409, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV2OperationAccepted` | `Models/ConversationsV2OperationAccepted.cs` |
-| `DeleteConfigurationError` | `Errors/DeleteConfigurationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `DeleteConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV2ConfigurationApi/DeleteConfigurationRequest.cs` |
+| `ConversationsV2OperationAccepted` | `src/TwilioSdk/Models/ConversationsV2OperationAccepted.cs` |
+| `DeleteConfigurationError` | `src/TwilioSdk/Errors/DeleteConfigurationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### FetchConfiguration2
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConfiguration2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConfiguration2(FetchConfiguration2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV2Configuration`
-- **Error**: `SdkException<FetchConfiguration2Error>` — **Case A (typed)**
+- **Error**: `ApiException<FetchConfiguration2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [404, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV2Configuration` | `Models/ConversationsV2Configuration.cs` |
-| `FetchConfiguration2Error` | `Errors/FetchConfiguration2Error.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `FetchConfiguration2Request` | `src/TwilioSdk/Requests/ConversationsV2ConfigurationApi/FetchConfiguration2Request.cs` |
+| `ConversationsV2Configuration` | `src/TwilioSdk/Models/ConversationsV2Configuration.cs` |
+| `FetchConfiguration2Error` | `src/TwilioSdk/Errors/FetchConfiguration2Error.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### ListConfiguration
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConfiguration(string? pageToken, string? memoryStoreId, int? pageSize = 50, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageToken` — nullable, no default → **must pass explicitly**
-  - `memoryStoreId` — nullable, no default → **must pass explicitly**
-  - defaults: `pageSize` = `50`
-- **Query params (wire ← C#)**: `pageSize` ← `pageSize`, `pageToken` ← `pageToken`, `memoryStoreId` ← `memoryStoreId`
+- **Signature**: `ListConfiguration(ListConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `pageSize` ← `PageSize`, `pageToken` ← `PageToken`, `memoryStoreId` ← `MemoryStoreId`
 - **Returns**: `V2ControlPlaneConfigurationsResponse`
-- **Error**: `SdkException<ListConfigurationError>` — **Case A (typed)**
+- **Error**: `ApiException<ListConfigurationError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `V2ControlPlaneConfigurationsResponse` | `Models/V2ControlPlaneConfigurationsResponse.cs` |
-| `ListConfigurationError` | `Errors/ListConfigurationError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `ListConfigurationRequest` | `src/TwilioSdk/Requests/ConversationsV2ConfigurationApi/ListConfigurationRequest.cs` |
+| `V2ControlPlaneConfigurationsResponse` | `src/TwilioSdk/Models/V2ControlPlaneConfigurationsResponse.cs` |
+| `ListConfigurationError` | `src/TwilioSdk/Errors/ListConfigurationError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### UpdateConfiguration2
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConfiguration2(string sid, string? idempotencyKey, V2ControlPlaneConfigurationsRequest1? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `idempotencyKey` — nullable, no default → **must pass explicitly**
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateConfiguration2(UpdateConfiguration2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV2OperationAccepted`
-- **Error**: `SdkException<UpdateConfiguration2Error>` — **Case A (typed)**
+- **Error**: `ApiException<UpdateConfiguration2Error>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404, 409, 429, 500, 503] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `V2ControlPlaneConfigurationsRequest1` | `Models/V2ControlPlaneConfigurationsRequest1.cs` |
-| `ConversationsV2OperationAccepted` | `Models/ConversationsV2OperationAccepted.cs` |
-| `UpdateConfiguration2Error` | `Errors/UpdateConfiguration2Error.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `UpdateConfiguration2Request` | `src/TwilioSdk/Requests/ConversationsV2ConfigurationApi/UpdateConfiguration2Request.cs` |
+| `V2ControlPlaneConfigurationsRequest1` | `src/TwilioSdk/Models/V2ControlPlaneConfigurationsRequest1.cs` |
+| `ConversationsV2OperationAccepted` | `src/TwilioSdk/Models/ConversationsV2OperationAccepted.cs` |
+| `UpdateConfiguration2Error` | `src/TwilioSdk/Errors/UpdateConfiguration2Error.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 

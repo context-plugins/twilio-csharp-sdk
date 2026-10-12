@@ -2,7 +2,7 @@
 
 # ConversationsV1Binding — operations
 
-Accessor: `client.ConversationsV1Binding` · Source: `Api/ConversationsV1Binding.cs` · 3 operations
+Accessor: `client.ConversationsV1Binding` · Source: `src/TwilioSdk/Api/ConversationsV1Binding.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,34 +10,42 @@ Accessor: `client.ConversationsV1Binding` · Source: `Api/ConversationsV1Binding
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteServiceBinding(string chatServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteServiceBinding(DeleteServiceBindingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteServiceBindingRequest` | `src/TwilioSdk/Requests/ConversationsV1Binding/DeleteServiceBindingRequest.cs` |
 
 ### FetchServiceBinding
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceBinding(string chatServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceBinding(FetchServiceBindingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `Sid`
 - **Returns**: `ConversationsV1ServiceServiceBinding`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceBinding` | `Models/ConversationsV1ServiceServiceBinding.cs` |
+| `FetchServiceBindingRequest` | `src/TwilioSdk/Requests/ConversationsV1Binding/FetchServiceBindingRequest.cs` |
+| `ConversationsV1ServiceServiceBinding` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceBinding.cs` |
 
 ### ListServiceBinding
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListServiceBinding(string chatServiceSid, IReadOnlyList<ServiceBindingEnumBindingType>? bindingType, IReadOnlyList<string>? identity, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`bindingType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `BindingType` ← `bindingType`, `Identity` ← `identity`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListServiceBinding(ListServiceBindingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`
+- **Query params (wire ← C#)**: `BindingType` ← `BindingType`, `Identity` ← `Identity`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceBindingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceBindingEnumBindingType` | `Models/Enums/ServiceBindingEnumBindingType.cs` |
-| `ListServiceBindingResponse` | `Models/ListServiceBindingResponse.cs` |
+| `ListServiceBindingRequest` | `src/TwilioSdk/Requests/ConversationsV1Binding/ListServiceBindingRequest.cs` |
+| `ServiceBindingEnumBindingType` | `src/TwilioSdk/Models/Enums/ServiceBindingEnumBindingType.cs` |
+| `ListServiceBindingResponse` | `src/TwilioSdk/Models/ListServiceBindingResponse.cs` |
 

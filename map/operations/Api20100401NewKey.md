@@ -2,19 +2,20 @@
 
 # Api20100401NewKey — operations
 
-Accessor: `client.Api20100401NewKey` · Source: `Api/Api20100401NewKey.cs` · 1 operation
+Accessor: `client.Api20100401NewKey` · Source: `src/TwilioSdk/Api/Api20100401NewKey.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateNewKey
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateNewKey(string accountSid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateNewKey(CreateNewKeyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
 - **Returns**: `ApiV2010AccountNewKey`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountNewKey` | `Models/ApiV2010AccountNewKey.cs` |
+| `CreateNewKeyRequest` | `src/TwilioSdk/Requests/Api20100401NewKey/CreateNewKeyRequest.cs` |
+| `ApiV2010AccountNewKey` | `src/TwilioSdk/Models/ApiV2010AccountNewKey.cs` |
 

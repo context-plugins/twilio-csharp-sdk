@@ -2,51 +2,59 @@
 
 # Api20100401AuthCallsIpAccessControlListMapping — operations
 
-Accessor: `client.Api20100401AuthCallsIpAccessControlListMapping` · Source: `Api/Api20100401AuthCallsIpAccessControlListMapping.cs` · 4 operations
+Accessor: `client.Api20100401AuthCallsIpAccessControlListMapping` · Source: `src/TwilioSdk/Api/Api20100401AuthCallsIpAccessControlListMapping.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateSipAuthCallsIpAccessControlListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, string ipAccessControlListSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateSipAuthCallsIpAccessControlListMapping(CreateSipAuthCallsIpAccessControlListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`, `IpAccessControlListSid`
 - **Returns**: `SipAuthCallsIpAccessControlListMapping`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SipAuthCallsIpAccessControlListMapping` | `Models/SipAuthCallsIpAccessControlListMapping.cs` |
+| `CreateSipAuthCallsIpAccessControlListMappingRequest` | `src/TwilioSdk/Requests/Api20100401AuthCallsIpAccessControlListMapping/CreateSipAuthCallsIpAccessControlListMappingRequest.cs` |
+| `SipAuthCallsIpAccessControlListMapping` | `src/TwilioSdk/Models/SipAuthCallsIpAccessControlListMapping.cs` |
 
 ### DeleteSipAuthCallsIpAccessControlListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSipAuthCallsIpAccessControlListMapping(DeleteSipAuthCallsIpAccessControlListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSipAuthCallsIpAccessControlListMappingRequest` | `src/TwilioSdk/Requests/Api20100401AuthCallsIpAccessControlListMapping/DeleteSipAuthCallsIpAccessControlListMappingRequest.cs` |
 
 ### FetchSipAuthCallsIpAccessControlListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSipAuthCallsIpAccessControlListMapping(FetchSipAuthCallsIpAccessControlListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`, `Sid`
 - **Returns**: `SipAuthCallsIpAccessControlListMapping`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SipAuthCallsIpAccessControlListMapping` | `Models/SipAuthCallsIpAccessControlListMapping.cs` |
+| `FetchSipAuthCallsIpAccessControlListMappingRequest` | `src/TwilioSdk/Requests/Api20100401AuthCallsIpAccessControlListMapping/FetchSipAuthCallsIpAccessControlListMappingRequest.cs` |
+| `SipAuthCallsIpAccessControlListMapping` | `src/TwilioSdk/Models/SipAuthCallsIpAccessControlListMapping.cs` |
 
 ### ListSipAuthCallsIpAccessControlListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSipAuthCallsIpAccessControlListMapping(string accountSid, string domainSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSipAuthCallsIpAccessControlListMapping(ListSipAuthCallsIpAccessControlListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSipAuthCallsIpAccessControlListMappingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSipAuthCallsIpAccessControlListMappingResponse` | `Models/ListSipAuthCallsIpAccessControlListMappingResponse.cs` |
+| `ListSipAuthCallsIpAccessControlListMappingRequest` | `src/TwilioSdk/Requests/Api20100401AuthCallsIpAccessControlListMapping/ListSipAuthCallsIpAccessControlListMappingRequest.cs` |
+| `ListSipAuthCallsIpAccessControlListMappingResponse` | `src/TwilioSdk/Models/ListSipAuthCallsIpAccessControlListMappingResponse.cs` |
 

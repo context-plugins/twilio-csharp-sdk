@@ -2,7 +2,7 @@
 
 # ProxyV1Interaction — operations
 
-Accessor: `client.ProxyV1Interaction` · Source: `Api/ProxyV1Interaction.cs` · 3 operations
+Accessor: `client.ProxyV1Interaction` · Source: `src/TwilioSdk/Api/ProxyV1Interaction.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,35 +10,41 @@ Accessor: `client.ProxyV1Interaction` · Source: `Api/ProxyV1Interaction.cs` · 
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteInteraction(string serviceSid, string sessionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteInteraction(DeleteInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `SessionSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteInteractionRequest` | `src/TwilioSdk/Requests/ProxyV1Interaction/DeleteInteractionRequest.cs` |
 
 ### FetchInteraction
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchInteraction(string serviceSid, string sessionSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchInteraction(FetchInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `SessionSid`, `Sid`
 - **Returns**: `ProxyV1ServiceSessionInteraction`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ProxyV1ServiceSessionInteraction` | `Models/ProxyV1ServiceSessionInteraction.cs` |
+| `FetchInteractionRequest` | `src/TwilioSdk/Requests/ProxyV1Interaction/FetchInteractionRequest.cs` |
+| `ProxyV1ServiceSessionInteraction` | `src/TwilioSdk/Models/ProxyV1ServiceSessionInteraction.cs` |
 
 ### ListInteraction
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListInteraction(string serviceSid, string sessionSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListInteraction(ListInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `SessionSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListInteractionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListInteractionResponse` | `Models/ListInteractionResponse.cs` |
+| `ListInteractionRequest` | `src/TwilioSdk/Requests/ProxyV1Interaction/ListInteractionRequest.cs` |
+| `ListInteractionResponse` | `src/TwilioSdk/Models/ListInteractionResponse.cs` |
 

@@ -2,7 +2,7 @@
 
 # TwilioInsights — operations
 
-Accessor: `client.TwilioInsights` · Source: `Api/TwilioInsights.cs` · 3 operations
+Accessor: `client.TwilioInsights` · Source: `src/TwilioSdk/Api/TwilioInsights.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,54 +10,57 @@ Accessor: `client.TwilioInsights` · Source: `Api/TwilioInsights.cs` · 3 operat
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateQueryResults(int? pageSize, InsightsQueryRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `pageSize` ← `pageSize`
+- **Signature**: `CreateQueryResults(CreateQueryResultsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Body`
+- **Query params (wire ← C#)**: `pageSize` ← `PageSize`
 - **Returns**: `InsightsQueryResponse`
-- **Error**: `SdkException<CreateQueryResultsError>` — **Case A (typed)**
+- **Error**: `ApiException<CreateQueryResultsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetV3InsightsDomainsConversationsQuery400Error1(out V3InsightsDomainsConversationsQuery400Error1)` [400] · `TryGetV3InsightsDomainsConversationsQuery429Error1(out V3InsightsDomainsConversationsQuery429Error1)` [429] · `TryGetV3InsightsDomainsConversationsQuery500Error1(out V3InsightsDomainsConversationsQuery500Error1)` [500] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `InsightsQueryRequest` | `Models/InsightsQueryRequest.cs` |
-| `InsightsQueryResponse` | `Models/InsightsQueryResponse.cs` |
-| `CreateQueryResultsError` | `Errors/CreateQueryResultsError.cs` |
-| `V3InsightsDomainsConversationsQuery400Error1` | `Models/V3InsightsDomainsConversationsQuery400Error1.cs` |
-| `V3InsightsDomainsConversationsQuery429Error1` | `Models/V3InsightsDomainsConversationsQuery429Error1.cs` |
-| `V3InsightsDomainsConversationsQuery500Error1` | `Models/V3InsightsDomainsConversationsQuery500Error1.cs` |
+| `CreateQueryResultsRequest` | `src/TwilioSdk/Requests/TwilioInsights/CreateQueryResultsRequest.cs` |
+| `InsightsQueryRequest` | `src/TwilioSdk/Models/InsightsQueryRequest.cs` |
+| `InsightsQueryResponse` | `src/TwilioSdk/Models/InsightsQueryResponse.cs` |
+| `CreateQueryResultsError` | `src/TwilioSdk/Errors/CreateQueryResultsError.cs` |
+| `V3InsightsDomainsConversationsQuery400Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsQuery400Error1.cs` |
+| `V3InsightsDomainsConversationsQuery429Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsQuery429Error1.cs` |
+| `V3InsightsDomainsConversationsQuery500Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsQuery500Error1.cs` |
 
 ### FetchMetadata
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchMetadata(RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchMetadata(RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `InsightsMetadataResponse`
-- **Error**: `SdkException<FetchMetadataError>` — **Case A (typed)**
+- **Error**: `ApiException<FetchMetadataError>` — **Case A (typed)**
 - **Error accessors**: `TryGetV3InsightsDomainsConversationsMetadata400Error1(out V3InsightsDomainsConversationsMetadata400Error1)` [400] · `TryGetV3InsightsDomainsConversationsMetadata429Error1(out V3InsightsDomainsConversationsMetadata429Error1)` [429] · `TryGetV3InsightsDomainsConversationsMetadata500Error1(out V3InsightsDomainsConversationsMetadata500Error1)` [500] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `InsightsMetadataResponse` | `Models/InsightsMetadataResponse.cs` |
-| `FetchMetadataError` | `Errors/FetchMetadataError.cs` |
-| `V3InsightsDomainsConversationsMetadata400Error1` | `Models/V3InsightsDomainsConversationsMetadata400Error1.cs` |
-| `V3InsightsDomainsConversationsMetadata429Error1` | `Models/V3InsightsDomainsConversationsMetadata429Error1.cs` |
-| `V3InsightsDomainsConversationsMetadata500Error1` | `Models/V3InsightsDomainsConversationsMetadata500Error1.cs` |
+| `InsightsMetadataResponse` | `src/TwilioSdk/Models/InsightsMetadataResponse.cs` |
+| `FetchMetadataError` | `src/TwilioSdk/Errors/FetchMetadataError.cs` |
+| `V3InsightsDomainsConversationsMetadata400Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsMetadata400Error1.cs` |
+| `V3InsightsDomainsConversationsMetadata429Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsMetadata429Error1.cs` |
+| `V3InsightsDomainsConversationsMetadata500Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsMetadata500Error1.cs` |
 
 ### FetchQueryResults
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchQueryResults(string pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-- **Query params (wire ← C#)**: `pageToken` ← `pageToken`
+- **Signature**: `FetchQueryResults(FetchQueryResultsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PageToken`
+- **Query params (wire ← C#)**: `pageToken` ← `PageToken`
 - **Returns**: `InsightsQueryResponse`
-- **Error**: `SdkException<FetchQueryResultsError>` — **Case A (typed)**
+- **Error**: `ApiException<FetchQueryResultsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetV3InsightsDomainsConversationsQuery400Error1(out V3InsightsDomainsConversationsQuery400Error1)` [400] · `TryGetV3InsightsDomainsConversationsQuery429Error1(out V3InsightsDomainsConversationsQuery429Error1)` [429] · `TryGetV3InsightsDomainsConversationsQuery500Error1(out V3InsightsDomainsConversationsQuery500Error1)` [500] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `InsightsQueryResponse` | `Models/InsightsQueryResponse.cs` |
-| `FetchQueryResultsError` | `Errors/FetchQueryResultsError.cs` |
-| `V3InsightsDomainsConversationsQuery400Error1` | `Models/V3InsightsDomainsConversationsQuery400Error1.cs` |
-| `V3InsightsDomainsConversationsQuery429Error1` | `Models/V3InsightsDomainsConversationsQuery429Error1.cs` |
-| `V3InsightsDomainsConversationsQuery500Error1` | `Models/V3InsightsDomainsConversationsQuery500Error1.cs` |
+| `FetchQueryResultsRequest` | `src/TwilioSdk/Requests/TwilioInsights/FetchQueryResultsRequest.cs` |
+| `InsightsQueryResponse` | `src/TwilioSdk/Models/InsightsQueryResponse.cs` |
+| `FetchQueryResultsError` | `src/TwilioSdk/Errors/FetchQueryResultsError.cs` |
+| `V3InsightsDomainsConversationsQuery400Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsQuery400Error1.cs` |
+| `V3InsightsDomainsConversationsQuery429Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsQuery429Error1.cs` |
+| `V3InsightsDomainsConversationsQuery500Error1` | `src/TwilioSdk/Models/V3InsightsDomainsConversationsQuery500Error1.cs` |
 

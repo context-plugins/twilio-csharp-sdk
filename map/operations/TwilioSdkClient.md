@@ -2,7 +2,7 @@
 
 # TwilioSdkClient — operations
 
-Accessor: `client` · Source: `TwilioSdkClient.cs` · 11 operations
+Accessor: `client` · Source: `src/TwilioSdk/TwilioSdkClient.cs` · 11 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,165 +10,180 @@ Accessor: `client` · Source: `TwilioSdkClient.cs` · 11 operations
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBulkLookup(LookupRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateBulkLookup(CreateBulkLookupRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `LookupResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `LookupRequest` | `Models/LookupRequest.cs` |
-| `LookupResponse1` | `Models/LookupResponse1.cs` |
+| `CreateBulkLookupRequest` | `src/TwilioSdk/Requests/CreateBulkLookupRequest.cs` |
+| `LookupRequest` | `src/TwilioSdk/Models/LookupRequest.cs` |
+| `LookupResponse1` | `src/TwilioSdk/Models/LookupResponse1.cs` |
 
 ### CreateLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateLookupPhoneNumberOverrides(string field, string phoneNumber, OverridesRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateLookupPhoneNumberOverrides(CreateLookupPhoneNumberOverridesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `PhoneNumber`
 - **Returns**: `OverridesResponse`
-- **Error**: `SdkException<CreateLookupPhoneNumberOverridesError>` — **Case A (typed)**
+- **Error**: `ApiException<CreateLookupPhoneNumberOverridesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `OverridesRequest` | `Models/OverridesRequest.cs` |
-| `OverridesResponse` | `Models/OverridesResponse.cs` |
-| `CreateLookupPhoneNumberOverridesError` | `Errors/CreateLookupPhoneNumberOverridesError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `CreateLookupPhoneNumberOverridesRequest` | `src/TwilioSdk/Requests/CreateLookupPhoneNumberOverridesRequest.cs` |
+| `OverridesRequest` | `src/TwilioSdk/Models/OverridesRequest.cs` |
+| `OverridesResponse` | `src/TwilioSdk/Models/OverridesResponse.cs` |
+| `CreateLookupPhoneNumberOverridesError` | `src/TwilioSdk/Errors/CreateLookupPhoneNumberOverridesError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### DeleteLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteLookupPhoneNumberOverrides(string field, string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteLookupPhoneNumberOverrides(DeleteLookupPhoneNumberOverridesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `PhoneNumber`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<DeleteLookupPhoneNumberOverridesError>` — **Case A (typed)**
+- **Error**: `ApiException<DeleteLookupPhoneNumberOverridesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `DeleteLookupPhoneNumberOverridesError` | `Errors/DeleteLookupPhoneNumberOverridesError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `DeleteLookupPhoneNumberOverridesRequest` | `src/TwilioSdk/Requests/DeleteLookupPhoneNumberOverridesRequest.cs` |
+| `DeleteLookupPhoneNumberOverridesError` | `src/TwilioSdk/Errors/DeleteLookupPhoneNumberOverridesError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### DeleteLookupRateLimit
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteLookupRateLimit(string field, string bucket, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteLookupRateLimit(DeleteLookupRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `Bucket`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<DeleteLookupRateLimitError>` — **Case A (typed)**
+- **Error**: `ApiException<DeleteLookupRateLimitError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `DeleteLookupRateLimitError` | `Errors/DeleteLookupRateLimitError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `DeleteLookupRateLimitRequest` | `src/TwilioSdk/Requests/DeleteLookupRateLimitRequest.cs` |
+| `DeleteLookupRateLimitError` | `src/TwilioSdk/Errors/DeleteLookupRateLimitError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### FetchLookupAccountRateLimits
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchLookupAccountRateLimits(IReadOnlyList<string>? fields, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `fields` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `Fields` ← `fields`
+- **Signature**: `FetchLookupAccountRateLimits(FetchLookupAccountRateLimitsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Fields` ← `Fields`
 - **Returns**: `RateLimitListResponse`
-- **Error**: `SdkException<FetchLookupAccountRateLimitsError>` — **Case A (typed)**
+- **Error**: `ApiException<FetchLookupAccountRateLimitsError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `RateLimitListResponse` | `Models/RateLimitListResponse.cs` |
-| `FetchLookupAccountRateLimitsError` | `Errors/FetchLookupAccountRateLimitsError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `FetchLookupAccountRateLimitsRequest` | `src/TwilioSdk/Requests/FetchLookupAccountRateLimitsRequest.cs` |
+| `RateLimitListResponse` | `src/TwilioSdk/Models/RateLimitListResponse.cs` |
+| `FetchLookupAccountRateLimitsError` | `src/TwilioSdk/Errors/FetchLookupAccountRateLimitsError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### FetchLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchLookupPhoneNumberOverrides(string field, string phoneNumber, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchLookupPhoneNumberOverrides(FetchLookupPhoneNumberOverridesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `PhoneNumber`
 - **Returns**: `OverridesResponse`
-- **Error**: `SdkException<FetchLookupPhoneNumberOverridesError>` — **Case A (typed)**
+- **Error**: `ApiException<FetchLookupPhoneNumberOverridesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `OverridesResponse` | `Models/OverridesResponse.cs` |
-| `FetchLookupPhoneNumberOverridesError` | `Errors/FetchLookupPhoneNumberOverridesError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `FetchLookupPhoneNumberOverridesRequest` | `src/TwilioSdk/Requests/FetchLookupPhoneNumberOverridesRequest.cs` |
+| `OverridesResponse` | `src/TwilioSdk/Models/OverridesResponse.cs` |
+| `FetchLookupPhoneNumberOverridesError` | `src/TwilioSdk/Errors/FetchLookupPhoneNumberOverridesError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### FetchLookupRateLimit
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchLookupRateLimit(string field, string bucket, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchLookupRateLimit(FetchLookupRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `Bucket`
 - **Returns**: `RateLimitResponse`
-- **Error**: `SdkException<FetchLookupRateLimitError>` — **Case A (typed)**
+- **Error**: `ApiException<FetchLookupRateLimitError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `RateLimitResponse` | `Models/RateLimitResponse.cs` |
-| `FetchLookupRateLimitError` | `Errors/FetchLookupRateLimitError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `FetchLookupRateLimitRequest` | `src/TwilioSdk/Requests/FetchLookupRateLimitRequest.cs` |
+| `RateLimitResponse` | `src/TwilioSdk/Models/RateLimitResponse.cs` |
+| `FetchLookupRateLimitError` | `src/TwilioSdk/Errors/FetchLookupRateLimitError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### UpdateChallengePasskeys
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateChallengePasskeys(string serviceSid, ApprovePasskeysChallengeRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateChallengePasskeys(UpdateChallengePasskeysRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Body`
 - **Returns**: `V2ServicesPasskeysApproveChallengeResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApprovePasskeysChallengeRequest` | `Models/ApprovePasskeysChallengeRequest.cs` |
-| `V2ServicesPasskeysApproveChallengeResponse` | `Models/V2ServicesPasskeysApproveChallengeResponse.cs` |
+| `UpdateChallengePasskeysRequest` | `src/TwilioSdk/Requests/UpdateChallengePasskeysRequest.cs` |
+| `ApprovePasskeysChallengeRequest` | `src/TwilioSdk/Models/ApprovePasskeysChallengeRequest.cs` |
+| `V2ServicesPasskeysApproveChallengeResponse` | `src/TwilioSdk/Models/V2ServicesPasskeysApproveChallengeResponse.cs` |
 
 ### UpdateLookupPhoneNumberOverrides
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateLookupPhoneNumberOverrides(string field, string phoneNumber, OverridesRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateLookupPhoneNumberOverrides(UpdateLookupPhoneNumberOverridesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `PhoneNumber`
 - **Returns**: `OverridesResponse`
-- **Error**: `SdkException<UpdateLookupPhoneNumberOverridesError>` — **Case A (typed)**
+- **Error**: `ApiException<UpdateLookupPhoneNumberOverridesError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `OverridesRequest` | `Models/OverridesRequest.cs` |
-| `OverridesResponse` | `Models/OverridesResponse.cs` |
-| `UpdateLookupPhoneNumberOverridesError` | `Errors/UpdateLookupPhoneNumberOverridesError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `UpdateLookupPhoneNumberOverridesRequest` | `src/TwilioSdk/Requests/UpdateLookupPhoneNumberOverridesRequest.cs` |
+| `OverridesRequest` | `src/TwilioSdk/Models/OverridesRequest.cs` |
+| `OverridesResponse` | `src/TwilioSdk/Models/OverridesResponse.cs` |
+| `UpdateLookupPhoneNumberOverridesError` | `src/TwilioSdk/Errors/UpdateLookupPhoneNumberOverridesError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### UpdateLookupRateLimit
 
 - **Server group**: `Default4`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateLookupRateLimit(string field, string bucket, RateLimitRequest? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateLookupRateLimit(UpdateLookupRateLimitRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Field`, `Bucket`
 - **Returns**: `RateLimitResponse`
-- **Error**: `SdkException<UpdateLookupRateLimitError>` — **Case A (typed)**
+- **Error**: `ApiException<UpdateLookupRateLimitError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `RateLimitRequest` | `Models/RateLimitRequest.cs` |
-| `RateLimitResponse` | `Models/RateLimitResponse.cs` |
-| `UpdateLookupRateLimitError` | `Errors/UpdateLookupRateLimitError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `UpdateLookupRateLimitRequest` | `src/TwilioSdk/Requests/UpdateLookupRateLimitRequest.cs` |
+| `RateLimitRequest` | `src/TwilioSdk/Models/RateLimitRequest.cs` |
+| `RateLimitResponse` | `src/TwilioSdk/Models/RateLimitResponse.cs` |
+| `UpdateLookupRateLimitError` | `src/TwilioSdk/Errors/UpdateLookupRateLimitError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 
 ### UpdatePasskeysFactor
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdatePasskeysFactor(string serviceSid, VerifyPasskeysFactorRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdatePasskeysFactor(UpdatePasskeysFactorRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Body`
 - **Returns**: `V2ServicesPasskeysVerifyFactorResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyPasskeysFactorRequest` | `Models/VerifyPasskeysFactorRequest.cs` |
-| `V2ServicesPasskeysVerifyFactorResponse` | `Models/V2ServicesPasskeysVerifyFactorResponse.cs` |
+| `UpdatePasskeysFactorRequest` | `src/TwilioSdk/Requests/UpdatePasskeysFactorRequest.cs` |
+| `VerifyPasskeysFactorRequest` | `src/TwilioSdk/Models/VerifyPasskeysFactorRequest.cs` |
+| `V2ServicesPasskeysVerifyFactorResponse` | `src/TwilioSdk/Models/V2ServicesPasskeysVerifyFactorResponse.cs` |
 

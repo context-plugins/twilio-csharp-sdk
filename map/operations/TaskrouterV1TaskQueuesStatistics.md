@@ -2,7 +2,7 @@
 
 # TaskrouterV1TaskQueuesStatistics — operations
 
-Accessor: `client.TaskrouterV1TaskQueuesStatistics` · Source: `Api/TaskrouterV1TaskQueuesStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1TaskQueuesStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1TaskQueuesStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1TaskQueuesStatistics` · Source: `Api/TaskrouterV1
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListTaskQueuesStatistics(string workspaceSid, DateTimeOffset? endDate, string? friendlyName, int? minutes, DateTimeOffset? startDate, string? taskChannel, string? splitByWaitTime, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`endDate` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `EndDate` ← `endDate`, `FriendlyName` ← `friendlyName`, `Minutes` ← `minutes`, `StartDate` ← `startDate`, `TaskChannel` ← `taskChannel`, `SplitByWaitTime` ← `splitByWaitTime`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListTaskQueuesStatistics(ListTaskQueuesStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `EndDate` ← `EndDate`, `FriendlyName` ← `FriendlyName`, `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `TaskChannel` ← `TaskChannel`, `SplitByWaitTime` ← `SplitByWaitTime`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListTaskQueuesStatisticsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListTaskQueuesStatisticsResponse` | `Models/ListTaskQueuesStatisticsResponse.cs` |
+| `ListTaskQueuesStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskQueuesStatistics/ListTaskQueuesStatisticsRequest.cs` |
+| `ListTaskQueuesStatisticsResponse` | `src/TwilioSdk/Models/ListTaskQueuesStatisticsResponse.cs` |
 

@@ -2,7 +2,7 @@
 
 # FlexV1PluginArchiveApi — operations
 
-Accessor: `client.FlexV1PluginArchiveApi` · Source: `Api/FlexV1PluginArchiveApi.cs` · 1 operation
+Accessor: `client.FlexV1PluginArchiveApi` · Source: `src/TwilioSdk/Api/FlexV1PluginArchiveApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,13 @@ Accessor: `client.FlexV1PluginArchiveApi` · Source: `Api/FlexV1PluginArchiveApi
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdatePluginArchive(string sid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `flexMetadata` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdatePluginArchive(UpdatePluginArchiveRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1PluginArchive`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1PluginArchive` | `Models/FlexV1PluginArchive.cs` |
+| `UpdatePluginArchiveRequest` | `src/TwilioSdk/Requests/FlexV1PluginArchiveApi/UpdatePluginArchiveRequest.cs` |
+| `FlexV1PluginArchive` | `src/TwilioSdk/Models/FlexV1PluginArchive.cs` |
 

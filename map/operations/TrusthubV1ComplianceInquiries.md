@@ -2,7 +2,7 @@
 
 # TrusthubV1ComplianceInquiries — operations
 
-Accessor: `client.TrusthubV1ComplianceInquiries` · Source: `Api/TrusthubV1ComplianceInquiries.cs` · 2 operations
+Accessor: `client.TrusthubV1ComplianceInquiries` · Source: `src/TwilioSdk/Api/TrusthubV1ComplianceInquiries.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,26 @@ Accessor: `client.TrusthubV1ComplianceInquiries` · Source: `Api/TrusthubV1Compl
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateComplianceInquiry(string? notificationEmail, string? themeSetId, string? primaryProfileSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `notificationEmail` — nullable, no default → **must pass explicitly**
-  - `themeSetId` — nullable, no default → **must pass explicitly**
-  - `primaryProfileSid` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateComplianceInquiry(CreateComplianceInquiryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `TrusthubV1ComplianceInquiry`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1ComplianceInquiry` | `Models/TrusthubV1ComplianceInquiry.cs` |
+| `CreateComplianceInquiryRequest` | `src/TwilioSdk/Requests/TrusthubV1ComplianceInquiries/CreateComplianceInquiryRequest.cs` |
+| `TrusthubV1ComplianceInquiry` | `src/TwilioSdk/Models/TrusthubV1ComplianceInquiry.cs` |
 
 ### UpdateComplianceInquiry
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateComplianceInquiry(string customerId, string primaryProfileSid, string? themeSetId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `themeSetId` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateComplianceInquiry(UpdateComplianceInquiryRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerId`, `PrimaryProfileSid`
 - **Returns**: `TrusthubV1ComplianceInquiry`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1ComplianceInquiry` | `Models/TrusthubV1ComplianceInquiry.cs` |
+| `UpdateComplianceInquiryRequest` | `src/TwilioSdk/Requests/TrusthubV1ComplianceInquiries/UpdateComplianceInquiryRequest.cs` |
+| `TrusthubV1ComplianceInquiry` | `src/TwilioSdk/Models/TrusthubV1ComplianceInquiry.cs` |
 

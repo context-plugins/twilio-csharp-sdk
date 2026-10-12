@@ -2,40 +2,47 @@
 
 # Api20100401Recording — operations
 
-Accessor: `client.Api20100401Recording` · Source: `Api/Api20100401Recording.cs` · 3 operations
+Accessor: `client.Api20100401Recording` · Source: `src/TwilioSdk/Api/Api20100401Recording.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteRecording(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteRecording(DeleteRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteRecordingRequest` | `src/TwilioSdk/Requests/Api20100401Recording/DeleteRecordingRequest.cs` |
 
 ### FetchRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRecording(string accountSid, string sid, bool? includeSoftDeleted, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `includeSoftDeleted` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `IncludeSoftDeleted` ← `includeSoftDeleted`
+- **Signature**: `FetchRecording(FetchRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
+- **Query params (wire ← C#)**: `IncludeSoftDeleted` ← `IncludeSoftDeleted`
 - **Returns**: `ApiV2010AccountRecording`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountRecording` | `Models/ApiV2010AccountRecording.cs` |
+| `FetchRecordingRequest` | `src/TwilioSdk/Requests/Api20100401Recording/FetchRecordingRequest.cs` |
+| `ApiV2010AccountRecording` | `src/TwilioSdk/Models/ApiV2010AccountRecording.cs` |
 
 ### ListRecording
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRecording(string accountSid, DateTimeOffset? dateCreated, DateTimeOffset? dateCreatedQuery, DateTimeOffset? dateCreatedQueryQuery, string? callSid, string? conferenceSid, bool? includeSoftDeleted, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`dateCreated` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `DateCreated` ← `dateCreated`, `DateCreated<` ← `dateCreatedQuery`, `DateCreated>` ← `dateCreatedQueryQuery`, `CallSid` ← `callSid`, `ConferenceSid` ← `conferenceSid`, `IncludeSoftDeleted` ← `includeSoftDeleted`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRecording(ListRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `DateCreated` ← `DateCreated`, `DateCreated<` ← `DateCreatedQuery`, `DateCreated>` ← `DateCreatedQueryQuery`, `CallSid` ← `CallSid`, `ConferenceSid` ← `ConferenceSid`, `IncludeSoftDeleted` ← `IncludeSoftDeleted`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRecordingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListRecordingResponse` | `Models/ListRecordingResponse.cs` |
+| `ListRecordingRequest` | `src/TwilioSdk/Requests/Api20100401Recording/ListRecordingRequest.cs` |
+| `ListRecordingResponse` | `src/TwilioSdk/Models/ListRecordingResponse.cs` |
 

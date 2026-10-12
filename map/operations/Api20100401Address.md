@@ -2,62 +2,72 @@
 
 # Api20100401Address — operations
 
-Accessor: `client.Api20100401Address` · Source: `Api/Api20100401Address.cs` · 5 operations
+Accessor: `client.Api20100401Address` · Source: `src/TwilioSdk/Api/Api20100401Address.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateAddress
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateAddress(string accountSid, string customerName, string street, string city, string region, string postalCode, string isoCountry, string? friendlyName, bool? emergencyEnabled, bool? autoCorrectAddress, string? streetSecondary, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`friendlyName` … `streetSecondary`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateAddress(CreateAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CustomerName`, `Street`, `City`, `Region`, `PostalCode`, `IsoCountry`
 - **Returns**: `ApiV2010AccountAddress`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountAddress` | `Models/ApiV2010AccountAddress.cs` |
+| `CreateAddressRequest` | `src/TwilioSdk/Requests/Api20100401Address/CreateAddressRequest.cs` |
+| `ApiV2010AccountAddress` | `src/TwilioSdk/Models/ApiV2010AccountAddress.cs` |
 
 ### DeleteAddress
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteAddress(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteAddress(DeleteAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteAddressRequest` | `src/TwilioSdk/Requests/Api20100401Address/DeleteAddressRequest.cs` |
 
 ### FetchAddress
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchAddress(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchAddress(FetchAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountAddress`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountAddress` | `Models/ApiV2010AccountAddress.cs` |
+| `FetchAddressRequest` | `src/TwilioSdk/Requests/Api20100401Address/FetchAddressRequest.cs` |
+| `ApiV2010AccountAddress` | `src/TwilioSdk/Models/ApiV2010AccountAddress.cs` |
 
 ### ListAddress
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListAddress(string accountSid, string? customerName, string? friendlyName, bool? emergencyEnabled, string? isoCountry, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`customerName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `CustomerName` ← `customerName`, `FriendlyName` ← `friendlyName`, `EmergencyEnabled` ← `emergencyEnabled`, `IsoCountry` ← `isoCountry`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListAddress(ListAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `CustomerName` ← `CustomerName`, `FriendlyName` ← `FriendlyName`, `EmergencyEnabled` ← `EmergencyEnabled`, `IsoCountry` ← `IsoCountry`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListAddressResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListAddressResponse` | `Models/ListAddressResponse.cs` |
+| `ListAddressRequest` | `src/TwilioSdk/Requests/Api20100401Address/ListAddressRequest.cs` |
+| `ListAddressResponse` | `src/TwilioSdk/Models/ListAddressResponse.cs` |
 
 ### UpdateAddress
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateAddress(string accountSid, string sid, string? friendlyName, string? customerName, string? street, string? city, string? region, string? postalCode, bool? emergencyEnabled, bool? autoCorrectAddress, string? streetSecondary, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`friendlyName` … `streetSecondary`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateAddress(UpdateAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountAddress`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountAddress` | `Models/ApiV2010AccountAddress.cs` |
+| `UpdateAddressRequest` | `src/TwilioSdk/Requests/Api20100401Address/UpdateAddressRequest.cs` |
+| `ApiV2010AccountAddress` | `src/TwilioSdk/Models/ApiV2010AccountAddress.cs` |
 

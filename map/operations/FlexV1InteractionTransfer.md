@@ -2,7 +2,7 @@
 
 # FlexV1InteractionTransfer — operations
 
-Accessor: `client.FlexV1InteractionTransfer` · Source: `Api/FlexV1InteractionTransfer.cs` · 3 operations
+Accessor: `client.FlexV1InteractionTransfer` · Source: `src/TwilioSdk/Api/FlexV1InteractionTransfer.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,37 +10,41 @@ Accessor: `client.FlexV1InteractionTransfer` · Source: `Api/FlexV1InteractionTr
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInteractionTransfer(string interactionSid, string channelSid, object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateInteractionTransfer(CreateInteractionTransferRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InteractionSid`, `ChannelSid`
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionTransfer`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InteractionInteractionChannelInteractionTransfer` | `Models/FlexV1InteractionInteractionChannelInteractionTransfer.cs` |
+| `CreateInteractionTransferRequest` | `src/TwilioSdk/Requests/FlexV1InteractionTransfer/CreateInteractionTransferRequest.cs` |
+| `FlexV1InteractionInteractionChannelInteractionTransfer` | `src/TwilioSdk/Models/FlexV1InteractionInteractionChannelInteractionTransfer.cs` |
 
 ### FetchInteractionTransfer
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchInteractionTransfer(string interactionSid, string channelSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchInteractionTransfer(FetchInteractionTransferRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InteractionSid`, `ChannelSid`, `Sid`
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionTransfer`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InteractionInteractionChannelInteractionTransfer` | `Models/FlexV1InteractionInteractionChannelInteractionTransfer.cs` |
+| `FetchInteractionTransferRequest` | `src/TwilioSdk/Requests/FlexV1InteractionTransfer/FetchInteractionTransferRequest.cs` |
+| `FlexV1InteractionInteractionChannelInteractionTransfer` | `src/TwilioSdk/Models/FlexV1InteractionInteractionChannelInteractionTransfer.cs` |
 
 ### UpdateInteractionTransfer
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateInteractionTransfer(string interactionSid, string channelSid, string sid, object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateInteractionTransfer(UpdateInteractionTransferRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `InteractionSid`, `ChannelSid`, `Sid`
 - **Returns**: `FlexV1InteractionInteractionChannelInteractionTransfer`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1InteractionInteractionChannelInteractionTransfer` | `Models/FlexV1InteractionInteractionChannelInteractionTransfer.cs` |
+| `UpdateInteractionTransferRequest` | `src/TwilioSdk/Requests/FlexV1InteractionTransfer/UpdateInteractionTransferRequest.cs` |
+| `FlexV1InteractionInteractionChannelInteractionTransfer` | `src/TwilioSdk/Models/FlexV1InteractionInteractionChannelInteractionTransfer.cs` |
 

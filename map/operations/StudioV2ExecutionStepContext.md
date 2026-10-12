@@ -2,7 +2,7 @@
 
 # StudioV2ExecutionStepContext — operations
 
-Accessor: `client.StudioV2ExecutionStepContext` · Source: `Api/StudioV2ExecutionStepContext.cs` · 1 operation
+Accessor: `client.StudioV2ExecutionStepContext` · Source: `src/TwilioSdk/Api/StudioV2ExecutionStepContext.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.StudioV2ExecutionStepContext` · Source: `Api/StudioV2Executio
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchExecutionStepContext2(string flowSid, string executionSid, string stepSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchExecutionStepContext2(FetchExecutionStepContext2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `ExecutionSid`, `StepSid`
 - **Returns**: `StudioV1FlowExecutionExecutionStepExecutionStepContext`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowExecutionExecutionStepExecutionStepContext` | `Models/StudioV1FlowExecutionExecutionStepExecutionStepContext.cs` |
+| `FetchExecutionStepContext2Request` | `src/TwilioSdk/Requests/StudioV2ExecutionStepContext/FetchExecutionStepContext2Request.cs` |
+| `StudioV1FlowExecutionExecutionStepExecutionStepContext` | `src/TwilioSdk/Models/StudioV1FlowExecutionExecutionStepExecutionStepContext.cs` |
 

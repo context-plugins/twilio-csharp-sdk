@@ -2,7 +2,7 @@
 
 # TaskrouterV1Worker — operations
 
-Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 5 operations
+Accessor: `client.TaskrouterV1Worker` · Source: `src/TwilioSdk/Api/TaskrouterV1Worker.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,69 @@ Accessor: `client.TaskrouterV1Worker` · Source: `Api/TaskrouterV1Worker.cs` · 
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateWorker(string workspaceSid, string friendlyName, string? activitySid, string? attributes, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `activitySid` — nullable, no default → **must pass explicitly**
-  - `attributes` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateWorker(CreateWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `FriendlyName`
 - **Returns**: `TaskrouterV1WorkspaceWorker`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorker` | `Models/TaskrouterV1WorkspaceWorker.cs` |
+| `CreateWorkerRequest` | `src/TwilioSdk/Requests/TaskrouterV1Worker/CreateWorkerRequest.cs` |
+| `TaskrouterV1WorkspaceWorker` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorker.cs` |
 
 ### DeleteWorker
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteWorker(string workspaceSid, string sid, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `ifMatch` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteWorker(DeleteWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteWorkerRequest` | `src/TwilioSdk/Requests/TaskrouterV1Worker/DeleteWorkerRequest.cs` |
 
 ### FetchWorker
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorker(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchWorker(FetchWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorker`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorker` | `Models/TaskrouterV1WorkspaceWorker.cs` |
+| `FetchWorkerRequest` | `src/TwilioSdk/Requests/TaskrouterV1Worker/FetchWorkerRequest.cs` |
+| `TaskrouterV1WorkspaceWorker` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorker.cs` |
 
 ### ListWorker
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListWorker(string workspaceSid, string? activityName, string? activitySid, string? available, string? friendlyName, string? targetWorkersExpression, string? taskQueueName, string? taskQueueSid, string? ordering, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 11 params (`activityName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `ActivityName` ← `activityName`, `ActivitySid` ← `activitySid`, `Available` ← `available`, `FriendlyName` ← `friendlyName`, `TargetWorkersExpression` ← `targetWorkersExpression`, `TaskQueueName` ← `taskQueueName`, `TaskQueueSid` ← `taskQueueSid`, `Ordering` ← `ordering`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListWorker(ListWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `ActivityName` ← `ActivityName`, `ActivitySid` ← `ActivitySid`, `Available` ← `Available`, `FriendlyName` ← `FriendlyName`, `TargetWorkersExpression` ← `TargetWorkersExpression`, `TaskQueueName` ← `TaskQueueName`, `TaskQueueSid` ← `TaskQueueSid`, `Ordering` ← `Ordering`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListWorkerResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListWorkerResponse` | `Models/ListWorkerResponse.cs` |
+| `ListWorkerRequest` | `src/TwilioSdk/Requests/TaskrouterV1Worker/ListWorkerRequest.cs` |
+| `ListWorkerResponse` | `src/TwilioSdk/Models/ListWorkerResponse.cs` |
 
 ### UpdateWorker
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateWorker(string workspaceSid, string sid, string? ifMatch, string? activitySid, string? attributes, string? friendlyName, bool? rejectPendingReservations, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`ifMatch` … `rejectPendingReservations`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateWorker(UpdateWorkerRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceWorker`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorker` | `Models/TaskrouterV1WorkspaceWorker.cs` |
+| `UpdateWorkerRequest` | `src/TwilioSdk/Requests/TaskrouterV1Worker/UpdateWorkerRequest.cs` |
+| `TaskrouterV1WorkspaceWorker` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorker.cs` |
 

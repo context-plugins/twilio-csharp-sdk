@@ -2,7 +2,7 @@
 
 # MessagingV1ShortCode — operations
 
-Accessor: `client.MessagingV1ShortCode` · Source: `Api/MessagingV1ShortCode.cs` · 4 operations
+Accessor: `client.MessagingV1ShortCode` · Source: `src/TwilioSdk/Api/MessagingV1ShortCode.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.MessagingV1ShortCode` · Source: `Api/MessagingV1ShortCode.cs`
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateShortCode(string serviceSid, string shortCodeSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateShortCode(CreateShortCodeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `ShortCodeSid`
 - **Returns**: `MessagingV1ServiceShortCode`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceShortCode` | `Models/MessagingV1ServiceShortCode.cs` |
+| `CreateShortCodeRequest` | `src/TwilioSdk/Requests/MessagingV1ShortCode/CreateShortCodeRequest.cs` |
+| `MessagingV1ServiceShortCode` | `src/TwilioSdk/Models/MessagingV1ServiceShortCode.cs` |
 
 ### DeleteShortCode
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteShortCode(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteShortCode(DeleteShortCodeRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteShortCodeRequest` | `src/TwilioSdk/Requests/MessagingV1ShortCode/DeleteShortCodeRequest.cs` |
 
 ### FetchShortCode2
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchShortCode2(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchShortCode2(FetchShortCode2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServiceShortCode`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceShortCode` | `Models/MessagingV1ServiceShortCode.cs` |
+| `FetchShortCode2Request` | `src/TwilioSdk/Requests/MessagingV1ShortCode/FetchShortCode2Request.cs` |
+| `MessagingV1ServiceShortCode` | `src/TwilioSdk/Models/MessagingV1ServiceShortCode.cs` |
 
 ### ListShortCode2
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListShortCode2(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListShortCode2(ListShortCode2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListShortCodeResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListShortCodeResponse1` | `Models/ListShortCodeResponse1.cs` |
+| `ListShortCode2Request` | `src/TwilioSdk/Requests/MessagingV1ShortCode/ListShortCode2Request.cs` |
+| `ListShortCodeResponse1` | `src/TwilioSdk/Models/ListShortCodeResponse1.cs` |
 

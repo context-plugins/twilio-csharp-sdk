@@ -2,7 +2,7 @@
 
 # TaskrouterV1TaskChannel — operations
 
-Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChannel.cs` · 5 operations
+Accessor: `client.TaskrouterV1TaskChannel` · Source: `src/TwilioSdk/Api/TaskrouterV1TaskChannel.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,62 +10,69 @@ Accessor: `client.TaskrouterV1TaskChannel` · Source: `Api/TaskrouterV1TaskChann
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateTaskChannel(string workspaceSid, string friendlyName, string uniqueName, bool? channelOptimizedRouting, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `channelOptimizedRouting` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateTaskChannel(CreateTaskChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `FriendlyName`, `UniqueName`
 - **Returns**: `TaskrouterV1WorkspaceTaskChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceTaskChannel` | `Models/TaskrouterV1WorkspaceTaskChannel.cs` |
+| `CreateTaskChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskChannel/CreateTaskChannelRequest.cs` |
+| `TaskrouterV1WorkspaceTaskChannel` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTaskChannel.cs` |
 
 ### DeleteTaskChannel
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteTaskChannel(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteTaskChannel(DeleteTaskChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteTaskChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskChannel/DeleteTaskChannelRequest.cs` |
 
 ### FetchTaskChannel
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchTaskChannel(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchTaskChannel(FetchTaskChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceTaskChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceTaskChannel` | `Models/TaskrouterV1WorkspaceTaskChannel.cs` |
+| `FetchTaskChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskChannel/FetchTaskChannelRequest.cs` |
+| `TaskrouterV1WorkspaceTaskChannel` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTaskChannel.cs` |
 
 ### ListTaskChannel
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListTaskChannel(string workspaceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListTaskChannel(ListTaskChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListTaskChannelResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListTaskChannelResponse` | `Models/ListTaskChannelResponse.cs` |
+| `ListTaskChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskChannel/ListTaskChannelRequest.cs` |
+| `ListTaskChannelResponse` | `src/TwilioSdk/Models/ListTaskChannelResponse.cs` |
 
 ### UpdateTaskChannel
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateTaskChannel(string workspaceSid, string sid, string? friendlyName, bool? channelOptimizedRouting, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
-  - `channelOptimizedRouting` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateTaskChannel(UpdateTaskChannelRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceTaskChannel`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceTaskChannel` | `Models/TaskrouterV1WorkspaceTaskChannel.cs` |
+| `UpdateTaskChannelRequest` | `src/TwilioSdk/Requests/TaskrouterV1TaskChannel/UpdateTaskChannelRequest.cs` |
+| `TaskrouterV1WorkspaceTaskChannel` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTaskChannel.cs` |
 

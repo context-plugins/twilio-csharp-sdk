@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkersStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkersStatistics` · Source: `Api/TaskrouterV1WorkersStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkersStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkersStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkersStatistics` · Source: `Api/TaskrouterV1Wor
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkerStatistics(string workspaceSid, int? minutes, DateTimeOffset? startDate, DateTimeOffset? endDate, string? taskQueueSid, string? taskQueueName, string? friendlyName, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`minutes` … `taskChannel`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Minutes` ← `minutes`, `StartDate` ← `startDate`, `EndDate` ← `endDate`, `TaskQueueSid` ← `taskQueueSid`, `TaskQueueName` ← `taskQueueName`, `FriendlyName` ← `friendlyName`, `TaskChannel` ← `taskChannel`
+- **Signature**: `FetchWorkerStatistics(FetchWorkerStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `EndDate` ← `EndDate`, `TaskQueueSid` ← `TaskQueueSid`, `TaskQueueName` ← `TaskQueueName`, `FriendlyName` ← `FriendlyName`, `TaskChannel` ← `TaskChannel`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkerWorkerStatistics` | `Models/TaskrouterV1WorkspaceWorkerWorkerStatistics.cs` |
+| `FetchWorkerStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkersStatistics/FetchWorkerStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkerStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkerStatistics.cs` |
 

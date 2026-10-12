@@ -2,7 +2,7 @@
 
 # VideoV1RecordingRules — operations
 
-Accessor: `client.VideoV1RecordingRules` · Source: `Api/VideoV1RecordingRules.cs` · 2 operations
+Accessor: `client.VideoV1RecordingRules` · Source: `src/TwilioSdk/Api/VideoV1RecordingRules.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,27 @@ Accessor: `client.VideoV1RecordingRules` · Source: `Api/VideoV1RecordingRules.c
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRoomRecordingRule(string roomSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRoomRecordingRule(FetchRoomRecordingRuleRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`
 - **Returns**: `VideoV1RoomRoomRecordingRule`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RoomRoomRecordingRule` | `Models/VideoV1RoomRoomRecordingRule.cs` |
+| `FetchRoomRecordingRuleRequest` | `src/TwilioSdk/Requests/VideoV1RecordingRules/FetchRoomRecordingRuleRequest.cs` |
+| `VideoV1RoomRoomRecordingRule` | `src/TwilioSdk/Models/VideoV1RoomRoomRecordingRule.cs` |
 
 ### UpdateRoomRecordingRule
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateRoomRecordingRule(string roomSid, object? rules, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `rules` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateRoomRecordingRule(UpdateRoomRecordingRuleRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`
 - **Returns**: `VideoV1RoomRoomRecordingRule`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RoomRoomRecordingRule` | `Models/VideoV1RoomRoomRecordingRule.cs` |
+| `UpdateRoomRecordingRuleRequest` | `src/TwilioSdk/Requests/VideoV1RecordingRules/UpdateRoomRecordingRuleRequest.cs` |
+| `VideoV1RoomRoomRecordingRule` | `src/TwilioSdk/Models/VideoV1RoomRoomRecordingRule.cs` |
 

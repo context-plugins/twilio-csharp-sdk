@@ -2,7 +2,7 @@
 
 # InsightsV1ConferenceApi — operations
 
-Accessor: `client.InsightsV1ConferenceApi` · Source: `Api/InsightsV1ConferenceApi.cs` · 2 operations
+Accessor: `client.InsightsV1ConferenceApi` · Source: `src/TwilioSdk/Api/InsightsV1ConferenceApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,25 +10,27 @@ Accessor: `client.InsightsV1ConferenceApi` · Source: `Api/InsightsV1ConferenceA
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConference2(string conferenceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConference2(FetchConference2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConferenceSid`
 - **Returns**: `InsightsV1Conference`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `InsightsV1Conference` | `Models/InsightsV1Conference.cs` |
+| `FetchConference2Request` | `src/TwilioSdk/Requests/InsightsV1ConferenceApi/FetchConference2Request.cs` |
+| `InsightsV1Conference` | `src/TwilioSdk/Models/InsightsV1Conference.cs` |
 
 ### ListConference2
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConference2(string? conferenceSid, string? friendlyName, string? status, string? createdAfter, string? createdBefore, string? mixerRegion, string? tags, string? subaccount, string? detectedIssues, string? endReason, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 13 params (`conferenceSid` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `ConferenceSid` ← `conferenceSid`, `FriendlyName` ← `friendlyName`, `Status` ← `status`, `CreatedAfter` ← `createdAfter`, `CreatedBefore` ← `createdBefore`, `MixerRegion` ← `mixerRegion`, `Tags` ← `tags`, `Subaccount` ← `subaccount`, `DetectedIssues` ← `detectedIssues`, `EndReason` ← `endReason`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConference2(ListConference2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `ConferenceSid` ← `ConferenceSid`, `FriendlyName` ← `FriendlyName`, `Status` ← `Status`, `CreatedAfter` ← `CreatedAfter`, `CreatedBefore` ← `CreatedBefore`, `MixerRegion` ← `MixerRegion`, `Tags` ← `Tags`, `Subaccount` ← `Subaccount`, `DetectedIssues` ← `DetectedIssues`, `EndReason` ← `EndReason`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConferenceResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConferenceResponse1` | `Models/ListConferenceResponse1.cs` |
+| `ListConference2Request` | `src/TwilioSdk/Requests/InsightsV1ConferenceApi/ListConference2Request.cs` |
+| `ListConferenceResponse1` | `src/TwilioSdk/Models/ListConferenceResponse1.cs` |
 

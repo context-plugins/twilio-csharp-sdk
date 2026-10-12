@@ -2,69 +2,78 @@
 
 # Api20100401Message — operations
 
-Accessor: `client.Api20100401Message` · Source: `Api/Api20100401Message.cs` · 5 operations
+Accessor: `client.Api20100401Message` · Source: `src/TwilioSdk/Api/Api20100401Message.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateMessage
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateMessage(string accountSid, string to, string? statusCallback, string? applicationSid, double? maxPrice, bool? provideFeedback, int? attempt, int? validityPeriod, bool? forceDelivery, MessageEnumContentRetention? contentRetention, MessageEnumAddressRetention? addressRetention, bool? smartEncoded, IReadOnlyList<string>? persistentAction, MessageEnumTrafficType? trafficType, bool? shortenUrls, MessageEnumScheduleType? scheduleType, DateTimeOffset? sendAt, bool? sendAsMms, string? contentVariables, MessageEnumRiskCheck? riskCheck, string? from, string? fallbackFrom, string? messagingServiceSid, string? body, IReadOnlyList<string>? mediaUrl, string? contentSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 24 params (`statusCallback` … `contentSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateMessage(CreateMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `To`
 - **Returns**: `ApiV2010AccountMessage`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessageEnumContentRetention` | `Models/Enums/MessageEnumContentRetention.cs` |
-| `MessageEnumAddressRetention` | `Models/Enums/MessageEnumAddressRetention.cs` |
-| `MessageEnumTrafficType` | `Models/Enums/MessageEnumTrafficType.cs` |
-| `MessageEnumScheduleType` | `Models/Enums/MessageEnumScheduleType.cs` |
-| `MessageEnumRiskCheck` | `Models/Enums/MessageEnumRiskCheck.cs` |
-| `ApiV2010AccountMessage` | `Models/ApiV2010AccountMessage.cs` |
+| `CreateMessageRequest` | `src/TwilioSdk/Requests/Api20100401Message/CreateMessageRequest.cs` |
+| `MessageEnumContentRetention` | `src/TwilioSdk/Models/Enums/MessageEnumContentRetention.cs` |
+| `MessageEnumAddressRetention` | `src/TwilioSdk/Models/Enums/MessageEnumAddressRetention.cs` |
+| `MessageEnumTrafficType` | `src/TwilioSdk/Models/Enums/MessageEnumTrafficType.cs` |
+| `MessageEnumScheduleType` | `src/TwilioSdk/Models/Enums/MessageEnumScheduleType.cs` |
+| `MessageEnumRiskCheck` | `src/TwilioSdk/Models/Enums/MessageEnumRiskCheck.cs` |
+| `ApiV2010AccountMessage` | `src/TwilioSdk/Models/ApiV2010AccountMessage.cs` |
 
 ### DeleteMessage
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteMessage(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteMessage(DeleteMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteMessageRequest` | `src/TwilioSdk/Requests/Api20100401Message/DeleteMessageRequest.cs` |
 
 ### FetchMessage
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchMessage(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchMessage(FetchMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountMessage`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountMessage` | `Models/ApiV2010AccountMessage.cs` |
+| `FetchMessageRequest` | `src/TwilioSdk/Requests/Api20100401Message/FetchMessageRequest.cs` |
+| `ApiV2010AccountMessage` | `src/TwilioSdk/Models/ApiV2010AccountMessage.cs` |
 
 ### ListMessage
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListMessage(string accountSid, string? to, string? from, DateTimeOffset? dateSent, DateTimeOffset? dateSentQuery, DateTimeOffset? dateSentQueryQuery, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`to` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `To` ← `to`, `From` ← `from`, `DateSent` ← `dateSent`, `DateSent<` ← `dateSentQuery`, `DateSent>` ← `dateSentQueryQuery`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListMessage(ListMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `To` ← `To`, `From` ← `From`, `DateSent` ← `DateSent`, `DateSent<` ← `DateSentQuery`, `DateSent>` ← `DateSentQueryQuery`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListMessageResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListMessageResponse` | `Models/ListMessageResponse.cs` |
+| `ListMessageRequest` | `src/TwilioSdk/Requests/Api20100401Message/ListMessageRequest.cs` |
+| `ListMessageResponse` | `src/TwilioSdk/Models/ListMessageResponse.cs` |
 
 ### UpdateMessage
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateMessage(string accountSid, string sid, string? body, MessageEnumUpdateStatus? status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
-  - `status` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateMessage(UpdateMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountMessage`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessageEnumUpdateStatus` | `Models/Enums/MessageEnumUpdateStatus.cs` |
-| `ApiV2010AccountMessage` | `Models/ApiV2010AccountMessage.cs` |
+| `UpdateMessageRequest` | `src/TwilioSdk/Requests/Api20100401Message/UpdateMessageRequest.cs` |
+| `MessageEnumUpdateStatus` | `src/TwilioSdk/Models/Enums/MessageEnumUpdateStatus.cs` |
+| `ApiV2010AccountMessage` | `src/TwilioSdk/Models/ApiV2010AccountMessage.cs` |
 

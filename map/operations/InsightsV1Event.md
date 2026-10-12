@@ -2,7 +2,7 @@
 
 # InsightsV1Event — operations
 
-Accessor: `client.InsightsV1Event` · Source: `Api/InsightsV1Event.cs` · 1 operation
+Accessor: `client.InsightsV1Event` · Source: `src/TwilioSdk/Api/InsightsV1Event.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,14 +10,15 @@ Accessor: `client.InsightsV1Event` · Source: `Api/InsightsV1Event.cs` · 1 oper
 
 - **Server group**: `Default14`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListEvent2(string callSid, EventEnumTwilioEdge? edge, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`edge` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Edge` ← `edge`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListEvent2(ListEvent2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CallSid`
+- **Query params (wire ← C#)**: `Edge` ← `Edge`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListEventResponse1`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `EventEnumTwilioEdge` | `Models/Enums/EventEnumTwilioEdge.cs` |
-| `ListEventResponse1` | `Models/ListEventResponse1.cs` |
+| `ListEvent2Request` | `src/TwilioSdk/Requests/InsightsV1Event/ListEvent2Request.cs` |
+| `EventEnumTwilioEdge` | `src/TwilioSdk/Models/Enums/EventEnumTwilioEdge.cs` |
+| `ListEventResponse1` | `src/TwilioSdk/Models/ListEventResponse1.cs` |
 

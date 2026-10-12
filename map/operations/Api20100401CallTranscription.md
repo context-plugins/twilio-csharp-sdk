@@ -2,33 +2,36 @@
 
 # Api20100401CallTranscription — operations
 
-Accessor: `client.Api20100401CallTranscription` · Source: `Api/Api20100401CallTranscription.cs` · 2 operations
+Accessor: `client.Api20100401CallTranscription` · Source: `src/TwilioSdk/Api/Api20100401CallTranscription.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateRealtimeTranscription
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateRealtimeTranscription(string accountSid, string callSid, string? name, RealtimeTranscriptionEnumTrack? track, string? statusCallbackUrl, StatusCallbackMethod17? statusCallbackMethod, string? inboundTrackLabel, string? outboundTrackLabel, bool? partialResults, string? languageCode, string? transcriptionEngine, bool? profanityFilter, string? speechModel, string? hints, bool? enableAutomaticPunctuation, string? intelligenceService, string? conversationConfiguration, string? conversationId, string? transcriptionConfigurationId, bool? enableProviderData, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 18 params (`name` … `enableProviderData`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateRealtimeTranscription(CreateRealtimeTranscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`
 - **Returns**: `ApiV2010AccountCallRealtimeTranscription`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `RealtimeTranscriptionEnumTrack` | `Models/Enums/RealtimeTranscriptionEnumTrack.cs` |
-| `StatusCallbackMethod17` | `Models/Enums/StatusCallbackMethod17.cs` |
-| `ApiV2010AccountCallRealtimeTranscription` | `Models/ApiV2010AccountCallRealtimeTranscription.cs` |
+| `CreateRealtimeTranscriptionRequest` | `src/TwilioSdk/Requests/Api20100401CallTranscription/CreateRealtimeTranscriptionRequest.cs` |
+| `RealtimeTranscriptionEnumTrack` | `src/TwilioSdk/Models/Enums/RealtimeTranscriptionEnumTrack.cs` |
+| `StatusCallbackMethod17` | `src/TwilioSdk/Models/Enums/StatusCallbackMethod17.cs` |
+| `ApiV2010AccountCallRealtimeTranscription` | `src/TwilioSdk/Models/ApiV2010AccountCallRealtimeTranscription.cs` |
 
 ### UpdateRealtimeTranscription
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateRealtimeTranscription(string accountSid, string callSid, string sid, RealtimeTranscriptionEnumUpdateStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateRealtimeTranscription(UpdateRealtimeTranscriptionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`, `Sid`, `Status`
 - **Returns**: `ApiV2010AccountCallRealtimeTranscription`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `RealtimeTranscriptionEnumUpdateStatus` | `Models/Enums/RealtimeTranscriptionEnumUpdateStatus.cs` |
-| `ApiV2010AccountCallRealtimeTranscription` | `Models/ApiV2010AccountCallRealtimeTranscription.cs` |
+| `UpdateRealtimeTranscriptionRequest` | `src/TwilioSdk/Requests/Api20100401CallTranscription/UpdateRealtimeTranscriptionRequest.cs` |
+| `RealtimeTranscriptionEnumUpdateStatus` | `src/TwilioSdk/Models/Enums/RealtimeTranscriptionEnumUpdateStatus.cs` |
+| `ApiV2010AccountCallRealtimeTranscription` | `src/TwilioSdk/Models/ApiV2010AccountCallRealtimeTranscription.cs` |
 

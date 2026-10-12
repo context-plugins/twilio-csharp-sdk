@@ -2,7 +2,7 @@
 
 # MessagingV1BrandVetting — operations
 
-Accessor: `client.MessagingV1BrandVetting` · Source: `Api/MessagingV1BrandVetting.cs` · 3 operations
+Accessor: `client.MessagingV1BrandVetting` · Source: `src/TwilioSdk/Api/MessagingV1BrandVetting.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,40 +10,44 @@ Accessor: `client.MessagingV1BrandVetting` · Source: `Api/MessagingV1BrandVetti
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBrandVetting(string brandSid, BrandVettingEnumVettingProvider vettingProvider, string? vettingId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `vettingId` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateBrandVetting(CreateBrandVettingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BrandSid`, `VettingProvider`
 - **Returns**: `MessagingV1BrandRegistrationsBrandVetting`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `BrandVettingEnumVettingProvider` | `Models/Enums/BrandVettingEnumVettingProvider.cs` |
-| `MessagingV1BrandRegistrationsBrandVetting` | `Models/MessagingV1BrandRegistrationsBrandVetting.cs` |
+| `CreateBrandVettingRequest` | `src/TwilioSdk/Requests/MessagingV1BrandVetting/CreateBrandVettingRequest.cs` |
+| `BrandVettingEnumVettingProvider` | `src/TwilioSdk/Models/Enums/BrandVettingEnumVettingProvider.cs` |
+| `MessagingV1BrandRegistrationsBrandVetting` | `src/TwilioSdk/Models/MessagingV1BrandRegistrationsBrandVetting.cs` |
 
 ### FetchBrandVetting
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchBrandVetting(string brandSid, string brandVettingSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchBrandVetting(FetchBrandVettingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BrandSid`, `BrandVettingSid`
 - **Returns**: `MessagingV1BrandRegistrationsBrandVetting`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1BrandRegistrationsBrandVetting` | `Models/MessagingV1BrandRegistrationsBrandVetting.cs` |
+| `FetchBrandVettingRequest` | `src/TwilioSdk/Requests/MessagingV1BrandVetting/FetchBrandVettingRequest.cs` |
+| `MessagingV1BrandRegistrationsBrandVetting` | `src/TwilioSdk/Models/MessagingV1BrandRegistrationsBrandVetting.cs` |
 
 ### ListBrandVetting
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListBrandVetting(string brandSid, BrandVettingEnumVettingProvider? vettingProvider, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `vettingProvider` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `VettingProvider` ← `vettingProvider`
+- **Signature**: `ListBrandVetting(ListBrandVettingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BrandSid`
+- **Query params (wire ← C#)**: `VettingProvider` ← `VettingProvider`
 - **Returns**: `ListBrandVettingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `BrandVettingEnumVettingProvider` | `Models/Enums/BrandVettingEnumVettingProvider.cs` |
-| `ListBrandVettingResponse` | `Models/ListBrandVettingResponse.cs` |
+| `ListBrandVettingRequest` | `src/TwilioSdk/Requests/MessagingV1BrandVetting/ListBrandVettingRequest.cs` |
+| `BrandVettingEnumVettingProvider` | `src/TwilioSdk/Models/Enums/BrandVettingEnumVettingProvider.cs` |
+| `ListBrandVettingResponse` | `src/TwilioSdk/Models/ListBrandVettingResponse.cs` |
 

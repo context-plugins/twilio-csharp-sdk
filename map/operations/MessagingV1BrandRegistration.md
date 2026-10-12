@@ -2,7 +2,7 @@
 
 # MessagingV1BrandRegistration — operations
 
-Accessor: `client.MessagingV1BrandRegistration` · Source: `Api/MessagingV1BrandRegistration.cs` · 4 operations
+Accessor: `client.MessagingV1BrandRegistration` · Source: `src/TwilioSdk/Api/MessagingV1BrandRegistration.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,54 +10,55 @@ Accessor: `client.MessagingV1BrandRegistration` · Source: `Api/MessagingV1Brand
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBrandRegistrations(string customerProfileBundleSid, string a2PProfileBundleSid, string? brandType, bool? mock, bool? skipAutomaticSecVet, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `brandType` — nullable, no default → **must pass explicitly**
-  - `mock` — nullable, no default → **must pass explicitly**
-  - `skipAutomaticSecVet` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateBrandRegistrations(CreateBrandRegistrationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileBundleSid`, `A2PProfileBundleSid`
 - **Returns**: `MessagingV1BrandRegistrations`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1BrandRegistrations` | `Models/MessagingV1BrandRegistrations.cs` |
+| `CreateBrandRegistrationsRequest` | `src/TwilioSdk/Requests/MessagingV1BrandRegistration/CreateBrandRegistrationsRequest.cs` |
+| `MessagingV1BrandRegistrations` | `src/TwilioSdk/Models/MessagingV1BrandRegistrations.cs` |
 
 ### FetchBrandRegistrations
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchBrandRegistrations(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchBrandRegistrations(FetchBrandRegistrationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `MessagingV1BrandRegistrations`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1BrandRegistrations` | `Models/MessagingV1BrandRegistrations.cs` |
+| `FetchBrandRegistrationsRequest` | `src/TwilioSdk/Requests/MessagingV1BrandRegistration/FetchBrandRegistrationsRequest.cs` |
+| `MessagingV1BrandRegistrations` | `src/TwilioSdk/Models/MessagingV1BrandRegistrations.cs` |
 
 ### ListBrandRegistrations
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListBrandRegistrations(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListBrandRegistrations(ListBrandRegistrationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListBrandRegistrationsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListBrandRegistrationsResponse` | `Models/ListBrandRegistrationsResponse.cs` |
+| `ListBrandRegistrationsRequest` | `src/TwilioSdk/Requests/MessagingV1BrandRegistration/ListBrandRegistrationsRequest.cs` |
+| `ListBrandRegistrationsResponse` | `src/TwilioSdk/Models/ListBrandRegistrationsResponse.cs` |
 
 ### UpdateBrandRegistrations
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateBrandRegistrations(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateBrandRegistrations(UpdateBrandRegistrationsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `MessagingV1BrandRegistrations`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1BrandRegistrations` | `Models/MessagingV1BrandRegistrations.cs` |
+| `UpdateBrandRegistrationsRequest` | `src/TwilioSdk/Requests/MessagingV1BrandRegistration/UpdateBrandRegistrationsRequest.cs` |
+| `MessagingV1BrandRegistrations` | `src/TwilioSdk/Models/MessagingV1BrandRegistrations.cs` |
 

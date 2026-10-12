@@ -2,7 +2,7 @@
 
 # TrusthubV1PoliciesApi — operations
 
-Accessor: `client.TrusthubV1PoliciesApi` · Source: `Api/TrusthubV1PoliciesApi.cs` · 2 operations
+Accessor: `client.TrusthubV1PoliciesApi` · Source: `src/TwilioSdk/Api/TrusthubV1PoliciesApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,27 +10,27 @@ Accessor: `client.TrusthubV1PoliciesApi` · Source: `Api/TrusthubV1PoliciesApi.c
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPolicies(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchPolicies(FetchPoliciesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `TrusthubV1Policies`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1Policies` | `Models/TrusthubV1Policies.cs` |
+| `FetchPoliciesRequest` | `src/TwilioSdk/Requests/TrusthubV1PoliciesApi/FetchPoliciesRequest.cs` |
+| `TrusthubV1Policies` | `src/TwilioSdk/Models/TrusthubV1Policies.cs` |
 
 ### ListPolicies
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListPolicies(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListPolicies(ListPoliciesRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListPoliciesResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListPoliciesResponse` | `Models/ListPoliciesResponse.cs` |
+| `ListPoliciesRequest` | `src/TwilioSdk/Requests/TrusthubV1PoliciesApi/ListPoliciesRequest.cs` |
+| `ListPoliciesResponse` | `src/TwilioSdk/Models/ListPoliciesResponse.cs` |
 

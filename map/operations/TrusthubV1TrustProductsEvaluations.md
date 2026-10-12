@@ -2,7 +2,7 @@
 
 # TrusthubV1TrustProductsEvaluations — operations
 
-Accessor: `client.TrusthubV1TrustProductsEvaluations` · Source: `Api/TrusthubV1TrustProductsEvaluations.cs` · 3 operations
+Accessor: `client.TrusthubV1TrustProductsEvaluations` · Source: `src/TwilioSdk/Api/TrusthubV1TrustProductsEvaluations.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,39 +10,42 @@ Accessor: `client.TrusthubV1TrustProductsEvaluations` · Source: `Api/TrusthubV1
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateTrustProductEvaluation(string trustProductSid, string policySid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateTrustProductEvaluation(CreateTrustProductEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`, `PolicySid`
 - **Returns**: `TrusthubV1TrustProductTrustProductEvaluation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1TrustProductTrustProductEvaluation` | `Models/TrusthubV1TrustProductTrustProductEvaluation.cs` |
+| `CreateTrustProductEvaluationRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEvaluations/CreateTrustProductEvaluationRequest.cs` |
+| `TrusthubV1TrustProductTrustProductEvaluation` | `src/TwilioSdk/Models/TrusthubV1TrustProductTrustProductEvaluation.cs` |
 
 ### FetchTrustProductEvaluation
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchTrustProductEvaluation(string trustProductSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchTrustProductEvaluation(FetchTrustProductEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`, `Sid`
 - **Returns**: `TrusthubV1TrustProductTrustProductEvaluation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1TrustProductTrustProductEvaluation` | `Models/TrusthubV1TrustProductTrustProductEvaluation.cs` |
+| `FetchTrustProductEvaluationRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEvaluations/FetchTrustProductEvaluationRequest.cs` |
+| `TrusthubV1TrustProductTrustProductEvaluation` | `src/TwilioSdk/Models/TrusthubV1TrustProductTrustProductEvaluation.cs` |
 
 ### ListTrustProductEvaluation
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListTrustProductEvaluation(string trustProductSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListTrustProductEvaluation(ListTrustProductEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `TrustProductSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListTrustProductEvaluationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListTrustProductEvaluationResponse` | `Models/ListTrustProductEvaluationResponse.cs` |
+| `ListTrustProductEvaluationRequest` | `src/TwilioSdk/Requests/TrusthubV1TrustProductsEvaluations/ListTrustProductEvaluationRequest.cs` |
+| `ListTrustProductEvaluationResponse` | `src/TwilioSdk/Models/ListTrustProductEvaluationResponse.cs` |
 

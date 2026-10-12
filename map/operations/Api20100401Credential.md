@@ -2,63 +2,72 @@
 
 # Api20100401Credential — operations
 
-Accessor: `client.Api20100401Credential` · Source: `Api/Api20100401Credential.cs` · 5 operations
+Accessor: `client.Api20100401Credential` · Source: `src/TwilioSdk/Api/Api20100401Credential.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateSipCredential
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSipCredential(string accountSid, string credentialListSid, string username, string password, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateSipCredential(CreateSipCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CredentialListSid`, `Username`, `Password`
 - **Returns**: `ApiV2010AccountSipSipCredentialListSipCredential`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSipSipCredentialListSipCredential` | `Models/ApiV2010AccountSipSipCredentialListSipCredential.cs` |
+| `CreateSipCredentialRequest` | `src/TwilioSdk/Requests/Api20100401Credential/CreateSipCredentialRequest.cs` |
+| `ApiV2010AccountSipSipCredentialListSipCredential` | `src/TwilioSdk/Models/ApiV2010AccountSipSipCredentialListSipCredential.cs` |
 
 ### DeleteSipCredential
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSipCredential(string accountSid, string credentialListSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSipCredential(DeleteSipCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CredentialListSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSipCredentialRequest` | `src/TwilioSdk/Requests/Api20100401Credential/DeleteSipCredentialRequest.cs` |
 
 ### FetchSipCredential
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSipCredential(string accountSid, string credentialListSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSipCredential(FetchSipCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CredentialListSid`, `Sid`
 - **Returns**: `ApiV2010AccountSipSipCredentialListSipCredential`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSipSipCredentialListSipCredential` | `Models/ApiV2010AccountSipSipCredentialListSipCredential.cs` |
+| `FetchSipCredentialRequest` | `src/TwilioSdk/Requests/Api20100401Credential/FetchSipCredentialRequest.cs` |
+| `ApiV2010AccountSipSipCredentialListSipCredential` | `src/TwilioSdk/Models/ApiV2010AccountSipSipCredentialListSipCredential.cs` |
 
 ### ListSipCredential
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSipCredential(string accountSid, string credentialListSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSipCredential(ListSipCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CredentialListSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSipCredentialResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSipCredentialResponse` | `Models/ListSipCredentialResponse.cs` |
+| `ListSipCredentialRequest` | `src/TwilioSdk/Requests/Api20100401Credential/ListSipCredentialRequest.cs` |
+| `ListSipCredentialResponse` | `src/TwilioSdk/Models/ListSipCredentialResponse.cs` |
 
 ### UpdateSipCredential
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSipCredential(string accountSid, string credentialListSid, string sid, string? password, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `password` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateSipCredential(UpdateSipCredentialRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CredentialListSid`, `Sid`
 - **Returns**: `ApiV2010AccountSipSipCredentialListSipCredential`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSipSipCredentialListSipCredential` | `Models/ApiV2010AccountSipSipCredentialListSipCredential.cs` |
+| `UpdateSipCredentialRequest` | `src/TwilioSdk/Requests/Api20100401Credential/UpdateSipCredentialRequest.cs` |
+| `ApiV2010AccountSipSipCredentialListSipCredential` | `src/TwilioSdk/Models/ApiV2010AccountSipSipCredentialListSipCredential.cs` |
 

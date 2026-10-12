@@ -2,7 +2,7 @@
 
 # MessagingV1DomainCerts — operations
 
-Accessor: `client.MessagingV1DomainCerts` · Source: `Api/MessagingV1DomainCerts.cs` · 3 operations
+Accessor: `client.MessagingV1DomainCerts` · Source: `src/TwilioSdk/Api/MessagingV1DomainCerts.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,31 +10,40 @@ Accessor: `client.MessagingV1DomainCerts` · Source: `Api/MessagingV1DomainCerts
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteDomainCertV4(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteDomainCertV4(DeleteDomainCertV4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteDomainCertV4Request` | `src/TwilioSdk/Requests/MessagingV1DomainCerts/DeleteDomainCertV4Request.cs` |
 
 ### FetchDomainCertV4
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDomainCertV4(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDomainCertV4(FetchDomainCertV4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`
 - **Returns**: `MessagingV1DomainCertV4`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1DomainCertV4` | `Models/MessagingV1DomainCertV4.cs` |
+| `FetchDomainCertV4Request` | `src/TwilioSdk/Requests/MessagingV1DomainCerts/FetchDomainCertV4Request.cs` |
+| `MessagingV1DomainCertV4` | `src/TwilioSdk/Models/MessagingV1DomainCertV4.cs` |
 
 ### UpdateDomainCertV4
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateDomainCertV4(string domainSid, string tlsCert, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateDomainCertV4(UpdateDomainCertV4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`, `TlsCert`
 - **Returns**: `MessagingV1DomainCertV4`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1DomainCertV4` | `Models/MessagingV1DomainCertV4.cs` |
+| `UpdateDomainCertV4Request` | `src/TwilioSdk/Requests/MessagingV1DomainCerts/UpdateDomainCertV4Request.cs` |
+| `MessagingV1DomainCertV4` | `src/TwilioSdk/Models/MessagingV1DomainCertV4.cs` |
 

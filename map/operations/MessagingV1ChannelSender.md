@@ -2,7 +2,7 @@
 
 # MessagingV1ChannelSender — operations
 
-Accessor: `client.MessagingV1ChannelSender` · Source: `Api/MessagingV1ChannelSender.cs` · 4 operations
+Accessor: `client.MessagingV1ChannelSender` · Source: `src/TwilioSdk/Api/MessagingV1ChannelSender.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.MessagingV1ChannelSender` · Source: `Api/MessagingV1ChannelSe
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateChannelSender(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateChannelSender(CreateChannelSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServiceChannelSender`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceChannelSender` | `Models/MessagingV1ServiceChannelSender.cs` |
+| `CreateChannelSenderRequest` | `src/TwilioSdk/Requests/MessagingV1ChannelSender/CreateChannelSenderRequest.cs` |
+| `MessagingV1ServiceChannelSender` | `src/TwilioSdk/Models/MessagingV1ServiceChannelSender.cs` |
 
 ### DeleteChannelSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteChannelSender(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteChannelSender(DeleteChannelSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteChannelSenderRequest` | `src/TwilioSdk/Requests/MessagingV1ChannelSender/DeleteChannelSenderRequest.cs` |
 
 ### FetchChannelSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchChannelSender(string messagingServiceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchChannelSender(FetchChannelSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServiceChannelSender`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceChannelSender` | `Models/MessagingV1ServiceChannelSender.cs` |
+| `FetchChannelSenderRequest` | `src/TwilioSdk/Requests/MessagingV1ChannelSender/FetchChannelSenderRequest.cs` |
+| `MessagingV1ServiceChannelSender` | `src/TwilioSdk/Models/MessagingV1ServiceChannelSender.cs` |
 
 ### ListChannelSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListChannelSender(string messagingServiceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListChannelSender(ListChannelSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `MessagingServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListChannelSenderResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListChannelSenderResponse` | `Models/ListChannelSenderResponse.cs` |
+| `ListChannelSenderRequest` | `src/TwilioSdk/Requests/MessagingV1ChannelSender/ListChannelSenderRequest.cs` |
+| `ListChannelSenderResponse` | `src/TwilioSdk/Models/ListChannelSenderResponse.cs` |
 

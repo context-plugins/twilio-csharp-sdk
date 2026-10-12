@@ -2,7 +2,7 @@
 
 # TaskrouterV1Task — operations
 
-Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 operations
+Accessor: `client.TaskrouterV1Task` · Source: `src/TwilioSdk/Api/TaskrouterV1Task.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,70 @@ Accessor: `client.TaskrouterV1Task` · Source: `Api/TaskrouterV1Task.cs` · 5 op
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateTask(string workspaceSid, int? timeout, int? priority, string? taskChannel, string? workflowSid, string? attributes, DateTimeOffset? virtualStartTime, string? routingTarget, string? ignoreCapacity, string? taskQueueSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`timeout` … `taskQueueSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateTask(CreateTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
 - **Returns**: `TaskrouterV1WorkspaceTask`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceTask` | `Models/TaskrouterV1WorkspaceTask.cs` |
+| `CreateTaskRequest` | `src/TwilioSdk/Requests/TaskrouterV1Task/CreateTaskRequest.cs` |
+| `TaskrouterV1WorkspaceTask` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTask.cs` |
 
 ### DeleteTask
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteTask(string workspaceSid, string sid, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `ifMatch` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteTask(DeleteTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteTaskRequest` | `src/TwilioSdk/Requests/TaskrouterV1Task/DeleteTaskRequest.cs` |
 
 ### FetchTask
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchTask(string workspaceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchTask(FetchTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceTask`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceTask` | `Models/TaskrouterV1WorkspaceTask.cs` |
+| `FetchTaskRequest` | `src/TwilioSdk/Requests/TaskrouterV1Task/FetchTaskRequest.cs` |
+| `TaskrouterV1WorkspaceTask` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTask.cs` |
 
 ### ListTask
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListTask(string workspaceSid, int? priority, IReadOnlyList<string>? assignmentStatus, string? workflowSid, string? workflowName, string? taskQueueSid, string? taskQueueName, string? evaluateTaskAttributes, string? routingTarget, string? ordering, bool? hasAddons, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 13 params (`priority` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Priority` ← `priority`, `AssignmentStatus` ← `assignmentStatus`, `WorkflowSid` ← `workflowSid`, `WorkflowName` ← `workflowName`, `TaskQueueSid` ← `taskQueueSid`, `TaskQueueName` ← `taskQueueName`, `EvaluateTaskAttributes` ← `evaluateTaskAttributes`, `RoutingTarget` ← `routingTarget`, `Ordering` ← `ordering`, `HasAddons` ← `hasAddons`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListTask(ListTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `Priority` ← `Priority`, `AssignmentStatus` ← `AssignmentStatus`, `WorkflowSid` ← `WorkflowSid`, `WorkflowName` ← `WorkflowName`, `TaskQueueSid` ← `TaskQueueSid`, `TaskQueueName` ← `TaskQueueName`, `EvaluateTaskAttributes` ← `EvaluateTaskAttributes`, `RoutingTarget` ← `RoutingTarget`, `Ordering` ← `Ordering`, `HasAddons` ← `HasAddons`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListTaskResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListTaskResponse` | `Models/ListTaskResponse.cs` |
+| `ListTaskRequest` | `src/TwilioSdk/Requests/TaskrouterV1Task/ListTaskRequest.cs` |
+| `ListTaskResponse` | `src/TwilioSdk/Models/ListTaskResponse.cs` |
 
 ### UpdateTask
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateTask(string workspaceSid, string sid, string? ifMatch, string? attributes, TaskEnumStatus? assignmentStatus, string? reason, int? priority, string? taskChannel, DateTimeOffset? virtualStartTime, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`ifMatch` … `virtualStartTime`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateTask(UpdateTaskRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `Sid`
 - **Returns**: `TaskrouterV1WorkspaceTask`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskEnumStatus` | `Models/Enums/TaskEnumStatus.cs` |
-| `TaskrouterV1WorkspaceTask` | `Models/TaskrouterV1WorkspaceTask.cs` |
+| `UpdateTaskRequest` | `src/TwilioSdk/Requests/TaskrouterV1Task/UpdateTaskRequest.cs` |
+| `TaskEnumStatus` | `src/TwilioSdk/Models/Enums/TaskEnumStatus.cs` |
+| `TaskrouterV1WorkspaceTask` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceTask.cs` |
 

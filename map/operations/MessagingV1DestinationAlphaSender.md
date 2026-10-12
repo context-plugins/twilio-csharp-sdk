@@ -2,7 +2,7 @@
 
 # MessagingV1DestinationAlphaSender — operations
 
-Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `Api/MessagingV1DestinationAlphaSender.cs` · 4 operations
+Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `src/TwilioSdk/Api/MessagingV1DestinationAlphaSender.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,46 +10,55 @@ Accessor: `client.MessagingV1DestinationAlphaSender` · Source: `Api/MessagingV1
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateDestinationAlphaSender(string serviceSid, string alphaSender, string? isoCountryCode, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `isoCountryCode` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateDestinationAlphaSender(CreateDestinationAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `AlphaSender`
 - **Returns**: `MessagingV1ServiceDestinationAlphaSender`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceDestinationAlphaSender` | `Models/MessagingV1ServiceDestinationAlphaSender.cs` |
+| `CreateDestinationAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1DestinationAlphaSender/CreateDestinationAlphaSenderRequest.cs` |
+| `MessagingV1ServiceDestinationAlphaSender` | `src/TwilioSdk/Models/MessagingV1ServiceDestinationAlphaSender.cs` |
 
 ### DeleteDestinationAlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteDestinationAlphaSender(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteDestinationAlphaSender(DeleteDestinationAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteDestinationAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1DestinationAlphaSender/DeleteDestinationAlphaSenderRequest.cs` |
 
 ### FetchDestinationAlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDestinationAlphaSender(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDestinationAlphaSender(FetchDestinationAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServiceDestinationAlphaSender`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServiceDestinationAlphaSender` | `Models/MessagingV1ServiceDestinationAlphaSender.cs` |
+| `FetchDestinationAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1DestinationAlphaSender/FetchDestinationAlphaSenderRequest.cs` |
+| `MessagingV1ServiceDestinationAlphaSender` | `src/TwilioSdk/Models/MessagingV1ServiceDestinationAlphaSender.cs` |
 
 ### ListDestinationAlphaSender
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListDestinationAlphaSender(string serviceSid, string? isoCountryCode, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`isoCountryCode` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `IsoCountryCode` ← `isoCountryCode`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListDestinationAlphaSender(ListDestinationAlphaSenderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `IsoCountryCode` ← `IsoCountryCode`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListDestinationAlphaSenderResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListDestinationAlphaSenderResponse` | `Models/ListDestinationAlphaSenderResponse.cs` |
+| `ListDestinationAlphaSenderRequest` | `src/TwilioSdk/Requests/MessagingV1DestinationAlphaSender/ListDestinationAlphaSenderRequest.cs` |
+| `ListDestinationAlphaSenderResponse` | `src/TwilioSdk/Models/ListDestinationAlphaSenderResponse.cs` |
 

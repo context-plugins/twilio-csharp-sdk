@@ -2,7 +2,7 @@
 
 # VideoV1RoomRecording — operations
 
-Accessor: `client.VideoV1RoomRecording` · Source: `Api/VideoV1RoomRecording.cs` · 3 operations
+Accessor: `client.VideoV1RoomRecording` · Source: `src/TwilioSdk/Api/VideoV1RoomRecording.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,34 +10,42 @@ Accessor: `client.VideoV1RoomRecording` · Source: `Api/VideoV1RoomRecording.cs`
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteRoomRecording(string roomSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteRoomRecording(DeleteRoomRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteRoomRecordingRequest` | `src/TwilioSdk/Requests/VideoV1RoomRecording/DeleteRoomRecordingRequest.cs` |
 
 ### FetchRoomRecording
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRoomRecording(string roomSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRoomRecording(FetchRoomRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`, `Sid`
 - **Returns**: `VideoV1RoomRoomRecording`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RoomRoomRecording` | `Models/VideoV1RoomRoomRecording.cs` |
+| `FetchRoomRecordingRequest` | `src/TwilioSdk/Requests/VideoV1RoomRecording/FetchRoomRecordingRequest.cs` |
+| `VideoV1RoomRoomRecording` | `src/TwilioSdk/Models/VideoV1RoomRoomRecording.cs` |
 
 ### ListRoomRecording
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListRoomRecording(string roomSid, RoomRecordingEnumStatus? status, string? sourceSid, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Status` ← `status`, `SourceSid` ← `sourceSid`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListRoomRecording(ListRoomRecordingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`
+- **Query params (wire ← C#)**: `Status` ← `Status`, `SourceSid` ← `SourceSid`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListRoomRecordingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `RoomRecordingEnumStatus` | `Models/Enums/RoomRecordingEnumStatus.cs` |
-| `ListRoomRecordingResponse` | `Models/ListRoomRecordingResponse.cs` |
+| `ListRoomRecordingRequest` | `src/TwilioSdk/Requests/VideoV1RoomRecording/ListRoomRecordingRequest.cs` |
+| `RoomRecordingEnumStatus` | `src/TwilioSdk/Models/Enums/RoomRecordingEnumStatus.cs` |
+| `ListRoomRecordingResponse` | `src/TwilioSdk/Models/ListRoomRecordingResponse.cs` |
 

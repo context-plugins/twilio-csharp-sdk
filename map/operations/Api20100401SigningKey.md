@@ -2,52 +2,59 @@
 
 # Api20100401SigningKey — operations
 
-Accessor: `client.Api20100401SigningKey` · Source: `Api/Api20100401SigningKey.cs` · 4 operations
+Accessor: `client.Api20100401SigningKey` · Source: `src/TwilioSdk/Api/Api20100401SigningKey.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### DeleteSigningKey
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSigningKey(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSigningKey(DeleteSigningKeyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSigningKeyRequest` | `src/TwilioSdk/Requests/Api20100401SigningKey/DeleteSigningKeyRequest.cs` |
 
 ### FetchSigningKey
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSigningKey(string accountSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSigningKey(FetchSigningKeyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountSigningKey`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSigningKey` | `Models/ApiV2010AccountSigningKey.cs` |
+| `FetchSigningKeyRequest` | `src/TwilioSdk/Requests/Api20100401SigningKey/FetchSigningKeyRequest.cs` |
+| `ApiV2010AccountSigningKey` | `src/TwilioSdk/Models/ApiV2010AccountSigningKey.cs` |
 
 ### ListSigningKey
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSigningKey(string accountSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSigningKey(ListSigningKeyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSigningKeyResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSigningKeyResponse` | `Models/ListSigningKeyResponse.cs` |
+| `ListSigningKeyRequest` | `src/TwilioSdk/Requests/Api20100401SigningKey/ListSigningKeyRequest.cs` |
+| `ListSigningKeyResponse` | `src/TwilioSdk/Models/ListSigningKeyResponse.cs` |
 
 ### UpdateSigningKey
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSigningKey(string accountSid, string sid, string? friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `friendlyName` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateSigningKey(UpdateSigningKeyRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `Sid`
 - **Returns**: `ApiV2010AccountSigningKey`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSigningKey` | `Models/ApiV2010AccountSigningKey.cs` |
+| `UpdateSigningKeyRequest` | `src/TwilioSdk/Requests/Api20100401SigningKey/UpdateSigningKeyRequest.cs` |
+| `ApiV2010AccountSigningKey` | `src/TwilioSdk/Models/ApiV2010AccountSigningKey.cs` |
 

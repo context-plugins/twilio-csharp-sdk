@@ -2,7 +2,7 @@
 
 # StudioV2FlowValidateApi — operations
 
-Accessor: `client.StudioV2FlowValidateApi` · Source: `Api/StudioV2FlowValidateApi.cs` · 1 operation
+Accessor: `client.StudioV2FlowValidateApi` · Source: `src/TwilioSdk/Api/StudioV2FlowValidateApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.StudioV2FlowValidateApi` · Source: `Api/StudioV2FlowValidateA
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateFlowValidate(string friendlyName, FlowEnumStatus status, object definition, string? commitMessage, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `commitMessage` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateFlowValidate(UpdateFlowValidateRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `Status`, `Definition`
 - **Returns**: `StudioV2FlowValidate`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlowEnumStatus` | `Models/Enums/FlowEnumStatus.cs` |
-| `StudioV2FlowValidate` | `Models/StudioV2FlowValidate.cs` |
+| `UpdateFlowValidateRequest` | `src/TwilioSdk/Requests/StudioV2FlowValidateApi/UpdateFlowValidateRequest.cs` |
+| `FlowEnumStatus` | `src/TwilioSdk/Models/Enums/FlowEnumStatus.cs` |
+| `StudioV2FlowValidate` | `src/TwilioSdk/Models/StudioV2FlowValidate.cs` |
 

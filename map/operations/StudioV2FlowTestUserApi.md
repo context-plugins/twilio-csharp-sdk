@@ -2,7 +2,7 @@
 
 # StudioV2FlowTestUserApi — operations
 
-Accessor: `client.StudioV2FlowTestUserApi` · Source: `Api/StudioV2FlowTestUserApi.cs` · 2 operations
+Accessor: `client.StudioV2FlowTestUserApi` · Source: `src/TwilioSdk/Api/StudioV2FlowTestUserApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,23 +10,27 @@ Accessor: `client.StudioV2FlowTestUserApi` · Source: `Api/StudioV2FlowTestUserA
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchTestUser(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchTestUser(FetchTestUserRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `StudioV2FlowTestUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV2FlowTestUser` | `Models/StudioV2FlowTestUser.cs` |
+| `FetchTestUserRequest` | `src/TwilioSdk/Requests/StudioV2FlowTestUserApi/FetchTestUserRequest.cs` |
+| `StudioV2FlowTestUser` | `src/TwilioSdk/Models/StudioV2FlowTestUser.cs` |
 
 ### UpdateTestUser
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateTestUser(string sid, IReadOnlyList<string> testUsers, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateTestUser(UpdateTestUserRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `TestUsers`
 - **Returns**: `StudioV2FlowTestUser`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV2FlowTestUser` | `Models/StudioV2FlowTestUser.cs` |
+| `UpdateTestUserRequest` | `src/TwilioSdk/Requests/StudioV2FlowTestUserApi/UpdateTestUserRequest.cs` |
+| `StudioV2FlowTestUser` | `src/TwilioSdk/Models/StudioV2FlowTestUser.cs` |
 

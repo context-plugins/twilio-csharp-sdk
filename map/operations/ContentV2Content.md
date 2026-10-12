@@ -2,7 +2,7 @@
 
 # ContentV2Content — operations
 
-Accessor: `client.ContentV2Content` · Source: `Api/ContentV2Content.cs` · 1 operation
+Accessor: `client.ContentV2Content` · Source: `src/TwilioSdk/Api/ContentV2Content.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,13 @@ Accessor: `client.ContentV2Content` · Source: `Api/ContentV2Content.cs` · 1 op
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListContent2(int? pageSize, int? page, string? pageToken, string? sortByDate, string? sortByContentName, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? contentName, string? content, IReadOnlyList<string>? language, IReadOnlyList<string>? contentType, IReadOnlyList<string>? channelEligibility, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`pageSize` … `channelEligibility`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`, `SortByDate` ← `sortByDate`, `SortByContentName` ← `sortByContentName`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `ContentName` ← `contentName`, `Content` ← `content`, `Language` ← `language`, `ContentType` ← `contentType`, `ChannelEligibility` ← `channelEligibility`
+- **Signature**: `ListContent2(ListContent2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`, `SortByDate` ← `SortByDate`, `SortByContentName` ← `SortByContentName`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `ContentName` ← `ContentName`, `Content` ← `Content`, `Language` ← `Language`, `ContentType` ← `ContentType`, `ChannelEligibility` ← `ChannelEligibility`
 - **Returns**: `ListContentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListContentResponse` | `Models/ListContentResponse.cs` |
+| `ListContent2Request` | `src/TwilioSdk/Requests/ContentV2Content/ListContent2Request.cs` |
+| `ListContentResponse` | `src/TwilioSdk/Models/ListContentResponse.cs` |
 

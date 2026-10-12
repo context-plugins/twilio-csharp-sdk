@@ -2,7 +2,7 @@
 
 # MessagingV1BrandRegistrationOtp — operations
 
-Accessor: `client.MessagingV1BrandRegistrationOtp` · Source: `Api/MessagingV1BrandRegistrationOtp.cs` · 1 operation
+Accessor: `client.MessagingV1BrandRegistrationOtp` · Source: `src/TwilioSdk/Api/MessagingV1BrandRegistrationOtp.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.MessagingV1BrandRegistrationOtp` · Source: `Api/MessagingV1Br
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBrandRegistrationOtp(string brandRegistrationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateBrandRegistrationOtp(CreateBrandRegistrationOtpRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BrandRegistrationSid`
 - **Returns**: `MessagingV1BrandRegistrationsBrandRegistrationOtp`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1BrandRegistrationsBrandRegistrationOtp` | `Models/MessagingV1BrandRegistrationsBrandRegistrationOtp.cs` |
+| `CreateBrandRegistrationOtpRequest` | `src/TwilioSdk/Requests/MessagingV1BrandRegistrationOtp/CreateBrandRegistrationOtpRequest.cs` |
+| `MessagingV1BrandRegistrationsBrandRegistrationOtp` | `src/TwilioSdk/Models/MessagingV1BrandRegistrationsBrandRegistrationOtp.cs` |
 

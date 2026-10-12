@@ -2,7 +2,7 @@
 
 # NumbersV2Evaluation — operations
 
-Accessor: `client.NumbersV2Evaluation` · Source: `Api/NumbersV2Evaluation.cs` · 3 operations
+Accessor: `client.NumbersV2Evaluation` · Source: `src/TwilioSdk/Api/NumbersV2Evaluation.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,39 +10,42 @@ Accessor: `client.NumbersV2Evaluation` · Source: `Api/NumbersV2Evaluation.cs` �
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateEvaluation(string bundleSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateEvaluation(CreateEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleEvaluation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceBundleEvaluation` | `Models/NumbersV2RegulatoryComplianceBundleEvaluation.cs` |
+| `CreateEvaluationRequest` | `src/TwilioSdk/Requests/NumbersV2Evaluation/CreateEvaluationRequest.cs` |
+| `NumbersV2RegulatoryComplianceBundleEvaluation` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceBundleEvaluation.cs` |
 
 ### FetchEvaluation
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchEvaluation(string bundleSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchEvaluation(FetchEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`, `Sid`
 - **Returns**: `NumbersV2RegulatoryComplianceBundleEvaluation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2RegulatoryComplianceBundleEvaluation` | `Models/NumbersV2RegulatoryComplianceBundleEvaluation.cs` |
+| `FetchEvaluationRequest` | `src/TwilioSdk/Requests/NumbersV2Evaluation/FetchEvaluationRequest.cs` |
+| `NumbersV2RegulatoryComplianceBundleEvaluation` | `src/TwilioSdk/Models/NumbersV2RegulatoryComplianceBundleEvaluation.cs` |
 
 ### ListEvaluation
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListEvaluation(string bundleSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListEvaluation(ListEvaluationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListEvaluationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListEvaluationResponse` | `Models/ListEvaluationResponse.cs` |
+| `ListEvaluationRequest` | `src/TwilioSdk/Requests/NumbersV2Evaluation/ListEvaluationRequest.cs` |
+| `ListEvaluationResponse` | `src/TwilioSdk/Models/ListEvaluationResponse.cs` |
 

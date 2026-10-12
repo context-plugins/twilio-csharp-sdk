@@ -2,71 +2,81 @@
 
 # Api20100401Participant — operations
 
-Accessor: `client.Api20100401Participant` · Source: `Api/Api20100401Participant.cs` · 5 operations
+Accessor: `client.Api20100401Participant` · Source: `src/TwilioSdk/Api/Api20100401Participant.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateParticipant
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateParticipant(string accountSid, string conferenceSid, string from, string to, string? statusCallback, StatusCallbackMethod16? statusCallbackMethod, IReadOnlyList<string>? statusCallbackEvent, string? label, int? timeout, bool? record, bool? muted, string? beep, bool? startConferenceOnEnter, bool? endConferenceOnExit, string? waitUrl, WaitMethod? waitMethod, bool? earlyMedia, int? maxParticipants, string? conferenceRecord, string? conferenceTrim, string? conferenceStatusCallback, ConferenceStatusCallbackMethod? conferenceStatusCallbackMethod, IReadOnlyList<string>? conferenceStatusCallbackEvent, string? recordingChannels, string? recordingStatusCallback, RecordingStatusCallbackMethod2? recordingStatusCallbackMethod, string? sipAuthUsername, string? sipAuthPassword, string? region, string? conferenceRecordingStatusCallback, ConferenceRecordingStatusCallbackMethod? conferenceRecordingStatusCallbackMethod, IReadOnlyList<string>? recordingStatusCallbackEvent, IReadOnlyList<string>? conferenceRecordingStatusCallbackEvent, bool? coaching, string? callSidToCoach, string? jitterBufferSize, string? byoc, string? callerId, string? callReason, string? recordingTrack, string? recordingConfigurationId, int? timeLimit, string? machineDetection, int? machineDetectionTimeout, int? machineDetectionSpeechThreshold, int? machineDetectionSpeechEndThreshold, int? machineDetectionSilenceTimeout, string? amdStatusCallback, AmdStatusCallbackMethod? amdStatusCallbackMethod, string? trim, string? callToken, string? clientNotificationUrl, string? callerDisplayName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 49 params (`statusCallback` … `callerDisplayName`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateParticipant(CreateParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `From`, `To`
 - **Returns**: `ApiV2010AccountConferenceParticipant`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StatusCallbackMethod16` | `Models/Enums/StatusCallbackMethod16.cs` |
-| `WaitMethod` | `Models/Enums/WaitMethod.cs` |
-| `ConferenceStatusCallbackMethod` | `Models/Enums/ConferenceStatusCallbackMethod.cs` |
-| `RecordingStatusCallbackMethod2` | `Models/Enums/RecordingStatusCallbackMethod2.cs` |
-| `ConferenceRecordingStatusCallbackMethod` | `Models/Enums/ConferenceRecordingStatusCallbackMethod.cs` |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `ApiV2010AccountConferenceParticipant` | `Models/ApiV2010AccountConferenceParticipant.cs` |
+| `CreateParticipantRequest` | `src/TwilioSdk/Requests/Api20100401Participant/CreateParticipantRequest.cs` |
+| `StatusCallbackMethod16` | `src/TwilioSdk/Models/Enums/StatusCallbackMethod16.cs` |
+| `WaitMethod` | `src/TwilioSdk/Models/Enums/WaitMethod.cs` |
+| `ConferenceStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/ConferenceStatusCallbackMethod.cs` |
+| `RecordingStatusCallbackMethod2` | `src/TwilioSdk/Models/Enums/RecordingStatusCallbackMethod2.cs` |
+| `ConferenceRecordingStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/ConferenceRecordingStatusCallbackMethod.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `ApiV2010AccountConferenceParticipant` | `src/TwilioSdk/Models/ApiV2010AccountConferenceParticipant.cs` |
 
 ### DeleteParticipant
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteParticipant(string accountSid, string conferenceSid, string callSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteParticipant(DeleteParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `CallSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteParticipantRequest` | `src/TwilioSdk/Requests/Api20100401Participant/DeleteParticipantRequest.cs` |
 
 ### FetchParticipant
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchParticipant(string accountSid, string conferenceSid, string callSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchParticipant(FetchParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `CallSid`
 - **Returns**: `ApiV2010AccountConferenceParticipant`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountConferenceParticipant` | `Models/ApiV2010AccountConferenceParticipant.cs` |
+| `FetchParticipantRequest` | `src/TwilioSdk/Requests/Api20100401Participant/FetchParticipantRequest.cs` |
+| `ApiV2010AccountConferenceParticipant` | `src/TwilioSdk/Models/ApiV2010AccountConferenceParticipant.cs` |
 
 ### ListParticipant
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListParticipant(string accountSid, string conferenceSid, bool? muted, bool? hold, bool? coaching, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`muted` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Muted` ← `muted`, `Hold` ← `hold`, `Coaching` ← `coaching`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListParticipant(ListParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`
+- **Query params (wire ← C#)**: `Muted` ← `Muted`, `Hold` ← `Hold`, `Coaching` ← `Coaching`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListParticipantResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListParticipantResponse` | `Models/ListParticipantResponse.cs` |
+| `ListParticipantRequest` | `src/TwilioSdk/Requests/Api20100401Participant/ListParticipantRequest.cs` |
+| `ListParticipantResponse` | `src/TwilioSdk/Models/ListParticipantResponse.cs` |
 
 ### UpdateParticipant
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateParticipant(string accountSid, string conferenceSid, string callSid, bool? muted, bool? hold, string? holdUrl, HoldMethod? holdMethod, string? announceUrl, AnnounceMethod1? announceMethod, string? waitUrl, WaitMethod? waitMethod, bool? beepOnExit, bool? endConferenceOnExit, bool? coaching, string? callSidToCoach, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`muted` … `callSidToCoach`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateParticipant(UpdateParticipantRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ConferenceSid`, `CallSid`
 - **Returns**: `ApiV2010AccountConferenceParticipant`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `HoldMethod` | `Models/Enums/HoldMethod.cs` |
-| `AnnounceMethod1` | `Models/Enums/AnnounceMethod1.cs` |
-| `WaitMethod` | `Models/Enums/WaitMethod.cs` |
-| `ApiV2010AccountConferenceParticipant` | `Models/ApiV2010AccountConferenceParticipant.cs` |
+| `UpdateParticipantRequest` | `src/TwilioSdk/Requests/Api20100401Participant/UpdateParticipantRequest.cs` |
+| `HoldMethod` | `src/TwilioSdk/Models/Enums/HoldMethod.cs` |
+| `AnnounceMethod1` | `src/TwilioSdk/Models/Enums/AnnounceMethod1.cs` |
+| `WaitMethod` | `src/TwilioSdk/Models/Enums/WaitMethod.cs` |
+| `ApiV2010AccountConferenceParticipant` | `src/TwilioSdk/Models/ApiV2010AccountConferenceParticipant.cs` |
 

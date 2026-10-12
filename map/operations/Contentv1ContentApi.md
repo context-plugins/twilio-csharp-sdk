@@ -2,7 +2,7 @@
 
 # Contentv1ContentApi — operations
 
-Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` · 5 operations
+Accessor: `client.Contentv1ContentApi` · Source: `src/TwilioSdk/Api/Contentv1ContentApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,70 @@ Accessor: `client.Contentv1ContentApi` · Source: `Api/Contentv1ContentApi.cs` �
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateContent(ContentCreateRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateContent(CreateContentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Body`
 - **Returns**: `ContentV1Content`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ContentCreateRequest` | `Models/ContentCreateRequest.cs` |
-| `ContentV1Content` | `Models/ContentV1Content.cs` |
+| `CreateContentRequest` | `src/TwilioSdk/Requests/Contentv1ContentApi/CreateContentRequest.cs` |
+| `ContentCreateRequest` | `src/TwilioSdk/Models/ContentCreateRequest.cs` |
+| `ContentV1Content` | `src/TwilioSdk/Models/ContentV1Content.cs` |
 
 ### DeleteContent
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteContent(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteContent(DeleteContentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteContentRequest` | `src/TwilioSdk/Requests/Contentv1ContentApi/DeleteContentRequest.cs` |
 
 ### FetchContent
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchContent(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchContent(FetchContentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ContentV1Content`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ContentV1Content` | `Models/ContentV1Content.cs` |
+| `FetchContentRequest` | `src/TwilioSdk/Requests/Contentv1ContentApi/FetchContentRequest.cs` |
+| `ContentV1Content` | `src/TwilioSdk/Models/ContentV1Content.cs` |
 
 ### ListContent
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListContent(int? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListContent(ListContentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListContentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListContentResponse` | `Models/ListContentResponse.cs` |
+| `ListContentRequest` | `src/TwilioSdk/Requests/Contentv1ContentApi/ListContentRequest.cs` |
+| `ListContentResponse` | `src/TwilioSdk/Models/ListContentResponse.cs` |
 
 ### UpdateContent
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateContent(string sid, ContentUpdateRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateContent(UpdateContentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `Body`
 - **Returns**: `ContentV1Content`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ContentUpdateRequest` | `Models/ContentUpdateRequest.cs` |
-| `ContentV1Content` | `Models/ContentV1Content.cs` |
+| `UpdateContentRequest` | `src/TwilioSdk/Requests/Contentv1ContentApi/UpdateContentRequest.cs` |
+| `ContentUpdateRequest` | `src/TwilioSdk/Models/ContentUpdateRequest.cs` |
+| `ContentV1Content` | `src/TwilioSdk/Models/ContentV1Content.cs` |
 

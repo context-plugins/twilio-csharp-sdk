@@ -2,7 +2,7 @@
 
 # FlexV1InteractionApi — operations
 
-Accessor: `client.FlexV1InteractionApi` · Source: `Api/FlexV1InteractionApi.cs` · 3 operations
+Accessor: `client.FlexV1InteractionApi` · Source: `src/TwilioSdk/Api/FlexV1InteractionApi.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,39 +10,41 @@ Accessor: `client.FlexV1InteractionApi` · Source: `Api/FlexV1InteractionApi.cs`
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateInteraction(object channel, object? routing, string? interactionContextSid, string? webhookTtid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `routing` — nullable, no default → **must pass explicitly**
-  - `interactionContextSid` — nullable, no default → **must pass explicitly**
-  - `webhookTtid` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateInteraction(CreateInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Channel`
 - **Returns**: `FlexV1Interaction`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Interaction` | `Models/FlexV1Interaction.cs` |
+| `CreateInteractionRequest` | `src/TwilioSdk/Requests/FlexV1InteractionApi/CreateInteractionRequest.cs` |
+| `FlexV1Interaction` | `src/TwilioSdk/Models/FlexV1Interaction.cs` |
 
 ### FetchInteraction2
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchInteraction2(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchInteraction2(FetchInteraction2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1Interaction`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Interaction` | `Models/FlexV1Interaction.cs` |
+| `FetchInteraction2Request` | `src/TwilioSdk/Requests/FlexV1InteractionApi/FetchInteraction2Request.cs` |
+| `FlexV1Interaction` | `src/TwilioSdk/Models/FlexV1Interaction.cs` |
 
 ### UpdateInteraction
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateInteraction(string sid, string? webhookTtid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `webhookTtid` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateInteraction(UpdateInteractionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1Interaction`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1Interaction` | `Models/FlexV1Interaction.cs` |
+| `UpdateInteractionRequest` | `src/TwilioSdk/Requests/FlexV1InteractionApi/UpdateInteractionRequest.cs` |
+| `FlexV1Interaction` | `src/TwilioSdk/Models/FlexV1Interaction.cs` |
 

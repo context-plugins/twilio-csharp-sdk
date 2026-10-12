@@ -2,7 +2,7 @@
 
 # VerifyV2NewChallenge — operations
 
-Accessor: `client.VerifyV2NewChallenge` · Source: `Api/VerifyV2NewChallenge.cs` · 1 operation
+Accessor: `client.VerifyV2NewChallenge` · Source: `src/TwilioSdk/Api/VerifyV2NewChallenge.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,14 @@ Accessor: `client.VerifyV2NewChallenge` · Source: `Api/VerifyV2NewChallenge.cs`
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateChallengePasskeys(string serviceSid, CreatePasskeysChallengeRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateChallengePasskeys(CreateChallengePasskeysRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Body`
 - **Returns**: `V2ServicesPasskeysChallengesResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `CreatePasskeysChallengeRequest` | `Models/CreatePasskeysChallengeRequest.cs` |
-| `V2ServicesPasskeysChallengesResponse` | `Models/V2ServicesPasskeysChallengesResponse.cs` |
+| `CreateChallengePasskeysRequest` | `src/TwilioSdk/Requests/VerifyV2NewChallenge/CreateChallengePasskeysRequest.cs` |
+| `CreatePasskeysChallengeRequest` | `src/TwilioSdk/Models/CreatePasskeysChallengeRequest.cs` |
+| `V2ServicesPasskeysChallengesResponse` | `src/TwilioSdk/Models/V2ServicesPasskeysChallengesResponse.cs` |
 

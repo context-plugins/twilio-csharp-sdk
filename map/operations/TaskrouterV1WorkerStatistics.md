@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkerStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkerStatistics` · Source: `Api/TaskrouterV1WorkerStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkerStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkerStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkerStatistics` · Source: `Api/TaskrouterV1Work
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkerInstanceStatistics(string workspaceSid, string workerSid, int? minutes, DateTimeOffset? startDate, DateTimeOffset? endDate, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`minutes` … `taskChannel`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Minutes` ← `minutes`, `StartDate` ← `startDate`, `EndDate` ← `endDate`, `TaskChannel` ← `taskChannel`
+- **Signature**: `FetchWorkerInstanceStatistics(FetchWorkerInstanceStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkerSid`
+- **Query params (wire ← C#)**: `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `EndDate` ← `EndDate`, `TaskChannel` ← `TaskChannel`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkerInstanceStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkerWorkerInstanceStatistics` | `Models/TaskrouterV1WorkspaceWorkerWorkerInstanceStatistics.cs` |
+| `FetchWorkerInstanceStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkerStatistics/FetchWorkerInstanceStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkerInstanceStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkerInstanceStatistics.cs` |
 

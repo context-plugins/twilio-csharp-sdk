@@ -2,7 +2,7 @@
 
 # StudioV1Execution — operations
 
-Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 operations
+Accessor: `client.StudioV1Execution` · Source: `src/TwilioSdk/Api/StudioV1Execution.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,59 +10,70 @@ Accessor: `client.StudioV1Execution` · Source: `Api/StudioV1Execution.cs` · 5 
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateExecution(string flowSid, string to, string from, object? parameters, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `parameters` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateExecution(CreateExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `To`, `From`
 - **Returns**: `StudioV1FlowExecution`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowExecution` | `Models/StudioV1FlowExecution.cs` |
+| `CreateExecutionRequest` | `src/TwilioSdk/Requests/StudioV1Execution/CreateExecutionRequest.cs` |
+| `StudioV1FlowExecution` | `src/TwilioSdk/Models/StudioV1FlowExecution.cs` |
 
 ### DeleteExecution
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteExecution(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteExecution(DeleteExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteExecutionRequest` | `src/TwilioSdk/Requests/StudioV1Execution/DeleteExecutionRequest.cs` |
 
 ### FetchExecution
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchExecution(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchExecution(FetchExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `Sid`
 - **Returns**: `StudioV1FlowExecution`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowExecution` | `Models/StudioV1FlowExecution.cs` |
+| `FetchExecutionRequest` | `src/TwilioSdk/Requests/StudioV1Execution/FetchExecutionRequest.cs` |
+| `StudioV1FlowExecution` | `src/TwilioSdk/Models/StudioV1FlowExecution.cs` |
 
 ### ListExecution
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListExecution(string flowSid, DateTimeOffset? dateCreatedFrom, DateTimeOffset? dateCreatedTo, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`dateCreatedFrom` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `DateCreatedFrom` ← `dateCreatedFrom`, `DateCreatedTo` ← `dateCreatedTo`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListExecution(ListExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`
+- **Query params (wire ← C#)**: `DateCreatedFrom` ← `DateCreatedFrom`, `DateCreatedTo` ← `DateCreatedTo`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListExecutionResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListExecutionResponse` | `Models/ListExecutionResponse.cs` |
+| `ListExecutionRequest` | `src/TwilioSdk/Requests/StudioV1Execution/ListExecutionRequest.cs` |
+| `ListExecutionResponse` | `src/TwilioSdk/Models/ListExecutionResponse.cs` |
 
 ### UpdateExecution
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateExecution(string flowSid, string sid, ExecutionEnumStatus status, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateExecution(UpdateExecutionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `Sid`, `Status`
 - **Returns**: `StudioV1FlowExecution`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ExecutionEnumStatus` | `Models/Enums/ExecutionEnumStatus.cs` |
-| `StudioV1FlowExecution` | `Models/StudioV1FlowExecution.cs` |
+| `UpdateExecutionRequest` | `src/TwilioSdk/Requests/StudioV1Execution/UpdateExecutionRequest.cs` |
+| `ExecutionEnumStatus` | `src/TwilioSdk/Models/Enums/ExecutionEnumStatus.cs` |
+| `StudioV1FlowExecution` | `src/TwilioSdk/Models/StudioV1FlowExecution.cs` |
 

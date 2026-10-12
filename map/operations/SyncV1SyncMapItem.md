@@ -2,7 +2,7 @@
 
 # SyncV1SyncMapItem — operations
 
-Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 operations
+Accessor: `client.SyncV1SyncMapItem` · Source: `src/TwilioSdk/Api/SyncV1SyncMapItem.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,64 +10,71 @@ Accessor: `client.SyncV1SyncMapItem` · Source: `Api/SyncV1SyncMapItem.cs` · 5 
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSyncMapItem(string serviceSid, string mapSid, string key, object data, int? ttl, int? itemTtl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `ttl` — nullable, no default → **must pass explicitly**
-  - `itemTtl` — nullable, no default → **must pass explicitly**
-  - `collectionTtl` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateSyncMapItem(CreateSyncMapItemRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Key`, `Data`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapItem`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncMapSyncMapItem` | `Models/SyncV1ServiceSyncMapSyncMapItem.cs` |
+| `CreateSyncMapItemRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapItem/CreateSyncMapItemRequest.cs` |
+| `SyncV1ServiceSyncMapSyncMapItem` | `src/TwilioSdk/Models/SyncV1ServiceSyncMapSyncMapItem.cs` |
 
 ### DeleteSyncMapItem
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSyncMapItem(string serviceSid, string mapSid, string key, string? ifMatch, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `ifMatch` — nullable, no default → **must pass explicitly**
+- **Signature**: `DeleteSyncMapItem(DeleteSyncMapItemRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Key`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSyncMapItemRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapItem/DeleteSyncMapItemRequest.cs` |
 
 ### FetchSyncMapItem
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSyncMapItem(string serviceSid, string mapSid, string key, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSyncMapItem(FetchSyncMapItemRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Key`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapItem`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncMapSyncMapItem` | `Models/SyncV1ServiceSyncMapSyncMapItem.cs` |
+| `FetchSyncMapItemRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapItem/FetchSyncMapItemRequest.cs` |
+| `SyncV1ServiceSyncMapSyncMapItem` | `src/TwilioSdk/Models/SyncV1ServiceSyncMapSyncMapItem.cs` |
 
 ### ListSyncMapItem
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSyncMapItem(string serviceSid, string mapSid, ChallengeEnumListOrders? order, string? from, SyncMapItemEnumQueryFromBoundType? bounds, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 6 params (`order` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Order` ← `order`, `From` ← `from`, `Bounds` ← `bounds`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSyncMapItem(ListSyncMapItemRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`
+- **Query params (wire ← C#)**: `Order` ← `Order`, `From` ← `From`, `Bounds` ← `Bounds`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSyncMapItemResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ChallengeEnumListOrders` | `Models/Enums/ChallengeEnumListOrders.cs` |
-| `SyncMapItemEnumQueryFromBoundType` | `Models/Enums/SyncMapItemEnumQueryFromBoundType.cs` |
-| `ListSyncMapItemResponse` | `Models/ListSyncMapItemResponse.cs` |
+| `ListSyncMapItemRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapItem/ListSyncMapItemRequest.cs` |
+| `ChallengeEnumListOrders` | `src/TwilioSdk/Models/Enums/ChallengeEnumListOrders.cs` |
+| `SyncMapItemEnumQueryFromBoundType` | `src/TwilioSdk/Models/Enums/SyncMapItemEnumQueryFromBoundType.cs` |
+| `ListSyncMapItemResponse` | `src/TwilioSdk/Models/ListSyncMapItemResponse.cs` |
 
 ### UpdateSyncMapItem
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSyncMapItem(string serviceSid, string mapSid, string key, string? ifMatch, object? data, int? ttl, int? itemTtl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`ifMatch` … `collectionTtl`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateSyncMapItem(UpdateSyncMapItemRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `MapSid`, `Key`
 - **Returns**: `SyncV1ServiceSyncMapSyncMapItem`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncMapSyncMapItem` | `Models/SyncV1ServiceSyncMapSyncMapItem.cs` |
+| `UpdateSyncMapItemRequest` | `src/TwilioSdk/Requests/SyncV1SyncMapItem/UpdateSyncMapItemRequest.cs` |
+| `SyncV1ServiceSyncMapSyncMapItem` | `src/TwilioSdk/Models/SyncV1ServiceSyncMapSyncMapItem.cs` |
 

@@ -2,7 +2,7 @@
 
 # StudioV1EngagementContext — operations
 
-Accessor: `client.StudioV1EngagementContext` · Source: `Api/StudioV1EngagementContext.cs` · 1 operation
+Accessor: `client.StudioV1EngagementContext` · Source: `src/TwilioSdk/Api/StudioV1EngagementContext.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.StudioV1EngagementContext` · Source: `Api/StudioV1EngagementC
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchEngagementContext(string flowSid, string engagementSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchEngagementContext(FetchEngagementContextRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `EngagementSid`
 - **Returns**: `StudioV1FlowEngagementEngagementContext`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowEngagementEngagementContext` | `Models/StudioV1FlowEngagementEngagementContext.cs` |
+| `FetchEngagementContextRequest` | `src/TwilioSdk/Requests/StudioV1EngagementContext/FetchEngagementContextRequest.cs` |
+| `StudioV1FlowEngagementEngagementContext` | `src/TwilioSdk/Models/StudioV1FlowEngagementEngagementContext.cs` |
 

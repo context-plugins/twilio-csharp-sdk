@@ -2,7 +2,7 @@
 
 # ConversationsV1UserConversation — operations
 
-Accessor: `client.ConversationsV1UserConversation` · Source: `Api/ConversationsV1UserConversation.cs` · 8 operations
+Accessor: `client.ConversationsV1UserConversation` · Source: `src/TwilioSdk/Api/ConversationsV1UserConversation.cs` · 8 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,103 +10,113 @@ Accessor: `client.ConversationsV1UserConversation` · Source: `Api/Conversations
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteServiceUserConversation(string chatServiceSid, string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteServiceUserConversation(DeleteServiceUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `UserSid`, `ConversationSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteServiceUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/DeleteServiceUserConversationRequest.cs` |
 
 ### DeleteUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteUserConversation(string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteUserConversation(DeleteUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `UserSid`, `ConversationSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/DeleteUserConversationRequest.cs` |
 
 ### FetchServiceUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceUserConversation(string chatServiceSid, string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceUserConversation(FetchServiceUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `UserSid`, `ConversationSid`
 - **Returns**: `ConversationsV1ServiceServiceUserServiceUserConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ServiceServiceUserServiceUserConversation` | `Models/ConversationsV1ServiceServiceUserServiceUserConversation.cs` |
+| `FetchServiceUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/FetchServiceUserConversationRequest.cs` |
+| `ConversationsV1ServiceServiceUserServiceUserConversation` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceUserServiceUserConversation.cs` |
 
 ### FetchUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchUserConversation(string userSid, string conversationSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchUserConversation(FetchUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `UserSid`, `ConversationSid`
 - **Returns**: `ConversationsV1UserUserConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1UserUserConversation` | `Models/ConversationsV1UserUserConversation.cs` |
+| `FetchUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/FetchUserConversationRequest.cs` |
+| `ConversationsV1UserUserConversation` | `src/TwilioSdk/Models/ConversationsV1UserUserConversation.cs` |
 
 ### ListServiceUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListServiceUserConversation(string chatServiceSid, string userSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListServiceUserConversation(ListServiceUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `UserSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceUserConversationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceUserConversationResponse` | `Models/ListServiceUserConversationResponse.cs` |
+| `ListServiceUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/ListServiceUserConversationRequest.cs` |
+| `ListServiceUserConversationResponse` | `src/TwilioSdk/Models/ListServiceUserConversationResponse.cs` |
 
 ### ListUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListUserConversation(string userSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListUserConversation(ListUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `UserSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListUserConversationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListUserConversationResponse` | `Models/ListUserConversationResponse.cs` |
+| `ListUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/ListUserConversationRequest.cs` |
+| `ListUserConversationResponse` | `src/TwilioSdk/Models/ListUserConversationResponse.cs` |
 
 ### UpdateServiceUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateServiceUserConversation(string chatServiceSid, string userSid, string conversationSid, ServiceUserConversationEnumNotificationLevel? notificationLevel, DateTimeOffset? lastReadTimestamp, int? lastReadMessageIndex, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `notificationLevel` — nullable, no default → **must pass explicitly**
-  - `lastReadTimestamp` — nullable, no default → **must pass explicitly**
-  - `lastReadMessageIndex` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateServiceUserConversation(UpdateServiceUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `UserSid`, `ConversationSid`
 - **Returns**: `ConversationsV1ServiceServiceUserServiceUserConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceUserConversationEnumNotificationLevel` | `Models/Enums/ServiceUserConversationEnumNotificationLevel.cs` |
-| `ConversationsV1ServiceServiceUserServiceUserConversation` | `Models/ConversationsV1ServiceServiceUserServiceUserConversation.cs` |
+| `UpdateServiceUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/UpdateServiceUserConversationRequest.cs` |
+| `ServiceUserConversationEnumNotificationLevel` | `src/TwilioSdk/Models/Enums/ServiceUserConversationEnumNotificationLevel.cs` |
+| `ConversationsV1ServiceServiceUserServiceUserConversation` | `src/TwilioSdk/Models/ConversationsV1ServiceServiceUserServiceUserConversation.cs` |
 
 ### UpdateUserConversation
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateUserConversation(string userSid, string conversationSid, UserConversationEnumNotificationLevel? notificationLevel, DateTimeOffset? lastReadTimestamp, int? lastReadMessageIndex, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `notificationLevel` — nullable, no default → **must pass explicitly**
-  - `lastReadTimestamp` — nullable, no default → **must pass explicitly**
-  - `lastReadMessageIndex` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateUserConversation(UpdateUserConversationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `UserSid`, `ConversationSid`
 - **Returns**: `ConversationsV1UserUserConversation`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `UserConversationEnumNotificationLevel` | `Models/Enums/UserConversationEnumNotificationLevel.cs` |
-| `ConversationsV1UserUserConversation` | `Models/ConversationsV1UserUserConversation.cs` |
+| `UpdateUserConversationRequest` | `src/TwilioSdk/Requests/ConversationsV1UserConversation/UpdateUserConversationRequest.cs` |
+| `UserConversationEnumNotificationLevel` | `src/TwilioSdk/Models/Enums/UserConversationEnumNotificationLevel.cs` |
+| `ConversationsV1UserUserConversation` | `src/TwilioSdk/Models/ConversationsV1UserUserConversation.cs` |
 

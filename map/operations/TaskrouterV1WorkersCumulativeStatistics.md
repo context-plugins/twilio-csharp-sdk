@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkersCumulativeStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkersCumulativeStatistics` · Source: `Api/TaskrouterV1WorkersCumulativeStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkersCumulativeStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkersCumulativeStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkersCumulativeStatistics` · Source: `Api/Taskr
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkersCumulativeStatistics(string workspaceSid, DateTimeOffset? endDate, int? minutes, DateTimeOffset? startDate, string? taskChannel, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`endDate` … `taskChannel`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `EndDate` ← `endDate`, `Minutes` ← `minutes`, `StartDate` ← `startDate`, `TaskChannel` ← `taskChannel`
+- **Signature**: `FetchWorkersCumulativeStatistics(FetchWorkersCumulativeStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`
+- **Query params (wire ← C#)**: `EndDate` ← `EndDate`, `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `TaskChannel` ← `TaskChannel`
 - **Returns**: `TaskrouterV1WorkspaceWorkerWorkersCumulativeStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkerWorkersCumulativeStatistics` | `Models/TaskrouterV1WorkspaceWorkerWorkersCumulativeStatistics.cs` |
+| `FetchWorkersCumulativeStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkersCumulativeStatistics/FetchWorkersCumulativeStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkerWorkersCumulativeStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkerWorkersCumulativeStatistics.cs` |
 

@@ -2,51 +2,59 @@
 
 # Api20100401AssignedAddOn — operations
 
-Accessor: `client.Api20100401AssignedAddOn` · Source: `Api/Api20100401AssignedAddOn.cs` · 4 operations
+Accessor: `client.Api20100401AssignedAddOn` · Source: `src/TwilioSdk/Api/Api20100401AssignedAddOn.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateIncomingPhoneNumberAssignedAddOn
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, string installedAddOnSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateIncomingPhoneNumberAssignedAddOn(CreateIncomingPhoneNumberAssignedAddOnRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ResourceSid`, `InstalledAddOnSid`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn` | `Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn.cs` |
+| `CreateIncomingPhoneNumberAssignedAddOnRequest` | `src/TwilioSdk/Requests/Api20100401AssignedAddOn/CreateIncomingPhoneNumberAssignedAddOnRequest.cs` |
+| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn` | `src/TwilioSdk/Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn.cs` |
 
 ### DeleteIncomingPhoneNumberAssignedAddOn
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteIncomingPhoneNumberAssignedAddOn(DeleteIncomingPhoneNumberAssignedAddOnRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ResourceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteIncomingPhoneNumberAssignedAddOnRequest` | `src/TwilioSdk/Requests/Api20100401AssignedAddOn/DeleteIncomingPhoneNumberAssignedAddOnRequest.cs` |
 
 ### FetchIncomingPhoneNumberAssignedAddOn
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchIncomingPhoneNumberAssignedAddOn(FetchIncomingPhoneNumberAssignedAddOnRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ResourceSid`, `Sid`
 - **Returns**: `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn` | `Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn.cs` |
+| `FetchIncomingPhoneNumberAssignedAddOnRequest` | `src/TwilioSdk/Requests/Api20100401AssignedAddOn/FetchIncomingPhoneNumberAssignedAddOnRequest.cs` |
+| `ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn` | `src/TwilioSdk/Models/ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn.cs` |
 
 ### ListIncomingPhoneNumberAssignedAddOn
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListIncomingPhoneNumberAssignedAddOn(string accountSid, string resourceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListIncomingPhoneNumberAssignedAddOn(ListIncomingPhoneNumberAssignedAddOnRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `ResourceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListIncomingPhoneNumberAssignedAddOnResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListIncomingPhoneNumberAssignedAddOnResponse` | `Models/ListIncomingPhoneNumberAssignedAddOnResponse.cs` |
+| `ListIncomingPhoneNumberAssignedAddOnRequest` | `src/TwilioSdk/Requests/Api20100401AssignedAddOn/ListIncomingPhoneNumberAssignedAddOnRequest.cs` |
+| `ListIncomingPhoneNumberAssignedAddOnResponse` | `src/TwilioSdk/Models/ListIncomingPhoneNumberAssignedAddOnResponse.cs` |
 

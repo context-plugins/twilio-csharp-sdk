@@ -2,7 +2,7 @@
 
 # TaskrouterV1WorkflowStatistics — operations
 
-Accessor: `client.TaskrouterV1WorkflowStatistics` · Source: `Api/TaskrouterV1WorkflowStatistics.cs` · 1 operation
+Accessor: `client.TaskrouterV1WorkflowStatistics` · Source: `src/TwilioSdk/Api/TaskrouterV1WorkflowStatistics.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,14 @@ Accessor: `client.TaskrouterV1WorkflowStatistics` · Source: `Api/TaskrouterV1Wo
 
 - **Server group**: `Default8`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchWorkflowStatistics(string workspaceSid, string workflowSid, int? minutes, DateTimeOffset? startDate, DateTimeOffset? endDate, string? taskChannel, string? splitByWaitTime, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`minutes` … `splitByWaitTime`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Minutes` ← `minutes`, `StartDate` ← `startDate`, `EndDate` ← `endDate`, `TaskChannel` ← `taskChannel`, `SplitByWaitTime` ← `splitByWaitTime`
+- **Signature**: `FetchWorkflowStatistics(FetchWorkflowStatisticsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WorkspaceSid`, `WorkflowSid`
+- **Query params (wire ← C#)**: `Minutes` ← `Minutes`, `StartDate` ← `StartDate`, `EndDate` ← `EndDate`, `TaskChannel` ← `TaskChannel`, `SplitByWaitTime` ← `SplitByWaitTime`
 - **Returns**: `TaskrouterV1WorkspaceWorkflowWorkflowStatistics`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TaskrouterV1WorkspaceWorkflowWorkflowStatistics` | `Models/TaskrouterV1WorkspaceWorkflowWorkflowStatistics.cs` |
+| `FetchWorkflowStatisticsRequest` | `src/TwilioSdk/Requests/TaskrouterV1WorkflowStatistics/FetchWorkflowStatisticsRequest.cs` |
+| `TaskrouterV1WorkspaceWorkflowWorkflowStatistics` | `src/TwilioSdk/Models/TaskrouterV1WorkspaceWorkflowWorkflowStatistics.cs` |
 

@@ -2,7 +2,7 @@
 
 # VerifyV2Bucket — operations
 
-Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operations
+Accessor: `client.VerifyV2Bucket` · Source: `src/TwilioSdk/Api/VerifyV2Bucket.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,69 @@ Accessor: `client.VerifyV2Bucket` · Source: `Api/VerifyV2Bucket.cs` · 5 operat
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateBucket(string serviceSid, string rateLimitSid, int max, int interval, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateBucket(CreateBucketRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `RateLimitSid`, `Max`, `Interval`
 - **Returns**: `VerifyV2ServiceRateLimitBucket`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceRateLimitBucket` | `Models/VerifyV2ServiceRateLimitBucket.cs` |
+| `CreateBucketRequest` | `src/TwilioSdk/Requests/VerifyV2Bucket/CreateBucketRequest.cs` |
+| `VerifyV2ServiceRateLimitBucket` | `src/TwilioSdk/Models/VerifyV2ServiceRateLimitBucket.cs` |
 
 ### DeleteBucket
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteBucket(string serviceSid, string rateLimitSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteBucket(DeleteBucketRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `RateLimitSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteBucketRequest` | `src/TwilioSdk/Requests/VerifyV2Bucket/DeleteBucketRequest.cs` |
 
 ### FetchBucket
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchBucket(string serviceSid, string rateLimitSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchBucket(FetchBucketRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `RateLimitSid`, `Sid`
 - **Returns**: `VerifyV2ServiceRateLimitBucket`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceRateLimitBucket` | `Models/VerifyV2ServiceRateLimitBucket.cs` |
+| `FetchBucketRequest` | `src/TwilioSdk/Requests/VerifyV2Bucket/FetchBucketRequest.cs` |
+| `VerifyV2ServiceRateLimitBucket` | `src/TwilioSdk/Models/VerifyV2ServiceRateLimitBucket.cs` |
 
 ### ListBucket
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListBucket(string serviceSid, string rateLimitSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListBucket(ListBucketRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `RateLimitSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListBucketResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListBucketResponse` | `Models/ListBucketResponse.cs` |
+| `ListBucketRequest` | `src/TwilioSdk/Requests/VerifyV2Bucket/ListBucketRequest.cs` |
+| `ListBucketResponse` | `src/TwilioSdk/Models/ListBucketResponse.cs` |
 
 ### UpdateBucket
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateBucket(string serviceSid, string rateLimitSid, string sid, int? max, int? interval, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `max` — nullable, no default → **must pass explicitly**
-  - `interval` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateBucket(UpdateBucketRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `RateLimitSid`, `Sid`
 - **Returns**: `VerifyV2ServiceRateLimitBucket`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceRateLimitBucket` | `Models/VerifyV2ServiceRateLimitBucket.cs` |
+| `UpdateBucketRequest` | `src/TwilioSdk/Requests/VerifyV2Bucket/UpdateBucketRequest.cs` |
+| `VerifyV2ServiceRateLimitBucket` | `src/TwilioSdk/Models/VerifyV2ServiceRateLimitBucket.cs` |
 

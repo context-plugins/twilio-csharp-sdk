@@ -2,19 +2,20 @@
 
 # Api20100401UserDefinedMessage — operations
 
-Accessor: `client.Api20100401UserDefinedMessage` · Source: `Api/Api20100401UserDefinedMessage.cs` · 1 operation
+Accessor: `client.Api20100401UserDefinedMessage` · Source: `src/TwilioSdk/Api/Api20100401UserDefinedMessage.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateUserDefinedMessage
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateUserDefinedMessage(string accountSid, string callSid, string content, string? idempotencyKey, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `idempotencyKey` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateUserDefinedMessage(CreateUserDefinedMessageRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `CallSid`, `Content`
 - **Returns**: `ApiV2010AccountCallUserDefinedMessage`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountCallUserDefinedMessage` | `Models/ApiV2010AccountCallUserDefinedMessage.cs` |
+| `CreateUserDefinedMessageRequest` | `src/TwilioSdk/Requests/Api20100401UserDefinedMessage/CreateUserDefinedMessageRequest.cs` |
+| `ApiV2010AccountCallUserDefinedMessage` | `src/TwilioSdk/Models/ApiV2010AccountCallUserDefinedMessage.cs` |
 

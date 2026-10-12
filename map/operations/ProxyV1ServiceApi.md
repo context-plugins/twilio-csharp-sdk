@@ -2,7 +2,7 @@
 
 # ProxyV1ServiceApi — operations
 
-Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 operations
+Accessor: `client.ProxyV1ServiceApi` · Source: `src/TwilioSdk/Api/ProxyV1ServiceApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,65 +10,72 @@ Accessor: `client.ProxyV1ServiceApi` · Source: `Api/ProxyV1ServiceApi.cs` · 5 
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateService4(string uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`defaultTtl` … `chatInstanceSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateService4(CreateService4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `UniqueName`
 - **Returns**: `ProxyV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceEnumGeoMatchLevel` | `Models/Enums/ServiceEnumGeoMatchLevel.cs` |
-| `ServiceEnumNumberSelectionBehavior` | `Models/Enums/ServiceEnumNumberSelectionBehavior.cs` |
-| `ProxyV1Service` | `Models/ProxyV1Service.cs` |
+| `CreateService4Request` | `src/TwilioSdk/Requests/ProxyV1ServiceApi/CreateService4Request.cs` |
+| `ServiceEnumGeoMatchLevel` | `src/TwilioSdk/Models/Enums/ServiceEnumGeoMatchLevel.cs` |
+| `ServiceEnumNumberSelectionBehavior` | `src/TwilioSdk/Models/Enums/ServiceEnumNumberSelectionBehavior.cs` |
+| `ProxyV1Service` | `src/TwilioSdk/Models/ProxyV1Service.cs` |
 
 ### DeleteService4
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteService4(DeleteService4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteService4Request` | `src/TwilioSdk/Requests/ProxyV1ServiceApi/DeleteService4Request.cs` |
 
 ### FetchService4
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchService4(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchService4(FetchService4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ProxyV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ProxyV1Service` | `Models/ProxyV1Service.cs` |
+| `FetchService4Request` | `src/TwilioSdk/Requests/ProxyV1ServiceApi/FetchService4Request.cs` |
+| `ProxyV1Service` | `src/TwilioSdk/Models/ProxyV1Service.cs` |
 
 ### ListService4
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListService4(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListService4(ListService4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceResponse3`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceResponse3` | `Models/ListServiceResponse3.cs` |
+| `ListService4Request` | `src/TwilioSdk/Requests/ProxyV1ServiceApi/ListService4Request.cs` |
+| `ListServiceResponse3` | `src/TwilioSdk/Models/ListServiceResponse3.cs` |
 
 ### UpdateService3
 
 - **Server group**: `Default10`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateService3(string sid, string? uniqueName, int? defaultTtl, string? callbackUrl, ServiceEnumGeoMatchLevel? geoMatchLevel, ServiceEnumNumberSelectionBehavior? numberSelectionBehavior, string? interceptCallbackUrl, string? outOfSessionCallbackUrl, string? chatInstanceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`uniqueName` … `chatInstanceSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateService3(UpdateService3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ProxyV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceEnumGeoMatchLevel` | `Models/Enums/ServiceEnumGeoMatchLevel.cs` |
-| `ServiceEnumNumberSelectionBehavior` | `Models/Enums/ServiceEnumNumberSelectionBehavior.cs` |
-| `ProxyV1Service` | `Models/ProxyV1Service.cs` |
+| `UpdateService3Request` | `src/TwilioSdk/Requests/ProxyV1ServiceApi/UpdateService3Request.cs` |
+| `ServiceEnumGeoMatchLevel` | `src/TwilioSdk/Models/Enums/ServiceEnumGeoMatchLevel.cs` |
+| `ServiceEnumNumberSelectionBehavior` | `src/TwilioSdk/Models/Enums/ServiceEnumNumberSelectionBehavior.cs` |
+| `ProxyV1Service` | `src/TwilioSdk/Models/ProxyV1Service.cs` |
 

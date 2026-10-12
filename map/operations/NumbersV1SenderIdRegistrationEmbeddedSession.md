@@ -2,7 +2,7 @@
 
 # NumbersV1SenderIdRegistrationEmbeddedSession — operations
 
-Accessor: `client.NumbersV1SenderIdRegistrationEmbeddedSession` · Source: `Api/NumbersV1SenderIdRegistrationEmbeddedSession.cs` · 1 operation
+Accessor: `client.NumbersV1SenderIdRegistrationEmbeddedSession` · Source: `src/TwilioSdk/Api/NumbersV1SenderIdRegistrationEmbeddedSession.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,15 +10,17 @@ Accessor: `client.NumbersV1SenderIdRegistrationEmbeddedSession` · Source: `Api/
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSenderIdRegistrationEmbeddedSession(string bundleSid, NumbersV1CreateEmbeddedSessionRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateSenderIdRegistrationEmbeddedSession(CreateSenderIdRegistrationEmbeddedSessionRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BundleSid`, `Body`
 - **Returns**: `NumbersV1CreateEmbeddedSessionResponse`
-- **Error**: `SdkException<CreateSenderIdRegistrationEmbeddedSessionError>` — **Case A (typed)**
+- **Error**: `ApiException<CreateSenderIdRegistrationEmbeddedSessionError>` — **Case A (typed)**
 - **Error accessors**: `TryGetAccountsCallsRecordingsSidJson201041408Error1(out AccountsCallsRecordingsSidJson201041408Error1)` [400, 404, 409, 500] · `TryGetRawError(out RawError)` [fallback]
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1CreateEmbeddedSessionRequest` | `Models/NumbersV1CreateEmbeddedSessionRequest.cs` |
-| `NumbersV1CreateEmbeddedSessionResponse` | `Models/NumbersV1CreateEmbeddedSessionResponse.cs` |
-| `CreateSenderIdRegistrationEmbeddedSessionError` | `Errors/CreateSenderIdRegistrationEmbeddedSessionError.cs` |
-| `AccountsCallsRecordingsSidJson201041408Error1` | `Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
+| `CreateSenderIdRegistrationEmbeddedSessionRequest` | `src/TwilioSdk/Requests/NumbersV1SenderIdRegistrationEmbeddedSession/CreateSenderIdRegistrationEmbeddedSessionRequest.cs` |
+| `NumbersV1CreateEmbeddedSessionRequest` | `src/TwilioSdk/Models/NumbersV1CreateEmbeddedSessionRequest.cs` |
+| `NumbersV1CreateEmbeddedSessionResponse` | `src/TwilioSdk/Models/NumbersV1CreateEmbeddedSessionResponse.cs` |
+| `CreateSenderIdRegistrationEmbeddedSessionError` | `src/TwilioSdk/Errors/CreateSenderIdRegistrationEmbeddedSessionError.cs` |
+| `AccountsCallsRecordingsSidJson201041408Error1` | `src/TwilioSdk/Models/AccountsCallsRecordingsSidJson201041408Error1.cs` |
 

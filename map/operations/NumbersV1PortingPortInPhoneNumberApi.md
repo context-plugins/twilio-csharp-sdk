@@ -2,7 +2,7 @@
 
 # NumbersV1PortingPortInPhoneNumberApi — operations
 
-Accessor: `client.NumbersV1PortingPortInPhoneNumberApi` · Source: `Api/NumbersV1PortingPortInPhoneNumberApi.cs` · 2 operations
+Accessor: `client.NumbersV1PortingPortInPhoneNumberApi` · Source: `src/TwilioSdk/Api/NumbersV1PortingPortInPhoneNumberApi.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,19 +10,26 @@ Accessor: `client.NumbersV1PortingPortInPhoneNumberApi` · Source: `Api/NumbersV
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeletePortingPortInPhoneNumber(string portInRequestSid, string phoneNumberSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeletePortingPortInPhoneNumber(DeletePortingPortInPhoneNumberRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PortInRequestSid`, `PhoneNumberSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeletePortingPortInPhoneNumberRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortInPhoneNumberApi/DeletePortingPortInPhoneNumberRequest.cs` |
 
 ### FetchPortingPortInPhoneNumber
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPortingPortInPhoneNumber(string portInRequestSid, string phoneNumberSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchPortingPortInPhoneNumber(FetchPortingPortInPhoneNumberRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PortInRequestSid`, `PhoneNumberSid`
 - **Returns**: `NumbersV1PortingPortInPhoneNumber`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1PortingPortInPhoneNumber` | `Models/NumbersV1PortingPortInPhoneNumber.cs` |
+| `FetchPortingPortInPhoneNumberRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortInPhoneNumberApi/FetchPortingPortInPhoneNumberRequest.cs` |
+| `NumbersV1PortingPortInPhoneNumber` | `src/TwilioSdk/Models/NumbersV1PortingPortInPhoneNumber.cs` |
 

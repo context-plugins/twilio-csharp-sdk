@@ -2,7 +2,7 @@
 
 # NumbersV1PortingWebhookConfigurationDeleteApi — operations
 
-Accessor: `client.NumbersV1PortingWebhookConfigurationDeleteApi` · Source: `Api/NumbersV1PortingWebhookConfigurationDeleteApi.cs` · 1 operation
+Accessor: `client.NumbersV1PortingWebhookConfigurationDeleteApi` · Source: `src/TwilioSdk/Api/NumbersV1PortingWebhookConfigurationDeleteApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.NumbersV1PortingWebhookConfigurationDeleteApi` · Source: `Api
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeletePortingWebhookConfigurationDelete(PortingWebhookConfigurationDeleteEnumWebhookType webhookType, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeletePortingWebhookConfigurationDelete(DeletePortingWebhookConfigurationDeleteRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `WebhookType`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `PortingWebhookConfigurationDeleteEnumWebhookType` | `Models/Enums/PortingWebhookConfigurationDeleteEnumWebhookType.cs` |
+| `DeletePortingWebhookConfigurationDeleteRequest` | `src/TwilioSdk/Requests/NumbersV1PortingWebhookConfigurationDeleteApi/DeletePortingWebhookConfigurationDeleteRequest.cs` |
+| `PortingWebhookConfigurationDeleteEnumWebhookType` | `src/TwilioSdk/Models/Enums/PortingWebhookConfigurationDeleteEnumWebhookType.cs` |
 

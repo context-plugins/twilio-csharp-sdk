@@ -2,7 +2,7 @@
 
 # ConversationsV1AddressConfiguration — operations
 
-Accessor: `client.ConversationsV1AddressConfiguration` · Source: `Api/ConversationsV1AddressConfiguration.cs` · 5 operations
+Accessor: `client.ConversationsV1AddressConfiguration` · Source: `src/TwilioSdk/Api/ConversationsV1AddressConfiguration.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,64 +10,73 @@ Accessor: `client.ConversationsV1AddressConfiguration` · Source: `Api/Conversat
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateConfigurationAddress(ConfigurationAddressEnumType type, string address, string? friendlyName, bool? autoCreationEnabled, ConfigurationAddressEnumAutoCreationType? autoCreationType, string? autoCreationConversationServiceSid, string? autoCreationWebhookUrl, ConfigurationAddressEnumMethod? autoCreationWebhookMethod, IReadOnlyList<string>? autoCreationWebhookFilters, string? autoCreationStudioFlowSid, int? autoCreationStudioRetryCount, string? addressCountry, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 10 params (`friendlyName` … `addressCountry`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateConfigurationAddress(CreateConfigurationAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Type`, `Address`
 - **Returns**: `ConversationsV1ConfigurationAddress`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConfigurationAddressEnumType` | `Models/Enums/ConfigurationAddressEnumType.cs` |
-| `ConfigurationAddressEnumAutoCreationType` | `Models/Enums/ConfigurationAddressEnumAutoCreationType.cs` |
-| `ConfigurationAddressEnumMethod` | `Models/Enums/ConfigurationAddressEnumMethod.cs` |
-| `ConversationsV1ConfigurationAddress` | `Models/ConversationsV1ConfigurationAddress.cs` |
+| `CreateConfigurationAddressRequest` | `src/TwilioSdk/Requests/ConversationsV1AddressConfiguration/CreateConfigurationAddressRequest.cs` |
+| `ConfigurationAddressEnumType` | `src/TwilioSdk/Models/Enums/ConfigurationAddressEnumType.cs` |
+| `ConfigurationAddressEnumAutoCreationType` | `src/TwilioSdk/Models/Enums/ConfigurationAddressEnumAutoCreationType.cs` |
+| `ConfigurationAddressEnumMethod` | `src/TwilioSdk/Models/Enums/ConfigurationAddressEnumMethod.cs` |
+| `ConversationsV1ConfigurationAddress` | `src/TwilioSdk/Models/ConversationsV1ConfigurationAddress.cs` |
 
 ### DeleteConfigurationAddress
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteConfigurationAddress(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteConfigurationAddress(DeleteConfigurationAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteConfigurationAddressRequest` | `src/TwilioSdk/Requests/ConversationsV1AddressConfiguration/DeleteConfigurationAddressRequest.cs` |
 
 ### FetchConfigurationAddress
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConfigurationAddress(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConfigurationAddress(FetchConfigurationAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1ConfigurationAddress`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ConfigurationAddress` | `Models/ConversationsV1ConfigurationAddress.cs` |
+| `FetchConfigurationAddressRequest` | `src/TwilioSdk/Requests/ConversationsV1AddressConfiguration/FetchConfigurationAddressRequest.cs` |
+| `ConversationsV1ConfigurationAddress` | `src/TwilioSdk/Models/ConversationsV1ConfigurationAddress.cs` |
 
 ### ListConfigurationAddress
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConfigurationAddress(string? type, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`type` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Type` ← `type`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConfigurationAddress(ListConfigurationAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Type` ← `Type`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConfigurationAddressResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConfigurationAddressResponse` | `Models/ListConfigurationAddressResponse.cs` |
+| `ListConfigurationAddressRequest` | `src/TwilioSdk/Requests/ConversationsV1AddressConfiguration/ListConfigurationAddressRequest.cs` |
+| `ListConfigurationAddressResponse` | `src/TwilioSdk/Models/ListConfigurationAddressResponse.cs` |
 
 ### UpdateConfigurationAddress
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateConfigurationAddress(string sid, string? friendlyName, bool? autoCreationEnabled, ConfigurationAddressEnumAutoCreationType? autoCreationType, string? autoCreationConversationServiceSid, string? autoCreationWebhookUrl, ConfigurationAddressEnumMethod? autoCreationWebhookMethod, IReadOnlyList<string>? autoCreationWebhookFilters, string? autoCreationStudioFlowSid, int? autoCreationStudioRetryCount, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 9 params (`friendlyName` … `autoCreationStudioRetryCount`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateConfigurationAddress(UpdateConfigurationAddressRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1ConfigurationAddress`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConfigurationAddressEnumAutoCreationType` | `Models/Enums/ConfigurationAddressEnumAutoCreationType.cs` |
-| `ConfigurationAddressEnumMethod` | `Models/Enums/ConfigurationAddressEnumMethod.cs` |
-| `ConversationsV1ConfigurationAddress` | `Models/ConversationsV1ConfigurationAddress.cs` |
+| `UpdateConfigurationAddressRequest` | `src/TwilioSdk/Requests/ConversationsV1AddressConfiguration/UpdateConfigurationAddressRequest.cs` |
+| `ConfigurationAddressEnumAutoCreationType` | `src/TwilioSdk/Models/Enums/ConfigurationAddressEnumAutoCreationType.cs` |
+| `ConfigurationAddressEnumMethod` | `src/TwilioSdk/Models/Enums/ConfigurationAddressEnumMethod.cs` |
+| `ConversationsV1ConfigurationAddress` | `src/TwilioSdk/Models/ConversationsV1ConfigurationAddress.cs` |
 

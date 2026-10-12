@@ -2,7 +2,7 @@
 
 # ConversationsV1DeliveryReceipt — operations
 
-Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `Api/ConversationsV1DeliveryReceipt.cs` · 4 operations
+Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `src/TwilioSdk/Api/ConversationsV1DeliveryReceipt.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,55 +10,57 @@ Accessor: `client.ConversationsV1DeliveryReceipt` · Source: `Api/ConversationsV
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchConversationMessageReceipt(string conversationSid, string messageSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchConversationMessageReceipt(FetchConversationMessageReceiptRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `MessageSid`, `Sid`
 - **Returns**: `ConversationsV1ConversationConversationMessageConversationMessageReceipt`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1ConversationConversationMessageConversationMessageReceipt` | `Models/ConversationsV1ConversationConversationMessageConversationMessageReceipt.cs` |
+| `FetchConversationMessageReceiptRequest` | `src/TwilioSdk/Requests/ConversationsV1DeliveryReceipt/FetchConversationMessageReceiptRequest.cs` |
+| `ConversationsV1ConversationConversationMessageConversationMessageReceipt` | `src/TwilioSdk/Models/ConversationsV1ConversationConversationMessageConversationMessageReceipt.cs` |
 
 ### FetchServiceConversationMessageReceipt
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchServiceConversationMessageReceipt(string chatServiceSid, string conversationSid, string messageSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchServiceConversationMessageReceipt(FetchServiceConversationMessageReceiptRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`, `MessageSid`, `Sid`
 - **Returns**: `ServiceConversationMessageReceipt`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ServiceConversationMessageReceipt` | `Models/ServiceConversationMessageReceipt.cs` |
+| `FetchServiceConversationMessageReceiptRequest` | `src/TwilioSdk/Requests/ConversationsV1DeliveryReceipt/FetchServiceConversationMessageReceiptRequest.cs` |
+| `ServiceConversationMessageReceipt` | `src/TwilioSdk/Models/ServiceConversationMessageReceipt.cs` |
 
 ### ListConversationMessageReceipt
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListConversationMessageReceipt(string conversationSid, string messageSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListConversationMessageReceipt(ListConversationMessageReceiptRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ConversationSid`, `MessageSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListConversationMessageReceiptResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListConversationMessageReceiptResponse` | `Models/ListConversationMessageReceiptResponse.cs` |
+| `ListConversationMessageReceiptRequest` | `src/TwilioSdk/Requests/ConversationsV1DeliveryReceipt/ListConversationMessageReceiptRequest.cs` |
+| `ListConversationMessageReceiptResponse` | `src/TwilioSdk/Models/ListConversationMessageReceiptResponse.cs` |
 
 ### ListServiceConversationMessageReceipt
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListServiceConversationMessageReceipt(string chatServiceSid, string conversationSid, string messageSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListServiceConversationMessageReceipt(ListServiceConversationMessageReceiptRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ChatServiceSid`, `ConversationSid`, `MessageSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceConversationMessageReceiptResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceConversationMessageReceiptResponse` | `Models/ListServiceConversationMessageReceiptResponse.cs` |
+| `ListServiceConversationMessageReceiptRequest` | `src/TwilioSdk/Requests/ConversationsV1DeliveryReceipt/ListServiceConversationMessageReceiptRequest.cs` |
+| `ListServiceConversationMessageReceiptResponse` | `src/TwilioSdk/Models/ListServiceConversationMessageReceiptResponse.cs` |
 

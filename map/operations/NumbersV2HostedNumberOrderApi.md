@@ -2,7 +2,7 @@
 
 # NumbersV2HostedNumberOrderApi — operations
 
-Accessor: `client.NumbersV2HostedNumberOrderApi` · Source: `Api/NumbersV2HostedNumberOrderApi.cs` · 5 operations
+Accessor: `client.NumbersV2HostedNumberOrderApi` · Source: `src/TwilioSdk/Api/NumbersV2HostedNumberOrderApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,63 +10,71 @@ Accessor: `client.NumbersV2HostedNumberOrderApi` · Source: `Api/NumbersV2Hosted
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateHostedNumberOrder(string phoneNumber, string contactPhoneNumber, string addressSid, string email, string? accountSid, string? friendlyName, IReadOnlyList<string>? ccEmails, string? smsUrl, AmdStatusCallbackMethod? smsMethod, string? smsFallbackUrl, bool? smsCapability, AmdStatusCallbackMethod? smsFallbackMethod, string? statusCallbackUrl, AmdStatusCallbackMethod? statusCallbackMethod, string? smsApplicationSid, string? contactTitle, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`accountSid` … `contactTitle`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateHostedNumberOrder(CreateHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PhoneNumber`, `ContactPhoneNumber`, `AddressSid`, `Email`
 - **Returns**: `NumbersV2HostedNumberOrder`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `AmdStatusCallbackMethod` | `Models/Enums/AmdStatusCallbackMethod.cs` |
-| `NumbersV2HostedNumberOrder` | `Models/NumbersV2HostedNumberOrder.cs` |
+| `CreateHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2HostedNumberOrderApi/CreateHostedNumberOrderRequest.cs` |
+| `AmdStatusCallbackMethod` | `src/TwilioSdk/Models/Enums/AmdStatusCallbackMethod.cs` |
+| `NumbersV2HostedNumberOrder` | `src/TwilioSdk/Models/NumbersV2HostedNumberOrder.cs` |
 
 ### DeleteHostedNumberOrder
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteHostedNumberOrder(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteHostedNumberOrder(DeleteHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2HostedNumberOrderApi/DeleteHostedNumberOrderRequest.cs` |
 
 ### FetchHostedNumberOrder
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchHostedNumberOrder(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchHostedNumberOrder(FetchHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `NumbersV2HostedNumberOrder`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV2HostedNumberOrder` | `Models/NumbersV2HostedNumberOrder.cs` |
+| `FetchHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2HostedNumberOrderApi/FetchHostedNumberOrderRequest.cs` |
+| `NumbersV2HostedNumberOrder` | `src/TwilioSdk/Models/NumbersV2HostedNumberOrder.cs` |
 
 ### ListHostedNumberOrder
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListHostedNumberOrder(DependentOrderEnumStatus? status, bool? smsCapability, string? phoneNumber, string? incomingPhoneNumberSid, string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`status` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `Status` ← `status`, `SmsCapability` ← `smsCapability`, `PhoneNumber` ← `phoneNumber`, `IncomingPhoneNumberSid` ← `incomingPhoneNumberSid`, `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListHostedNumberOrder(ListHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Status` ← `Status`, `SmsCapability` ← `SmsCapability`, `PhoneNumber` ← `PhoneNumber`, `IncomingPhoneNumberSid` ← `IncomingPhoneNumberSid`, `FriendlyName` ← `FriendlyName`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListHostedNumberOrderResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `DependentOrderEnumStatus` | `Models/Enums/DependentOrderEnumStatus.cs` |
-| `ListHostedNumberOrderResponse` | `Models/ListHostedNumberOrderResponse.cs` |
+| `ListHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2HostedNumberOrderApi/ListHostedNumberOrderRequest.cs` |
+| `DependentOrderEnumStatus` | `src/TwilioSdk/Models/Enums/DependentOrderEnumStatus.cs` |
+| `ListHostedNumberOrderResponse` | `src/TwilioSdk/Models/ListHostedNumberOrderResponse.cs` |
 
 ### UpdateHostedNumberOrder
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateHostedNumberOrder(string sid, DependentOrderEnumStatus status, int? verificationCallDelay, string? verificationCallExtension, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `verificationCallDelay` — nullable, no default → **must pass explicitly**
-  - `verificationCallExtension` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateHostedNumberOrder(UpdateHostedNumberOrderRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`, `Status`
 - **Returns**: `NumbersV2HostedNumberOrder`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `DependentOrderEnumStatus` | `Models/Enums/DependentOrderEnumStatus.cs` |
-| `NumbersV2HostedNumberOrder` | `Models/NumbersV2HostedNumberOrder.cs` |
+| `UpdateHostedNumberOrderRequest` | `src/TwilioSdk/Requests/NumbersV2HostedNumberOrderApi/UpdateHostedNumberOrderRequest.cs` |
+| `DependentOrderEnumStatus` | `src/TwilioSdk/Models/Enums/DependentOrderEnumStatus.cs` |
+| `NumbersV2HostedNumberOrder` | `src/TwilioSdk/Models/NumbersV2HostedNumberOrder.cs` |
 

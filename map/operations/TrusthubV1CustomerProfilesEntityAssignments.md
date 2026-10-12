@@ -2,7 +2,7 @@
 
 # TrusthubV1CustomerProfilesEntityAssignments — operations
 
-Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `Api/TrusthubV1CustomerProfilesEntityAssignments.cs` · 4 operations
+Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `src/TwilioSdk/Api/TrusthubV1CustomerProfilesEntityAssignments.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,45 +10,55 @@ Accessor: `client.TrusthubV1CustomerProfilesEntityAssignments` · Source: `Api/T
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateCustomerProfileEntityAssignment(string customerProfileSid, string objectSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateCustomerProfileEntityAssignment(CreateCustomerProfileEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`, `ObjectSid`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEntityAssignment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1CustomerProfileCustomerProfileEntityAssignment` | `Models/TrusthubV1CustomerProfileCustomerProfileEntityAssignment.cs` |
+| `CreateCustomerProfileEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEntityAssignments/CreateCustomerProfileEntityAssignmentRequest.cs` |
+| `TrusthubV1CustomerProfileCustomerProfileEntityAssignment` | `src/TwilioSdk/Models/TrusthubV1CustomerProfileCustomerProfileEntityAssignment.cs` |
 
 ### DeleteCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteCustomerProfileEntityAssignment(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteCustomerProfileEntityAssignment(DeleteCustomerProfileEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteCustomerProfileEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEntityAssignments/DeleteCustomerProfileEntityAssignmentRequest.cs` |
 
 ### FetchCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchCustomerProfileEntityAssignment(string customerProfileSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchCustomerProfileEntityAssignment(FetchCustomerProfileEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`, `Sid`
 - **Returns**: `TrusthubV1CustomerProfileCustomerProfileEntityAssignment`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TrusthubV1CustomerProfileCustomerProfileEntityAssignment` | `Models/TrusthubV1CustomerProfileCustomerProfileEntityAssignment.cs` |
+| `FetchCustomerProfileEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEntityAssignments/FetchCustomerProfileEntityAssignmentRequest.cs` |
+| `TrusthubV1CustomerProfileCustomerProfileEntityAssignment` | `src/TwilioSdk/Models/TrusthubV1CustomerProfileCustomerProfileEntityAssignment.cs` |
 
 ### ListCustomerProfileEntityAssignment
 
 - **Server group**: `Default9`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListCustomerProfileEntityAssignment(string customerProfileSid, string? objectType, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`objectType` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `ObjectType` ← `objectType`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListCustomerProfileEntityAssignment(ListCustomerProfileEntityAssignmentRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `CustomerProfileSid`
+- **Query params (wire ← C#)**: `ObjectType` ← `ObjectType`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListCustomerProfileEntityAssignmentResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListCustomerProfileEntityAssignmentResponse` | `Models/ListCustomerProfileEntityAssignmentResponse.cs` |
+| `ListCustomerProfileEntityAssignmentRequest` | `src/TwilioSdk/Requests/TrusthubV1CustomerProfilesEntityAssignments/ListCustomerProfileEntityAssignmentRequest.cs` |
+| `ListCustomerProfileEntityAssignmentResponse` | `src/TwilioSdk/Models/ListCustomerProfileEntityAssignmentResponse.cs` |
 

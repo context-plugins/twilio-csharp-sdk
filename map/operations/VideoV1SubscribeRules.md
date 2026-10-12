@@ -2,7 +2,7 @@
 
 # VideoV1SubscribeRules — operations
 
-Accessor: `client.VideoV1SubscribeRules` · Source: `Api/VideoV1SubscribeRules.cs` · 2 operations
+Accessor: `client.VideoV1SubscribeRules` · Source: `src/TwilioSdk/Api/VideoV1SubscribeRules.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,24 +10,27 @@ Accessor: `client.VideoV1SubscribeRules` · Source: `Api/VideoV1SubscribeRules.c
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchRoomParticipantSubscribeRule(string roomSid, string participantSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchRoomParticipantSubscribeRule(FetchRoomParticipantSubscribeRuleRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`, `ParticipantSid`
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule` | `Models/VideoV1RoomRoomParticipantRoomParticipantSubscribeRule.cs` |
+| `FetchRoomParticipantSubscribeRuleRequest` | `src/TwilioSdk/Requests/VideoV1SubscribeRules/FetchRoomParticipantSubscribeRuleRequest.cs` |
+| `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule` | `src/TwilioSdk/Models/VideoV1RoomRoomParticipantRoomParticipantSubscribeRule.cs` |
 
 ### UpdateRoomParticipantSubscribeRule
 
 - **Server group**: `Default6`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateRoomParticipantSubscribeRule(string roomSid, string participantSid, object? rules, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `rules` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateRoomParticipantSubscribeRule(UpdateRoomParticipantSubscribeRuleRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `RoomSid`, `ParticipantSid`
 - **Returns**: `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule` | `Models/VideoV1RoomRoomParticipantRoomParticipantSubscribeRule.cs` |
+| `UpdateRoomParticipantSubscribeRuleRequest` | `src/TwilioSdk/Requests/VideoV1SubscribeRules/UpdateRoomParticipantSubscribeRuleRequest.cs` |
+| `VideoV1RoomRoomParticipantRoomParticipantSubscribeRule` | `src/TwilioSdk/Models/VideoV1RoomRoomParticipantRoomParticipantSubscribeRule.cs` |
 

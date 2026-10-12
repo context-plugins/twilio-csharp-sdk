@@ -2,7 +2,7 @@
 
 # ConversationsV1ServiceApi — operations
 
-Accessor: `client.ConversationsV1ServiceApi` · Source: `Api/ConversationsV1ServiceApi.cs` · 4 operations
+Accessor: `client.ConversationsV1ServiceApi` · Source: `src/TwilioSdk/Api/ConversationsV1ServiceApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,54 @@ Accessor: `client.ConversationsV1ServiceApi` · Source: `Api/ConversationsV1Serv
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateService3(string friendlyName, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateService3(CreateService3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`
 - **Returns**: `ConversationsV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1Service` | `Models/ConversationsV1Service.cs` |
+| `CreateService3Request` | `src/TwilioSdk/Requests/ConversationsV1ServiceApi/CreateService3Request.cs` |
+| `ConversationsV1Service` | `src/TwilioSdk/Models/ConversationsV1Service.cs` |
 
 ### DeleteService3
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteService3(DeleteService3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteService3Request` | `src/TwilioSdk/Requests/ConversationsV1ServiceApi/DeleteService3Request.cs` |
 
 ### FetchService3
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchService3(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchService3(FetchService3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `ConversationsV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ConversationsV1Service` | `Models/ConversationsV1Service.cs` |
+| `FetchService3Request` | `src/TwilioSdk/Requests/ConversationsV1ServiceApi/FetchService3Request.cs` |
+| `ConversationsV1Service` | `src/TwilioSdk/Models/ConversationsV1Service.cs` |
 
 ### ListService3
 
 - **Server group**: `Default7`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListService3(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListService3(ListService3Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceResponse2`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceResponse2` | `Models/ListServiceResponse2.cs` |
+| `ListService3Request` | `src/TwilioSdk/Requests/ConversationsV1ServiceApi/ListService3Request.cs` |
+| `ListServiceResponse2` | `src/TwilioSdk/Models/ListServiceResponse2.cs` |
 

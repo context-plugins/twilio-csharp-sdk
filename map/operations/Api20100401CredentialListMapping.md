@@ -2,51 +2,59 @@
 
 # Api20100401CredentialListMapping — operations
 
-Accessor: `client.Api20100401CredentialListMapping` · Source: `Api/Api20100401CredentialListMapping.cs` · 4 operations
+Accessor: `client.Api20100401CredentialListMapping` · Source: `src/TwilioSdk/Api/Api20100401CredentialListMapping.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
 ### CreateSipCredentialListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSipCredentialListMapping(string accountSid, string domainSid, string credentialListSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateSipCredentialListMapping(CreateSipCredentialListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`, `CredentialListSid`
 - **Returns**: `ApiV2010AccountSipSipDomainSipCredentialListMapping`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSipSipDomainSipCredentialListMapping` | `Models/ApiV2010AccountSipSipDomainSipCredentialListMapping.cs` |
+| `CreateSipCredentialListMappingRequest` | `src/TwilioSdk/Requests/Api20100401CredentialListMapping/CreateSipCredentialListMappingRequest.cs` |
+| `ApiV2010AccountSipSipDomainSipCredentialListMapping` | `src/TwilioSdk/Models/ApiV2010AccountSipSipDomainSipCredentialListMapping.cs` |
 
 ### DeleteSipCredentialListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSipCredentialListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSipCredentialListMapping(DeleteSipCredentialListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSipCredentialListMappingRequest` | `src/TwilioSdk/Requests/Api20100401CredentialListMapping/DeleteSipCredentialListMappingRequest.cs` |
 
 ### FetchSipCredentialListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSipCredentialListMapping(string accountSid, string domainSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSipCredentialListMapping(FetchSipCredentialListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`, `Sid`
 - **Returns**: `ApiV2010AccountSipSipDomainSipCredentialListMapping`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ApiV2010AccountSipSipDomainSipCredentialListMapping` | `Models/ApiV2010AccountSipSipDomainSipCredentialListMapping.cs` |
+| `FetchSipCredentialListMappingRequest` | `src/TwilioSdk/Requests/Api20100401CredentialListMapping/FetchSipCredentialListMappingRequest.cs` |
+| `ApiV2010AccountSipSipDomainSipCredentialListMapping` | `src/TwilioSdk/Models/ApiV2010AccountSipSipDomainSipCredentialListMapping.cs` |
 
 ### ListSipCredentialListMapping
 
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSipCredentialListMapping(string accountSid, string domainSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSipCredentialListMapping(ListSipCredentialListMappingRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `AccountSid`, `DomainSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSipCredentialListMappingResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSipCredentialListMappingResponse` | `Models/ListSipCredentialListMappingResponse.cs` |
+| `ListSipCredentialListMappingRequest` | `src/TwilioSdk/Requests/Api20100401CredentialListMapping/ListSipCredentialListMappingRequest.cs` |
+| `ListSipCredentialListMappingResponse` | `src/TwilioSdk/Models/ListSipCredentialListMappingResponse.cs` |
 

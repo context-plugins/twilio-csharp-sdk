@@ -2,7 +2,7 @@
 
 # VerifyV2MessagingConfiguration — operations
 
-Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2MessagingConfiguration.cs` · 5 operations
+Accessor: `client.VerifyV2MessagingConfiguration` · Source: `src/TwilioSdk/Api/VerifyV2MessagingConfiguration.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,59 +10,69 @@ Accessor: `client.VerifyV2MessagingConfiguration` · Source: `Api/VerifyV2Messag
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateMessagingConfiguration(string serviceSid, string country, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreateMessagingConfiguration(CreateMessagingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Country`, `MessagingServiceSid`
 - **Returns**: `VerifyV2ServiceMessagingConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceMessagingConfiguration` | `Models/VerifyV2ServiceMessagingConfiguration.cs` |
+| `CreateMessagingConfigurationRequest` | `src/TwilioSdk/Requests/VerifyV2MessagingConfiguration/CreateMessagingConfigurationRequest.cs` |
+| `VerifyV2ServiceMessagingConfiguration` | `src/TwilioSdk/Models/VerifyV2ServiceMessagingConfiguration.cs` |
 
 ### DeleteMessagingConfiguration
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteMessagingConfiguration(string serviceSid, string country, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteMessagingConfiguration(DeleteMessagingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Country`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteMessagingConfigurationRequest` | `src/TwilioSdk/Requests/VerifyV2MessagingConfiguration/DeleteMessagingConfigurationRequest.cs` |
 
 ### FetchMessagingConfiguration
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchMessagingConfiguration(string serviceSid, string country, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchMessagingConfiguration(FetchMessagingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Country`
 - **Returns**: `VerifyV2ServiceMessagingConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceMessagingConfiguration` | `Models/VerifyV2ServiceMessagingConfiguration.cs` |
+| `FetchMessagingConfigurationRequest` | `src/TwilioSdk/Requests/VerifyV2MessagingConfiguration/FetchMessagingConfigurationRequest.cs` |
+| `VerifyV2ServiceMessagingConfiguration` | `src/TwilioSdk/Models/VerifyV2ServiceMessagingConfiguration.cs` |
 
 ### ListMessagingConfiguration
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListMessagingConfiguration(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListMessagingConfiguration(ListMessagingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListMessagingConfigurationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListMessagingConfigurationResponse` | `Models/ListMessagingConfigurationResponse.cs` |
+| `ListMessagingConfigurationRequest` | `src/TwilioSdk/Requests/VerifyV2MessagingConfiguration/ListMessagingConfigurationRequest.cs` |
+| `ListMessagingConfigurationResponse` | `src/TwilioSdk/Models/ListMessagingConfigurationResponse.cs` |
 
 ### UpdateMessagingConfiguration
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateMessagingConfiguration(string serviceSid, string country, string messagingServiceSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `UpdateMessagingConfiguration(UpdateMessagingConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Country`, `MessagingServiceSid`
 - **Returns**: `VerifyV2ServiceMessagingConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceMessagingConfiguration` | `Models/VerifyV2ServiceMessagingConfiguration.cs` |
+| `UpdateMessagingConfigurationRequest` | `src/TwilioSdk/Requests/VerifyV2MessagingConfiguration/UpdateMessagingConfigurationRequest.cs` |
+| `VerifyV2ServiceMessagingConfiguration` | `src/TwilioSdk/Models/VerifyV2ServiceMessagingConfiguration.cs` |
 

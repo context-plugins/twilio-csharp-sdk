@@ -2,7 +2,7 @@
 
 # ContentV2ContentAndApprovals — operations
 
-Accessor: `client.ContentV2ContentAndApprovals` · Source: `Api/ContentV2ContentAndApprovals.cs` · 1 operation
+Accessor: `client.ContentV2ContentAndApprovals` · Source: `src/TwilioSdk/Api/ContentV2ContentAndApprovals.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,13 +10,13 @@ Accessor: `client.ContentV2ContentAndApprovals` · Source: `Api/ContentV2Content
 
 - **Server group**: `Default2`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListContentAndApprovals2(int? pageSize, int? page, string? pageToken, string? sortByDate, string? sortByContentName, DateTimeOffset? dateCreatedAfter, DateTimeOffset? dateCreatedBefore, string? contentName, string? content, IReadOnlyList<string>? language, IReadOnlyList<string>? contentType, IReadOnlyList<string>? channelEligibility, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 12 params (`pageSize` … `channelEligibility`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`, `SortByDate` ← `sortByDate`, `SortByContentName` ← `sortByContentName`, `DateCreatedAfter` ← `dateCreatedAfter`, `DateCreatedBefore` ← `dateCreatedBefore`, `ContentName` ← `contentName`, `Content` ← `content`, `Language` ← `language`, `ContentType` ← `contentType`, `ChannelEligibility` ← `channelEligibility`
+- **Signature**: `ListContentAndApprovals2(ListContentAndApprovals2Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`, `SortByDate` ← `SortByDate`, `SortByContentName` ← `SortByContentName`, `DateCreatedAfter` ← `DateCreatedAfter`, `DateCreatedBefore` ← `DateCreatedBefore`, `ContentName` ← `ContentName`, `Content` ← `Content`, `Language` ← `Language`, `ContentType` ← `ContentType`, `ChannelEligibility` ← `ChannelEligibility`
 - **Returns**: `ListContentAndApprovalsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListContentAndApprovalsResponse` | `Models/ListContentAndApprovalsResponse.cs` |
+| `ListContentAndApprovals2Request` | `src/TwilioSdk/Requests/ContentV2ContentAndApprovals/ListContentAndApprovals2Request.cs` |
+| `ListContentAndApprovalsResponse` | `src/TwilioSdk/Models/ListContentAndApprovalsResponse.cs` |
 

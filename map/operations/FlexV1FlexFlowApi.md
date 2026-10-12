@@ -2,7 +2,7 @@
 
 # FlexV1FlexFlowApi — operations
 
-Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 operations
+Accessor: `client.FlexV1FlexFlowApi` · Source: `src/TwilioSdk/Api/FlexV1FlexFlowApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,63 +10,72 @@ Accessor: `client.FlexV1FlexFlowApi` · Source: `Api/FlexV1FlexFlowApi.cs` · 5 
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateFlexFlow(string friendlyName, string chatServiceSid, FlexFlowEnumChannelType channelType, string? contactIdentity, bool? enabled, FlexFlowEnumIntegrationType? integrationType, string? integrationFlowSid, string? integrationUrl, string? integrationWorkspaceSid, string? integrationWorkflowSid, string? integrationChannel, int? integrationTimeout, int? integrationPriority, bool? integrationCreationOnMessage, bool? longLived, bool? janitorEnabled, int? integrationRetryCount, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 14 params (`contactIdentity` … `integrationRetryCount`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateFlexFlow(CreateFlexFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FriendlyName`, `ChatServiceSid`, `ChannelType`
 - **Returns**: `FlexV1FlexFlow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexFlowEnumChannelType` | `Models/Enums/FlexFlowEnumChannelType.cs` |
-| `FlexFlowEnumIntegrationType` | `Models/Enums/FlexFlowEnumIntegrationType.cs` |
-| `FlexV1FlexFlow` | `Models/FlexV1FlexFlow.cs` |
+| `CreateFlexFlowRequest` | `src/TwilioSdk/Requests/FlexV1FlexFlowApi/CreateFlexFlowRequest.cs` |
+| `FlexFlowEnumChannelType` | `src/TwilioSdk/Models/Enums/FlexFlowEnumChannelType.cs` |
+| `FlexFlowEnumIntegrationType` | `src/TwilioSdk/Models/Enums/FlexFlowEnumIntegrationType.cs` |
+| `FlexV1FlexFlow` | `src/TwilioSdk/Models/FlexV1FlexFlow.cs` |
 
 ### DeleteFlexFlow
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteFlexFlow(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteFlexFlow(DeleteFlexFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteFlexFlowRequest` | `src/TwilioSdk/Requests/FlexV1FlexFlowApi/DeleteFlexFlowRequest.cs` |
 
 ### FetchFlexFlow
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchFlexFlow(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchFlexFlow(FetchFlexFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1FlexFlow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1FlexFlow` | `Models/FlexV1FlexFlow.cs` |
+| `FetchFlexFlowRequest` | `src/TwilioSdk/Requests/FlexV1FlexFlowApi/FetchFlexFlowRequest.cs` |
+| `FlexV1FlexFlow` | `src/TwilioSdk/Models/FlexV1FlexFlow.cs` |
 
 ### ListFlexFlow
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListFlexFlow(string? friendlyName, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`friendlyName` … `pageToken`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `FriendlyName` ← `friendlyName`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListFlexFlow(ListFlexFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `FriendlyName` ← `FriendlyName`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListFlexFlowResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListFlexFlowResponse` | `Models/ListFlexFlowResponse.cs` |
+| `ListFlexFlowRequest` | `src/TwilioSdk/Requests/FlexV1FlexFlowApi/ListFlexFlowRequest.cs` |
+| `ListFlexFlowResponse` | `src/TwilioSdk/Models/ListFlexFlowResponse.cs` |
 
 ### UpdateFlexFlow
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateFlexFlow(string sid, string? friendlyName, string? chatServiceSid, FlexFlowEnumChannelType? channelType, string? contactIdentity, bool? enabled, FlexFlowEnumIntegrationType? integrationType, string? integrationFlowSid, string? integrationUrl, string? integrationWorkspaceSid, string? integrationWorkflowSid, string? integrationChannel, int? integrationTimeout, int? integrationPriority, bool? integrationCreationOnMessage, bool? longLived, bool? janitorEnabled, int? integrationRetryCount, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 17 params (`friendlyName` … `integrationRetryCount`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateFlexFlow(UpdateFlexFlowRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1FlexFlow`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexFlowEnumChannelType` | `Models/Enums/FlexFlowEnumChannelType.cs` |
-| `FlexFlowEnumIntegrationType` | `Models/Enums/FlexFlowEnumIntegrationType.cs` |
-| `FlexV1FlexFlow` | `Models/FlexV1FlexFlow.cs` |
+| `UpdateFlexFlowRequest` | `src/TwilioSdk/Requests/FlexV1FlexFlowApi/UpdateFlexFlowRequest.cs` |
+| `FlexFlowEnumChannelType` | `src/TwilioSdk/Models/Enums/FlexFlowEnumChannelType.cs` |
+| `FlexFlowEnumIntegrationType` | `src/TwilioSdk/Models/Enums/FlexFlowEnumIntegrationType.cs` |
+| `FlexV1FlexFlow` | `src/TwilioSdk/Models/FlexV1FlexFlow.cs` |
 

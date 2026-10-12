@@ -2,7 +2,7 @@
 
 # FlexV1PluginConfigurationApi — operations
 
-Accessor: `client.FlexV1PluginConfigurationApi` · Source: `Api/FlexV1PluginConfigurationApi.cs` · 3 operations
+Accessor: `client.FlexV1PluginConfigurationApi` · Source: `src/TwilioSdk/Api/FlexV1PluginConfigurationApi.cs` · 3 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,41 +10,41 @@ Accessor: `client.FlexV1PluginConfigurationApi` · Source: `Api/FlexV1PluginConf
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreatePluginConfiguration(string? flexMetadata, string name, IReadOnlyList<object>? plugins, string? description, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `flexMetadata` — nullable, no default → **must pass explicitly**
-  - `plugins` — nullable, no default → **must pass explicitly**
-  - `description` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreatePluginConfiguration(CreatePluginConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Name`
 - **Returns**: `FlexV1PluginConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1PluginConfiguration` | `Models/FlexV1PluginConfiguration.cs` |
+| `CreatePluginConfigurationRequest` | `src/TwilioSdk/Requests/FlexV1PluginConfigurationApi/CreatePluginConfigurationRequest.cs` |
+| `FlexV1PluginConfiguration` | `src/TwilioSdk/Models/FlexV1PluginConfiguration.cs` |
 
 ### FetchPluginConfiguration
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPluginConfiguration(string sid, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `flexMetadata` — nullable, no default → **must pass explicitly**
+- **Signature**: `FetchPluginConfiguration(FetchPluginConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `FlexV1PluginConfiguration`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `FlexV1PluginConfiguration` | `Models/FlexV1PluginConfiguration.cs` |
+| `FetchPluginConfigurationRequest` | `src/TwilioSdk/Requests/FlexV1PluginConfigurationApi/FetchPluginConfigurationRequest.cs` |
+| `FlexV1PluginConfiguration` | `src/TwilioSdk/Models/FlexV1PluginConfiguration.cs` |
 
 ### ListPluginConfiguration
 
 - **Server group**: `Default13`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListPluginConfiguration(long? pageSize, int? page, string? pageToken, string? flexMetadata, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 4 params (`pageSize` … `flexMetadata`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListPluginConfiguration(ListPluginConfigurationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListPluginConfigurationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListPluginConfigurationResponse` | `Models/ListPluginConfigurationResponse.cs` |
+| `ListPluginConfigurationRequest` | `src/TwilioSdk/Requests/FlexV1PluginConfigurationApi/ListPluginConfigurationRequest.cs` |
+| `ListPluginConfigurationResponse` | `src/TwilioSdk/Models/ListPluginConfigurationResponse.cs` |
 

@@ -1,0 +1,55 @@
+using System.Net.Http;
+using System.Threading;
+using System.Threading.Tasks;
+using TwilioSdk.Core;
+using TwilioSdk.Core.ErrorResponse;
+using TwilioSdk.Core.Exceptions;
+using TwilioSdk.Core.Models;
+using TwilioSdk.Core.Request;
+using TwilioSdk.Core.Response;
+using TwilioSdk.Models;
+using TwilioSdk.Requests.Api20100401DependentPhoneNumber;
+
+namespace TwilioSdk.Api;
+
+public sealed class Api20100401DependentPhoneNumber
+{
+    private readonly RawClient _rawClient;
+    private readonly Server _server;
+    private readonly AuthSchemes _auth;
+
+    internal Api20100401DependentPhoneNumber(RawClient rawClient, Server server, AuthSchemes auth)
+    {
+        _rawClient = rawClient;
+        _server = server;
+        _auth = auth;
+    }
+
+    /// <summary>
+    /// Phone numbers dependent on an Address resource
+    /// </summary>
+    /// <param name="request">The operation's inputs</param>
+    /// <param name="requestOptions">Per-request options, such as an overriding log level for this call</param>
+    /// <param name="cancellationToken">Cancellation token</param>
+    /// <returns>A <see cref="Task{TResult}"/> of <see cref="ListDependentPhoneNumberResponse"/> instance.</returns>
+    /// <exception cref="ApiException{TError}"> of <see cref="RawError"/> when the server returns an error response.</exception>
+    public Task<ListDependentPhoneNumberResponse> ListDependentPhoneNumber(ListDependentPhoneNumberRequest request,
+        RequestOptions? requestOptions = null,
+        CancellationToken cancellationToken = default) =>
+        _rawClient.Execute(
+            _server.Default("/2010-04-01/Accounts/{AccountSid}/Addresses/{AddressSid}/DependentPhoneNumbers.json"),
+            [new TemplateParam("AccountSid", request.AccountSid), new TemplateParam("AddressSid", request.AddressSid)],
+            [
+                new Param("PageSize", request.PageSize),
+                new Param("Page", request.Page),
+                new Param("PageToken", request.PageToken),
+            ],
+            [],
+            HttpMethod.Get,
+            EmptyBody.Instance,
+            JsonResponse.Create<ListDependentPhoneNumberResponse>(),
+            RawErrorResponse.Instance,
+            [_auth.AccountSidAuthToken],
+            requestOptions,
+            cancellationToken);
+}

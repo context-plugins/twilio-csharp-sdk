@@ -2,7 +2,7 @@
 
 # SyncV1SyncList — operations
 
-Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operations
+Accessor: `client.SyncV1SyncList` · Source: `src/TwilioSdk/Api/SyncV1SyncList.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,64 +10,69 @@ Accessor: `client.SyncV1SyncList` · Source: `Api/SyncV1SyncList.cs` · 5 operat
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateSyncList(string serviceSid, string? uniqueName, int? ttl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `uniqueName` — nullable, no default → **must pass explicitly**
-  - `ttl` — nullable, no default → **must pass explicitly**
-  - `collectionTtl` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateSyncList(CreateSyncListRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
 - **Returns**: `SyncV1ServiceSyncList`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncList` | `Models/SyncV1ServiceSyncList.cs` |
+| `CreateSyncListRequest` | `src/TwilioSdk/Requests/SyncV1SyncList/CreateSyncListRequest.cs` |
+| `SyncV1ServiceSyncList` | `src/TwilioSdk/Models/SyncV1ServiceSyncList.cs` |
 
 ### DeleteSyncList
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteSyncList(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteSyncList(DeleteSyncListRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteSyncListRequest` | `src/TwilioSdk/Requests/SyncV1SyncList/DeleteSyncListRequest.cs` |
 
 ### FetchSyncList
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchSyncList(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchSyncList(FetchSyncListRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `SyncV1ServiceSyncList`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncList` | `Models/SyncV1ServiceSyncList.cs` |
+| `FetchSyncListRequest` | `src/TwilioSdk/Requests/SyncV1SyncList/FetchSyncListRequest.cs` |
+| `SyncV1ServiceSyncList` | `src/TwilioSdk/Models/SyncV1ServiceSyncList.cs` |
 
 ### ListSyncList
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListSyncList(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListSyncList(ListSyncListRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListSyncListResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListSyncListResponse` | `Models/ListSyncListResponse.cs` |
+| `ListSyncListRequest` | `src/TwilioSdk/Requests/SyncV1SyncList/ListSyncListRequest.cs` |
+| `ListSyncListResponse` | `src/TwilioSdk/Models/ListSyncListResponse.cs` |
 
 ### UpdateSyncList
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateSyncList(string serviceSid, string sid, int? ttl, int? collectionTtl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `ttl` — nullable, no default → **must pass explicitly**
-  - `collectionTtl` — nullable, no default → **must pass explicitly**
+- **Signature**: `UpdateSyncList(UpdateSyncListRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `SyncV1ServiceSyncList`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1ServiceSyncList` | `Models/SyncV1ServiceSyncList.cs` |
+| `UpdateSyncListRequest` | `src/TwilioSdk/Requests/SyncV1SyncList/UpdateSyncListRequest.cs` |
+| `SyncV1ServiceSyncList` | `src/TwilioSdk/Models/SyncV1ServiceSyncList.cs` |
 

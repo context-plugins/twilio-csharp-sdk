@@ -2,7 +2,7 @@
 
 # SyncV1ServiceApi — operations
 
-Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 operations
+Accessor: `client.SyncV1ServiceApi` · Source: `src/TwilioSdk/Api/SyncV1ServiceApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,61 +10,67 @@ Accessor: `client.SyncV1ServiceApi` · Source: `Api/SyncV1ServiceApi.cs` · 5 op
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateService5(string? friendlyName, string? webhookUrl, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`friendlyName` … `webhooksFromRestEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateService5(CreateService5Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `SyncV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1Service` | `Models/SyncV1Service.cs` |
+| `CreateService5Request` | `src/TwilioSdk/Requests/SyncV1ServiceApi/CreateService5Request.cs` |
+| `SyncV1Service` | `src/TwilioSdk/Models/SyncV1Service.cs` |
 
 ### DeleteService5
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteService5(DeleteService5Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteService5Request` | `src/TwilioSdk/Requests/SyncV1ServiceApi/DeleteService5Request.cs` |
 
 ### FetchService5
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchService5(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchService5(FetchService5Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `SyncV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1Service` | `Models/SyncV1Service.cs` |
+| `FetchService5Request` | `src/TwilioSdk/Requests/SyncV1ServiceApi/FetchService5Request.cs` |
+| `SyncV1Service` | `src/TwilioSdk/Models/SyncV1Service.cs` |
 
 ### ListService5
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListService5(long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListService5(ListService5Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListServiceResponse4`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListServiceResponse4` | `Models/ListServiceResponse4.cs` |
+| `ListService5Request` | `src/TwilioSdk/Requests/SyncV1ServiceApi/ListService5Request.cs` |
+| `ListServiceResponse4` | `src/TwilioSdk/Models/ListServiceResponse4.cs` |
 
 ### UpdateService4
 
 - **Server group**: `Default12`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateService4(string sid, string? webhookUrl, string? friendlyName, bool? reachabilityWebhooksEnabled, bool? aclEnabled, bool? reachabilityDebouncingEnabled, int? reachabilityDebouncingWindow, bool? webhooksFromRestEnabled, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 7 params (`webhookUrl` … `webhooksFromRestEnabled`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateService4(UpdateService4Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `SyncV1Service`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `SyncV1Service` | `Models/SyncV1Service.cs` |
+| `UpdateService4Request` | `src/TwilioSdk/Requests/SyncV1ServiceApi/UpdateService4Request.cs` |
+| `SyncV1Service` | `src/TwilioSdk/Models/SyncV1Service.cs` |
 

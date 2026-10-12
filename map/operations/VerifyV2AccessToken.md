@@ -2,7 +2,7 @@
 
 # VerifyV2AccessToken — operations
 
-Accessor: `client.VerifyV2AccessToken` · Source: `Api/VerifyV2AccessToken.cs` · 2 operations
+Accessor: `client.VerifyV2AccessToken` · Source: `src/TwilioSdk/Api/VerifyV2AccessToken.cs` · 2 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,26 +10,28 @@ Accessor: `client.VerifyV2AccessToken` · Source: `Api/VerifyV2AccessToken.cs` �
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateAccessToken(string serviceSid, string identity, AccessTokenEnumFactorTypes factorType, string? factorFriendlyName, int? ttl, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `factorFriendlyName` — nullable, no default → **must pass explicitly**
-  - `ttl` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateAccessToken(CreateAccessTokenRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Identity`, `FactorType`
 - **Returns**: `VerifyV2ServiceAccessToken`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `AccessTokenEnumFactorTypes` | `Models/Enums/AccessTokenEnumFactorTypes.cs` |
-| `VerifyV2ServiceAccessToken` | `Models/VerifyV2ServiceAccessToken.cs` |
+| `CreateAccessTokenRequest` | `src/TwilioSdk/Requests/VerifyV2AccessToken/CreateAccessTokenRequest.cs` |
+| `AccessTokenEnumFactorTypes` | `src/TwilioSdk/Models/Enums/AccessTokenEnumFactorTypes.cs` |
+| `VerifyV2ServiceAccessToken` | `src/TwilioSdk/Models/VerifyV2ServiceAccessToken.cs` |
 
 ### FetchAccessToken
 
 - **Server group**: `Default3`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchAccessToken(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchAccessToken(FetchAccessTokenRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `VerifyV2ServiceAccessToken`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `VerifyV2ServiceAccessToken` | `Models/VerifyV2ServiceAccessToken.cs` |
+| `FetchAccessTokenRequest` | `src/TwilioSdk/Requests/VerifyV2AccessToken/FetchAccessTokenRequest.cs` |
+| `VerifyV2ServiceAccessToken` | `src/TwilioSdk/Models/VerifyV2ServiceAccessToken.cs` |
 

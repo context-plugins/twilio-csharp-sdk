@@ -2,7 +2,7 @@
 
 # NumbersV1PortingPortInApi — operations
 
-Accessor: `client.NumbersV1PortingPortInApi` · Source: `Api/NumbersV1PortingPortInApi.cs` · 4 operations
+Accessor: `client.NumbersV1PortingPortInApi` · Source: `src/TwilioSdk/Api/NumbersV1PortingPortInApi.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.NumbersV1PortingPortInApi` · Source: `Api/NumbersV1PortingPor
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreatePortingPortIn(PortInRequest body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreatePortingPortIn(CreatePortingPortInRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Body`
 - **Returns**: `NumbersV1PortingPortIn`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `PortInRequest` | `Models/PortInRequest.cs` |
-| `NumbersV1PortingPortIn` | `Models/NumbersV1PortingPortIn.cs` |
+| `CreatePortingPortInRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortInApi/CreatePortingPortInRequest.cs` |
+| `PortInRequest` | `src/TwilioSdk/Models/PortInRequest.cs` |
+| `NumbersV1PortingPortIn` | `src/TwilioSdk/Models/NumbersV1PortingPortIn.cs` |
 
 ### DeletePortingPortIn
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeletePortingPortIn(string portInRequestSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeletePortingPortIn(DeletePortingPortInRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PortInRequestSid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeletePortingPortInRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortInApi/DeletePortingPortInRequest.cs` |
 
 ### FetchPortingPortIn
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPortingPortIn(string portInRequestSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchPortingPortIn(FetchPortingPortInRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `PortInRequestSid`
 - **Returns**: `NumbersV1PortingPortIn`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1PortingPortIn` | `Models/NumbersV1PortingPortIn.cs` |
+| `FetchPortingPortInRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortInApi/FetchPortingPortInRequest.cs` |
+| `NumbersV1PortingPortIn` | `src/TwilioSdk/Models/NumbersV1PortingPortIn.cs` |
 
 ### ListPortInRequests
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListPortInRequests(string? token, string? portInRequestSid, string? portInRequestStatus, string? createdBefore, string? createdAfter, int? size = 20, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 5 params (`token` … `createdAfter`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-  - defaults: `size` = `20`
-- **Query params (wire ← C#)**: `Token` ← `token`, `Size` ← `size`, `PortInRequestSid` ← `portInRequestSid`, `PortInRequestStatus` ← `portInRequestStatus`, `CreatedBefore` ← `createdBefore`, `CreatedAfter` ← `createdAfter`
+- **Signature**: `ListPortInRequests(ListPortInRequestsRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `Token` ← `Token`, `Size` ← `Size`, `PortInRequestSid` ← `PortInRequestSid`, `PortInRequestStatus` ← `PortInRequestStatus`, `CreatedBefore` ← `CreatedBefore`, `CreatedAfter` ← `CreatedAfter`
 - **Returns**: `ListPortInRequestsResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListPortInRequestsResponse` | `Models/ListPortInRequestsResponse.cs` |
+| `ListPortInRequestsRequest` | `src/TwilioSdk/Requests/NumbersV1PortingPortInApi/ListPortInRequestsRequest.cs` |
+| `ListPortInRequestsResponse` | `src/TwilioSdk/Models/ListPortInRequestsResponse.cs` |
 

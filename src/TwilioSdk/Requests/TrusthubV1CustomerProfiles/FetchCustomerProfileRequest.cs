@@ -1,0 +1,16 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace TwilioSdk.Requests.TrusthubV1CustomerProfiles;
+
+/// <summary>
+/// The inputs of the FetchCustomerProfile operation.
+/// </summary>
+public sealed record FetchCustomerProfileRequest
+{
+    /// <summary>
+    /// The unique string that we created to identify the Customer-Profile resource.
+    /// </summary>
+    [StringLength(34, MinimumLength = 34)]
+    [RegularExpression("^BU[0-9a-fA-F]{32}$")]
+    public required string Sid { get; init; }
+}

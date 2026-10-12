@@ -2,7 +2,7 @@
 
 # MessagingV1PhoneNumber — operations
 
-Accessor: `client.MessagingV1PhoneNumber` · Source: `Api/MessagingV1PhoneNumber.cs` · 4 operations
+Accessor: `client.MessagingV1PhoneNumber` · Source: `src/TwilioSdk/Api/MessagingV1PhoneNumber.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,47 +10,55 @@ Accessor: `client.MessagingV1PhoneNumber` · Source: `Api/MessagingV1PhoneNumber
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreatePhoneNumber(string serviceSid, string phoneNumberSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `CreatePhoneNumber(CreatePhoneNumberRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `PhoneNumberSid`
 - **Returns**: `MessagingV1ServicePhoneNumber`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServicePhoneNumber` | `Models/MessagingV1ServicePhoneNumber.cs` |
+| `CreatePhoneNumberRequest` | `src/TwilioSdk/Requests/MessagingV1PhoneNumber/CreatePhoneNumberRequest.cs` |
+| `MessagingV1ServicePhoneNumber` | `src/TwilioSdk/Models/MessagingV1ServicePhoneNumber.cs` |
 
 ### DeletePhoneNumber
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeletePhoneNumber(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeletePhoneNumber(DeletePhoneNumberRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeletePhoneNumberRequest` | `src/TwilioSdk/Requests/MessagingV1PhoneNumber/DeletePhoneNumberRequest.cs` |
 
 ### FetchPhoneNumber
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchPhoneNumber(string serviceSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchPhoneNumber(FetchPhoneNumberRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`, `Sid`
 - **Returns**: `MessagingV1ServicePhoneNumber`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1ServicePhoneNumber` | `Models/MessagingV1ServicePhoneNumber.cs` |
+| `FetchPhoneNumberRequest` | `src/TwilioSdk/Requests/MessagingV1PhoneNumber/FetchPhoneNumberRequest.cs` |
+| `MessagingV1ServicePhoneNumber` | `src/TwilioSdk/Models/MessagingV1ServicePhoneNumber.cs` |
 
 ### ListPhoneNumber
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListPhoneNumber(string serviceSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListPhoneNumber(ListPhoneNumberRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `ServiceSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListPhoneNumberResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListPhoneNumberResponse` | `Models/ListPhoneNumberResponse.cs` |
+| `ListPhoneNumberRequest` | `src/TwilioSdk/Requests/MessagingV1PhoneNumber/ListPhoneNumberRequest.cs` |
+| `ListPhoneNumberResponse` | `src/TwilioSdk/Models/ListPhoneNumberResponse.cs` |
 

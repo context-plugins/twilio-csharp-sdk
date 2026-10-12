@@ -2,7 +2,7 @@
 
 # MessagingV1TollfreeVerificationApi — operations
 
-Accessor: `client.MessagingV1TollfreeVerificationApi` · Source: `Api/MessagingV1TollfreeVerificationApi.cs` · 5 operations
+Accessor: `client.MessagingV1TollfreeVerificationApi` · Source: `src/TwilioSdk/Api/MessagingV1TollfreeVerificationApi.cs` · 5 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,70 +10,79 @@ Accessor: `client.MessagingV1TollfreeVerificationApi` · Source: `Api/MessagingV
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateTollfreeVerification(string businessName, string businessWebsite, string notificationEmail, IReadOnlyList<TollfreeVerificationEnumUseCaseCategory?> useCaseCategories, string useCaseSummary, string productionMessageSample, IReadOnlyList<string> optInImageUrls, TollfreeVerificationEnumOptInType optInType, string messageVolume, string tollfreePhoneNumberSid, string? customerProfileSid, string? businessStreetAddress, string? businessStreetAddress2, string? businessCity, string? businessStateProvinceRegion, string? businessPostalCode, string? businessCountry, string? additionalInformation, string? businessContactFirstName, string? businessContactLastName, string? businessContactEmail, string? businessContactPhone, string? externalReferenceId, string? businessRegistrationNumber, TollfreeVerificationEnumBusinessRegistrationAuthority? businessRegistrationAuthority, string? businessRegistrationCountry, TollfreeVerificationEnumBusinessType? businessType, string? businessRegistrationPhoneNumber, string? doingBusinessAs, string? optInConfirmationMessage, string? helpMessageSample, string? privacyPolicyUrl, string? termsAndConditionsUrl, bool? ageGatedContent, IReadOnlyList<string>? optInKeywords, TollfreeVerificationEnumVettingProvider? vettingProvider, string? vettingId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 27 params (`customerProfileSid` … `vettingId`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `CreateTollfreeVerification(CreateTollfreeVerificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `BusinessName`, `BusinessWebsite`, `NotificationEmail`, `UseCaseCategories`, `UseCaseSummary`, `ProductionMessageSample`, `OptInImageUrls`, `OptInType`, `MessageVolume`, `TollfreePhoneNumberSid`
 - **Returns**: `MessagingV1TollfreeVerification`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TollfreeVerificationEnumUseCaseCategory` | `Models/Enums/TollfreeVerificationEnumUseCaseCategory.cs` |
-| `TollfreeVerificationEnumOptInType` | `Models/Enums/TollfreeVerificationEnumOptInType.cs` |
-| `TollfreeVerificationEnumBusinessRegistrationAuthority` | `Models/Enums/TollfreeVerificationEnumBusinessRegistrationAuthority.cs` |
-| `TollfreeVerificationEnumBusinessType` | `Models/Enums/TollfreeVerificationEnumBusinessType.cs` |
-| `TollfreeVerificationEnumVettingProvider` | `Models/Enums/TollfreeVerificationEnumVettingProvider.cs` |
-| `MessagingV1TollfreeVerification` | `Models/MessagingV1TollfreeVerification.cs` |
+| `CreateTollfreeVerificationRequest` | `src/TwilioSdk/Requests/MessagingV1TollfreeVerificationApi/CreateTollfreeVerificationRequest.cs` |
+| `TollfreeVerificationEnumUseCaseCategory` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumUseCaseCategory.cs` |
+| `TollfreeVerificationEnumOptInType` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumOptInType.cs` |
+| `TollfreeVerificationEnumBusinessRegistrationAuthority` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumBusinessRegistrationAuthority.cs` |
+| `TollfreeVerificationEnumBusinessType` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumBusinessType.cs` |
+| `TollfreeVerificationEnumVettingProvider` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumVettingProvider.cs` |
+| `MessagingV1TollfreeVerification` | `src/TwilioSdk/Models/MessagingV1TollfreeVerification.cs` |
 
 ### DeleteTollfreeVerification
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteTollfreeVerification(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteTollfreeVerification(DeleteTollfreeVerificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteTollfreeVerificationRequest` | `src/TwilioSdk/Requests/MessagingV1TollfreeVerificationApi/DeleteTollfreeVerificationRequest.cs` |
 
 ### FetchTollfreeVerification
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchTollfreeVerification(string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchTollfreeVerification(FetchTollfreeVerificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `MessagingV1TollfreeVerification`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV1TollfreeVerification` | `Models/MessagingV1TollfreeVerification.cs` |
+| `FetchTollfreeVerificationRequest` | `src/TwilioSdk/Requests/MessagingV1TollfreeVerificationApi/FetchTollfreeVerificationRequest.cs` |
+| `MessagingV1TollfreeVerification` | `src/TwilioSdk/Models/MessagingV1TollfreeVerification.cs` |
 
 ### ListTollfreeVerification
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListTollfreeVerification(string? tollfreePhoneNumberSid, TollfreeVerificationEnumStatus? status, string? externalReferenceId, bool? includeSubAccounts, long? pageSize, int? page, string? pageToken, IReadOnlyList<string>? trustProductSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 8 params (`tollfreePhoneNumberSid` … `trustProductSid`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
-- **Query params (wire ← C#)**: `TollfreePhoneNumberSid` ← `tollfreePhoneNumberSid`, `Status` ← `status`, `ExternalReferenceId` ← `externalReferenceId`, `IncludeSubAccounts` ← `includeSubAccounts`, `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`, `TrustProductSid` ← `trustProductSid`
+- **Signature**: `ListTollfreeVerification(ListTollfreeVerificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+- **Query params (wire ← C#)**: `TollfreePhoneNumberSid` ← `TollfreePhoneNumberSid`, `Status` ← `Status`, `ExternalReferenceId` ← `ExternalReferenceId`, `IncludeSubAccounts` ← `IncludeSubAccounts`, `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`, `TrustProductSid` ← `TrustProductSid`
 - **Returns**: `ListTollfreeVerificationResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TollfreeVerificationEnumStatus` | `Models/Enums/TollfreeVerificationEnumStatus.cs` |
-| `ListTollfreeVerificationResponse` | `Models/ListTollfreeVerificationResponse.cs` |
+| `ListTollfreeVerificationRequest` | `src/TwilioSdk/Requests/MessagingV1TollfreeVerificationApi/ListTollfreeVerificationRequest.cs` |
+| `TollfreeVerificationEnumStatus` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumStatus.cs` |
+| `ListTollfreeVerificationResponse` | `src/TwilioSdk/Models/ListTollfreeVerificationResponse.cs` |
 
 ### UpdateTollfreeVerification
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `UpdateTollfreeVerification(string sid, string? businessName, string? businessWebsite, string? notificationEmail, IReadOnlyList<TollfreeVerificationEnumUseCaseCategory?>? useCaseCategories, string? useCaseSummary, string? productionMessageSample, IReadOnlyList<string>? optInImageUrls, TollfreeVerificationEnumOptInType? optInType, string? messageVolume, string? businessStreetAddress, string? businessStreetAddress2, string? businessCity, string? businessStateProvinceRegion, string? businessPostalCode, string? businessCountry, string? additionalInformation, string? businessContactFirstName, string? businessContactLastName, string? businessContactEmail, string? businessContactPhone, string? editReason, string? businessRegistrationNumber, TollfreeVerificationEnumBusinessRegistrationAuthority? businessRegistrationAuthority, string? businessRegistrationCountry, TollfreeVerificationEnumBusinessType? businessType, string? businessRegistrationPhoneNumber, string? doingBusinessAs, string? optInConfirmationMessage, string? helpMessageSample, string? privacyPolicyUrl, string? termsAndConditionsUrl, bool? ageGatedContent, IReadOnlyList<string>? optInKeywords, TollfreeVerificationEnumVettingProvider? vettingProvider, string? vettingId, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - 35 params (`businessName` … `vettingId`) — nullable, no default → **must pass explicitly** (pass `null` to skip)
+- **Signature**: `UpdateTollfreeVerification(UpdateTollfreeVerificationRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `Sid`
 - **Returns**: `MessagingV1TollfreeVerification`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `TollfreeVerificationEnumUseCaseCategory` | `Models/Enums/TollfreeVerificationEnumUseCaseCategory.cs` |
-| `TollfreeVerificationEnumOptInType` | `Models/Enums/TollfreeVerificationEnumOptInType.cs` |
-| `TollfreeVerificationEnumBusinessRegistrationAuthority` | `Models/Enums/TollfreeVerificationEnumBusinessRegistrationAuthority.cs` |
-| `TollfreeVerificationEnumBusinessType` | `Models/Enums/TollfreeVerificationEnumBusinessType.cs` |
-| `TollfreeVerificationEnumVettingProvider` | `Models/Enums/TollfreeVerificationEnumVettingProvider.cs` |
-| `MessagingV1TollfreeVerification` | `Models/MessagingV1TollfreeVerification.cs` |
+| `UpdateTollfreeVerificationRequest` | `src/TwilioSdk/Requests/MessagingV1TollfreeVerificationApi/UpdateTollfreeVerificationRequest.cs` |
+| `TollfreeVerificationEnumUseCaseCategory` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumUseCaseCategory.cs` |
+| `TollfreeVerificationEnumOptInType` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumOptInType.cs` |
+| `TollfreeVerificationEnumBusinessRegistrationAuthority` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumBusinessRegistrationAuthority.cs` |
+| `TollfreeVerificationEnumBusinessType` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumBusinessType.cs` |
+| `TollfreeVerificationEnumVettingProvider` | `src/TwilioSdk/Models/Enums/TollfreeVerificationEnumVettingProvider.cs` |
+| `MessagingV1TollfreeVerification` | `src/TwilioSdk/Models/MessagingV1TollfreeVerification.cs` |
 

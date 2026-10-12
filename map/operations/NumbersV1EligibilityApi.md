@@ -2,7 +2,7 @@
 
 # NumbersV1EligibilityApi — operations
 
-Accessor: `client.NumbersV1EligibilityApi` · Source: `Api/NumbersV1EligibilityApi.cs` · 1 operation
+Accessor: `client.NumbersV1EligibilityApi` · Source: `src/TwilioSdk/Api/NumbersV1EligibilityApi.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,12 +10,12 @@ Accessor: `client.NumbersV1EligibilityApi` · Source: `Api/NumbersV1EligibilityA
 
 - **Server group**: `Default5`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateEligibility(object? body, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `body` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateEligibility(CreateEligibilityRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
 - **Returns**: `NumbersV1Eligibility`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `NumbersV1Eligibility` | `Models/NumbersV1Eligibility.cs` |
+| `CreateEligibilityRequest` | `src/TwilioSdk/Requests/NumbersV1EligibilityApi/CreateEligibilityRequest.cs` |
+| `NumbersV1Eligibility` | `src/TwilioSdk/Models/NumbersV1Eligibility.cs` |
 

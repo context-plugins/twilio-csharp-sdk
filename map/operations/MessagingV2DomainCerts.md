@@ -2,7 +2,7 @@
 
 # MessagingV2DomainCerts — operations
 
-Accessor: `client.MessagingV2DomainCerts` · Source: `Api/MessagingV2DomainCerts.cs` · 1 operation
+Accessor: `client.MessagingV2DomainCerts` · Source: `src/TwilioSdk/Api/MessagingV2DomainCerts.cs` · 1 operation
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,11 +10,13 @@ Accessor: `client.MessagingV2DomainCerts` · Source: `Api/MessagingV2DomainCerts
 
 - **Server group**: `Default1`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchDomainCertV42(string domainSid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchDomainCertV42(FetchDomainCertV42Request request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `DomainSid`
 - **Returns**: `MessagingV2DomainCertV4`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `MessagingV2DomainCertV4` | `Models/MessagingV2DomainCertV4.cs` |
+| `FetchDomainCertV42Request` | `src/TwilioSdk/Requests/MessagingV2DomainCerts/FetchDomainCertV42Request.cs` |
+| `MessagingV2DomainCertV4` | `src/TwilioSdk/Models/MessagingV2DomainCertV4.cs` |
 

@@ -2,7 +2,7 @@
 
 # StudioV1Engagement — operations
 
-Accessor: `client.StudioV1Engagement` · Source: `Api/StudioV1Engagement.cs` · 4 operations
+Accessor: `client.StudioV1Engagement` · Source: `src/TwilioSdk/Api/StudioV1Engagement.cs` · 4 operations
 
 **Type sources**: the file declaring each type an operation names (`RawError` excluded — see sdk-map.md).
 
@@ -10,48 +10,55 @@ Accessor: `client.StudioV1Engagement` · Source: `Api/StudioV1Engagement.cs` · 
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `CreateEngagement(string flowSid, string to, string from, object? parameters, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `parameters` — nullable, no default → **must pass explicitly**
+- **Signature**: `CreateEngagement(CreateEngagementRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `To`, `From`
 - **Returns**: `StudioV1FlowEngagement`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowEngagement` | `Models/StudioV1FlowEngagement.cs` |
+| `CreateEngagementRequest` | `src/TwilioSdk/Requests/StudioV1Engagement/CreateEngagementRequest.cs` |
+| `StudioV1FlowEngagement` | `src/TwilioSdk/Models/StudioV1FlowEngagement.cs` |
 
 ### DeleteEngagement
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `DeleteEngagement(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `DeleteEngagement(DeleteEngagementRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `Sid`
 - **Returns**: `void` (Task)
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
+
+| Type | Source |
+| --- | --- |
+| `DeleteEngagementRequest` | `src/TwilioSdk/Requests/StudioV1Engagement/DeleteEngagementRequest.cs` |
 
 ### FetchEngagement
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `FetchEngagement(string flowSid, string sid, RequestOptions? requestOptions = null, CancellationToken ct = default)`
+- **Signature**: `FetchEngagement(FetchEngagementRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`, `Sid`
 - **Returns**: `StudioV1FlowEngagement`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `StudioV1FlowEngagement` | `Models/StudioV1FlowEngagement.cs` |
+| `FetchEngagementRequest` | `src/TwilioSdk/Requests/StudioV1Engagement/FetchEngagementRequest.cs` |
+| `StudioV1FlowEngagement` | `src/TwilioSdk/Models/StudioV1FlowEngagement.cs` |
 
 ### ListEngagement
 
 - **Server group**: `Default11`
 - **Auth**: `options.AccountSidAuthToken`
-- **Signature**: `ListEngagement(string flowSid, long? pageSize, int? page, string? pageToken, RequestOptions? requestOptions = null, CancellationToken ct = default)`
-  - `pageSize` — nullable, no default → **must pass explicitly**
-  - `page` — nullable, no default → **must pass explicitly**
-  - `pageToken` — nullable, no default → **must pass explicitly**
-- **Query params (wire ← C#)**: `PageSize` ← `pageSize`, `Page` ← `page`, `PageToken` ← `pageToken`
+- **Signature**: `ListEngagement(ListEngagementRequest request, RequestOptions? requestOptions = null, CancellationToken cancellationToken = default)`
+  - required: `FlowSid`
+- **Query params (wire ← C#)**: `PageSize` ← `PageSize`, `Page` ← `Page`, `PageToken` ← `PageToken`
 - **Returns**: `ListEngagementResponse`
-- **Error**: `SdkException<RawError>` — **Case B**
+- **Error**: `ApiException<RawError>` — **Case B**
 
 | Type | Source |
 | --- | --- |
-| `ListEngagementResponse` | `Models/ListEngagementResponse.cs` |
+| `ListEngagementRequest` | `src/TwilioSdk/Requests/StudioV1Engagement/ListEngagementRequest.cs` |
+| `ListEngagementResponse` | `src/TwilioSdk/Models/ListEngagementResponse.cs` |
 
